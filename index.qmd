@@ -6,76 +6,141 @@ toc: false
 
 ```{=html}
 <section class="hero">
-  <div>
-    <div class="kicker">Economic policy analyst &middot; Jakarta</div>
-    <h1>Macroeconomics, trade and the <em>policy</em> that follows.</h1>
-    <p class="lede">I am Muhammad Ismail Sunni. At Indonesia's National Economic Council I turn data on household demand, external shocks and trade exposure into policy briefings.</p>
-    <div class="cta">
-      <a class="btn-d solid" href="research.html">Read my research</a>
-      <a class="btn-d" href="contact.html">CV &amp; contact</a>
-    </div>
+  <div class="pill"><img src="images/profile.jpg" alt=""><span>Muhammad Ismail Sunni &middot; Jakarta</span></div>
+  <h1>Start with the <span>numbers.</span> End with policy.</h1>
+  <p class="lede">I am an economic policy analyst at Indonesia's National Economic Council. I turn data on demand, trade and labour into briefings that decision makers can use.</p>
+  <div class="cta">
+    <a class="btn-d" href="research.html">Read my research</a>
+    <a class="btn-d ghost" href="contact.html">CV &amp; contact</a>
   </div>
-  <div class="portrait"><img src="images/profile.jpg" alt="Portrait of Muhammad Ismail Sunni"></div>
 </section>
 
-<div class="facts reveal">
-  <div><b>2</b><span>First prizes in 2026 article contests</span></div>
-  <div><b>5</b><span>Conference papers presented in 2026</span></div>
-  <div><b>3.64</b><span>GPA, M.A. Economics, UIII</span></div>
-  <div><b>1,070+</b><span>Hours teaching IELTS</span></div>
+<div class="words reveal">
+  <div><small>01</small>Macroeconomy</div>
+  <div><small>02</small>Trade exposure</div>
+  <div><small>03</small>Labour markets</div>
+  <div><small>04</small>Exchange rates</div>
+  <div><small>05</small>Palm oil</div>
+  <div><small>06</small>Food &amp; energy</div>
 </div>
 
 <div class="wrap">
 
 <div class="sec reveal">
-  <div class="label">About</div>
-  <p style="font-size:1.1rem;max-width:62ch">I work at Indonesia's National Economic Council (Dewan Ekonomi Nasional, Dekonas) on macroeconomic monitoring, applied analysis and policy briefings. I hold an M.A. in Economics from Universitas Islam Internasional Indonesia (UIII). My research asks how policy and external shocks reach households, firms and labour markets in emerging economies.</p>
-</div>
-
-<div class="sec reveal">
-  <div class="label">Research themes</div>
-  <div class="themes">
-    <div><span class="n">01</span><h3>Applied macroeconomics</h3><p>Business-cycle monitoring, high-frequency indicators, monetary transmission and nowcasting of consumption and investment.</p></div>
-    <div><span class="n">02</span><h3>Trade and geoeconomics</h3><p>Import concentration, supply-chain resilience, non-tariff measures and trade diversification.</p></div>
-    <div><span class="n">03</span><h3>Labour and development</h3><p>Formal and informal employment, productivity, household welfare and distributional dynamics.</p></div>
-    <div><span class="n">04</span><h3>External balance</h3><p>Equilibrium exchange rates (BEER and FEER), balance of payments and external vulnerability.</p></div>
-    <div><span class="n">05</span><h3>Commodities and industry</h3><p>Palm oil, agricultural productivity, food and energy security, downstreaming and the energy transition.</p></div>
-    <div><span class="n">06</span><h3>Political economy</h3><p>Incentives, institutions and policy trade-offs in emerging economies.</p></div>
+  <span class="mono">About</span>
+  <div class="about">
+    <div>
+      <p>I work at Dekonas on macroeconomic monitoring, applied analysis and policy briefings. I hold an M.A. in Economics from Universitas Islam Internasional Indonesia (UIII). My research asks how policy and external shocks reach households, firms and labour markets in emerging economies.</p>
+      <p style="font-size:.95rem;color:var(--muted)">Earlier work includes BRI Danareksa, Lemhannas RI, the Indonesia Business Council and Kobi Education.</p>
+    </div>
+    <img src="images/profile.jpg" alt="Portrait of Muhammad Ismail Sunni">
+  </div>
+  <div class="facts">
+    <div><b>2</b><span>First prizes in 2026 article contests</span></div>
+    <div><b>5</b><span>Conference papers presented in 2026</span></div>
+    <div><b>3.64</b><span>GPA, M.A. Economics, UIII</span></div>
+    <div><b>1,070+</b><span>Hours teaching IELTS</span></div>
   </div>
 </div>
 
 <div class="sec reveal">
-  <div class="label">Recent</div>
-  <ul class="news">
-    <li><span class="d">Dec 2026</span><span class="t"><b>First Prize</b>, KORPRI Human Rights Day Article Competition, on the digital divide and human rights in Indonesia.</span></li>
-    <li><span class="d">Dec 2026</span><span class="t"><b>Presented</b> food and energy security research at KONAS, and household demand and employment research at IFLP&ndash;ICDSOS.</span></li>
-    <li><span class="d">Nov 2026</span><span class="t"><b>First Prize</b>, KIFC Article Contest, on ageing oil palm plantations and post-fire forest recovery.</span></li>
-    <li><span class="d">Nov 2026</span><span class="t"><b>Completed</b> the BREAD&ndash;IGC virtual PhD-level course in political economy.</span></li>
-    <li><span class="d">Dec 2026</span><span class="t"><b>Selected fellow</b>, Local Energy Action Fellowship (LEAF), CELIOS. See <a href="awards.html">Awards &amp; Development</a>.</span></li>
-  </ul>
-</div>
+  <span class="mono">Research themes</span>
+  <h2>Six questions I keep coming back to.</h2>
 
-<div class="sec reveal">
-  <div class="label">Path</div>
-  <div class="tl">
-    <div><div class="when">Dec 2024 to present</div><div class="what">Economic Policy Analyst</div><div class="where">Dewan Ekonomi Nasional (Dekonas), Jakarta</div></div>
-    <div><div class="when">Nov 2023 to Nov 2024</div><div class="what">Public Policy Analyst and Researcher</div><div class="where">BRI Danareksa and Lemhannas RI, Jakarta</div></div>
-    <div><div class="when">2023</div><div class="what">M.A. Economics</div><div class="where">Universitas Islam Internasional Indonesia (UIII)</div></div>
-    <div><div class="when">2019</div><div class="what">Bachelor of Economics</div><div class="where">Universitas Muhammadiyah Ponorogo</div></div>
+  <div class="show">
+    <div class="n">1 / 6</div>
+    <div><h3>Applied macroeconomics</h3><ul><li>Business-cycle monitoring and high-frequency indicators</li><li>Monetary transmission</li><li>Nowcasting of consumption and investment</li></ul></div>
+    <div class="card"><svg viewBox="0 0 200 70" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 55 L30 40 L60 48 L90 25 L120 32 L150 12 L200 18"/></svg><a href="research.html">See research &rarr;</a></div>
+  </div>
+  <div class="show">
+    <div class="n">2 / 6</div>
+    <div><h3>Trade and geoeconomics</h3><ul><li>Import concentration and supplier dependence</li><li>Supply-chain resilience</li><li>Non-tariff measures and diversification</li></ul></div>
+    <div class="card"><svg viewBox="0 0 200 70" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="30" cy="35" r="8"/><circle cx="100" cy="15" r="8"/><circle cx="100" cy="55" r="8"/><circle cx="170" cy="35" r="8"/><path d="M38 33 L92 17 M38 37 L92 53 M108 17 L162 33 M108 53 L162 37"/></svg><a href="projects.html">See projects &rarr;</a></div>
+  </div>
+  <div class="show">
+    <div class="n">3 / 6</div>
+    <div><h3>Labour and development</h3><ul><li>Formal and informal employment</li><li>Productivity and household welfare</li><li>Distributional dynamics</li></ul></div>
+    <div class="card"><svg viewBox="0 0 200 70" fill="currentColor" aria-hidden="true"><rect x="10" y="30" width="22" height="40" rx="3"/><rect x="50" y="15" width="22" height="55" rx="3"/><rect x="90" y="40" width="22" height="30" rx="3"/><rect x="130" y="22" width="22" height="48" rx="3"/><rect x="168" y="48" width="22" height="22" rx="3"/></svg><a href="research.html">See research &rarr;</a></div>
+  </div>
+  <div class="show">
+    <div class="n">4 / 6</div>
+    <div><h3>External balance</h3><ul><li>Equilibrium exchange rates (BEER and FEER)</li><li>Balance of payments</li><li>External vulnerability</li></ul></div>
+    <div class="card"><svg viewBox="0 0 200 70" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 35 H200" stroke-dasharray="4 4"/><path d="M0 50 C40 10 80 60 120 30 S180 20 200 40"/></svg><a href="projects.html">See projects &rarr;</a></div>
+  </div>
+  <div class="show">
+    <div class="n">5 / 6</div>
+    <div><h3>Commodities and industry</h3><ul><li>Palm oil, replanting and biodiesel policy</li><li>Food and energy security</li><li>Downstreaming and the energy transition</li></ul></div>
+    <div class="card"><svg viewBox="0 0 200 70" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 60 V20 M20 40 C40 40 50 30 50 15 M20 50 C0 50 -5 42 -5 32" transform="translate(40 0)"/><path d="M110 60 V25 M110 45 C130 45 140 35 140 20" /></svg><a href="writing.html">See writing &rarr;</a></div>
+  </div>
+  <div class="show">
+    <div class="n">6 / 6</div>
+    <div><h3>Political economy</h3><ul><li>Incentives and institutions</li><li>Policy implementation</li><li>Trade-offs in emerging economies</li></ul></div>
+    <div class="card"><svg viewBox="0 0 200 70" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M100 10 V60 M60 60 H140 M40 30 H160"/><path d="M40 30 L28 50 H52 Z M160 30 L148 50 H172 Z"/></svg><a href="writing.html">See writing &rarr;</a></div>
   </div>
 </div>
 
 <div class="sec reveal">
-  <div class="label">Explore</div>
-  <div class="cta" style="display:flex;gap:.7rem;flex-wrap:wrap">
-    <a class="btn-d" href="research.html">Research</a>
-    <a class="btn-d" href="projects.html">Projects</a>
-    <a class="btn-d" href="writing.html">Writing</a>
-    <a class="btn-d" href="presentations.html">Talks</a>
-    <a class="btn-d" href="teaching.html">Teaching</a>
-    <a class="btn-d" href="awards.html">Awards</a>
+  <span class="mono">Everything in one place</span>
+  <h2>Browse the work by stage.</h2>
+  <div class="stages">
+    <div class="stage"><span class="mono">Published</span><h3>Research</h3><ul>
+      <li><a href="research.html">Journal articles</a></li>
+      <li><a href="research.html">Proceedings</a></li>
+      <li><a href="research.html">Theses</a></li>
+      <li><a href="research.html">Book chapters</a></li></ul></div>
+    <div class="stage"><span class="mono">Ongoing</span><h3>Projects</h3><ul>
+      <li><a href="projects.html">Policy work at Dekonas</a></li>
+      <li><a href="projects.html">Working papers</a></li>
+      <li><a href="projects.html">Past professional projects</a></li></ul></div>
+    <div class="stage"><span class="mono">Public</span><h3>Writing and talks</h3><ul>
+      <li><a href="writing.html">Award-winning articles</a></li>
+      <li><a href="writing.html">Opinion manuscripts</a></li>
+      <li><a href="presentations.html">Conference talks</a></li></ul></div>
+    <div class="stage"><span class="mono">Learning</span><h3>Teaching and notes</h3><ul>
+      <li><a href="teaching.html">IELTS teaching</a></li>
+      <li><a href="resources/macro-indicators.html">Reading indicators</a></li>
+      <li><a href="resources/trade-concentration.html">Import concentration</a></li>
+      <li><a href="resources/excel-economic-data.html">Excel for data</a></li></ul></div>
   </div>
 </div>
+
+<div class="sec reveal">
+  <span class="mono">Recognition</span>
+  <h2>Recent wins and milestones.</h2>
+  <div class="rec">
+    <div><span class="mono">01 &middot; Dec 2026</span><div class="big">First Prize, KORPRI Human Rights Day Article Competition</div><p>On the digital divide and human rights in Indonesia.</p></div>
+    <div><span class="mono">02 &middot; Nov 2026</span><div class="big">First Prize, KIFC Article Contest</div><p>On ageing oil palm plantations and post-fire forest recovery.</p></div>
+    <div><span class="mono">03 &middot; Dec 2026</span><div class="big">Presented at KONAS and IFLP&ndash;ICDSOS</div><p>Food and energy security, and household demand with employment.</p></div>
+    <div><span class="mono">04 &middot; Nov 2026</span><div class="big">Completed BREAD&ndash;IGC political economy course</div><p>A virtual PhD-level short course.</p></div>
+  </div>
+</div>
+
+<div class="sec reveal">
+  <span class="mono">Pipeline</span>
+  <h2>Where my research stands.</h2>
+  <div class="pipe">
+    <div><b>01</b><h3>Presented</h3><p>Conference papers shared with academic audiences in 2026.</p></div>
+    <div><b>02</b><h3>Submitted</h3><p>Manuscripts and abstracts waiting on editors or organisers.</p></div>
+    <div><b>03</b><h3>In preparation</h3><p>Working papers still being written.</p></div>
+    <div><b>04</b><h3>Next</h3><p>Trade vulnerability, palm oil, food and energy security.</p></div>
+  </div>
+  <p style="font-size:.85rem;color:var(--muted);margin-top:1rem">Details and statuses live on the <a href="projects.html">Projects</a> page.</p>
+</div>
+
+<div class="sec reveal faq">
+  <span class="mono">Questions</span>
+  <h2>Working with me.</h2>
+  <details><summary>What topics do you take on?</summary><p>Applied macroeconomics, international trade, public policy, development economics, labour markets, commodity policy and sustainable development.</p></details>
+  <details><summary>Are you open to research collaboration?</summary><p>Yes. I welcome correspondence about collaboration and academic exchange. The best route is LinkedIn or the contact page.</p></details>
+  <details><summary>Can I find your CV?</summary><p>The CV and contact page lists my experience, education and profile links.</p></details>
+  <details><summary>Do the views here represent Dekonas?</summary><p>No. This site presents my individual views and does not represent official positions of any institution I am or have been affiliated with.</p></details>
+</div>
+
+<section class="closing reveal">
+  <h2>Let's talk economics.</h2>
+  <p>Research, policy analysis or an idea worth testing against the data.</p>
+  <a class="btn-d" href="contact.html">Get in touch</a>
+</section>
 
 <p class="disclaimer">The views and research shared here are my own and do not necessarily represent the institutions with which I am or have been affiliated. Last updated 31 December 2026.</p>
 
