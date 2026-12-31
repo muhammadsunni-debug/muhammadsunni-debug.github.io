@@ -9,7 +9,7 @@ toc: false
   <div class="copy">
     <div class="kicker">Economic policy analyst &middot; Jakarta</div>
     <h1><span class="w" style="--i:0"><span>Macroeconomics,</span></span><br class="lb"> <span class="w" style="--i:1"><span>trade</span></span> <span class="w" style="--i:2"><span>and</span></span> <span class="w" style="--i:3"><span>the</span></span><br class="lb"> <span class="w" style="--i:4"><span><em>policy</em></span></span> <span class="w" style="--i:5"><span>that</span></span> <span class="w" style="--i:6"><span>follows.</span></span></h1>
-    <p class="lede">I am Muhammad Ismail Sunni. At Indonesia's National Economic Council I turn data on household demand, external shocks and trade exposure into policy briefings.</p>
+    <p class="lede">I am Muhammad Ismail Sunni. I am keen to connect with researchers, policy practitioners and institutions through collaborative research and meaningful intellectual exchange. I value opportunities to explore emerging economic challenges, exchange perspectives across disciplines and contribute to policy discussions that shape the future of Indonesia and other emerging economies.</p>
     <div class="cta">
       <a class="btn-d" href="research.html">Read my research</a>
       <a class="btn-d ghost" href="contact.html">CV &amp; contact</a>
@@ -31,7 +31,7 @@ toc: false
   <p class="statement">I work at Dekonas on macroeconomic monitoring, applied analysis and policy briefings. My research asks how policy and external shocks reach households, firms and labour markets in emerging economies.</p>
   <div class="about-meta rv">
     <div>
-      <p>I hold an M.A. in Economics from Universitas Islam Internasional Indonesia (UIII). Earlier work includes BRI Danareksa, Lemhannas RI, the Indonesia Business Council and Kobi Education.</p>
+      <blockquote class="pull">&ldquo;Good economic research starts with a question, earns its conclusions through evidence and remains honest about what that evidence cannot establish.&rdquo;</blockquote>
     </div>
     <img src="images/profile-bw.jpg" alt="Muhammad Ismail Sunni" data-par="-40">
   </div>

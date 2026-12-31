@@ -41,6 +41,9 @@ website:
       - icon: person-badge
         href: https://orcid.org/0000-0002-1899-5144
         aria-label: ORCID
+      - icon: envelope
+        href: mailto:muhammad.sunni@dewanekonomi.go.id
+        aria-label: Email
   page-footer:
     border: false
     left: "© 2026 Muhammad Ismail Sunni"
