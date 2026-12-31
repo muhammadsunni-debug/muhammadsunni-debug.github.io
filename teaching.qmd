@@ -39,6 +39,6 @@ The following notes are introductory, personal learning materials for students a
 
 ## Workshops and professional development
 
-I have participated in and coordinated professional development activities, including the Dekonas–AMRO ARTEMIS workshop on global trade and macroeconomic resilience, the BREAD–IGC PhD-level political economy course, and training in Excel and data analysis.
+I have participated in and coordinated professional development activities, including the Dekonas–AMRO ARTEMIS workshop on global trade and macroeconomic resilience, the BREAD–IGC–LSE PhD-level political economy course, and training in Excel and data analysis.
 
 Further information on these activities, fellowships and certifications is available under [Awards & Development](awards.qmd).

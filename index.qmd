@@ -97,7 +97,7 @@ toc: false
     <div class="rcard"><span class="when">Dec 2026</span><div class="big">First Prize, KORPRI Human Rights Day Article Competition</div><p>On the digital divide and human rights in Indonesia.</p><span class="ord">1</span></div>
     <div class="rcard"><span class="when">Nov 2026</span><div class="big">First Prize, KIFC Article Contest</div><p>On ageing oil palm plantations and post-fire forest recovery.</p><span class="ord">2</span></div>
     <div class="rcard"><span class="when">Dec 2026</span><div class="big">Presented at KONAS and IFLP&ndash;ICDSOS</div><p>Food and energy security, and household demand with employment.</p><span class="ord">3</span></div>
-    <div class="rcard"><span class="when">Nov 2026</span><div class="big">Completed the BREAD&ndash;IGC political economy course</div><p>A virtual PhD-level short course.</p><span class="ord">4</span></div>
+    <div class="rcard"><span class="when">Nov 2026</span><div class="big">Completed the BREAD&ndash;IGC&ndash;LSE political economy course</div><p>A virtual PhD-level short course.</p><span class="ord">4</span></div>
   </div>
 </div>
 

@@ -51,6 +51,9 @@
     setTimeout(function(){ location.href = a.href }, 380);
   });
   window.addEventListener("pageshow", function(){ d.documentElement.classList.remove("leaving") });
+  d.documentElement.classList.remove("leaving");
+  setTimeout(function(){ d.documentElement.classList.remove("leaving") }, 1500);
+  window.addEventListener("visibilitychange", function(){ if(!d.hidden) d.documentElement.classList.remove("leaving") });
 
   d.addEventListener("DOMContentLoaded", function(){
 

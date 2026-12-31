@@ -24,12 +24,10 @@ website:
         text: Talks
       - href: teaching.qmd
         text: Teaching
-      - text: About
-        menu:
-          - href: awards.qmd
-            text: Awards & Development
-          - href: contact.qmd
-            text: CV & Contact
+      - href: awards.qmd
+        text: Awards
+      - href: contact.qmd
+        text: Contact
     right:
       - icon: github
         href: https://github.com/muhammadsunni-debug

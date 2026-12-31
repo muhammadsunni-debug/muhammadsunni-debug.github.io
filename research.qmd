@@ -83,7 +83,15 @@ The research investigates the socioeconomic determinants of carbon emission inte
 
 **Analysis of SERVQUAL and Six Sigma Methods as Efforts of Service Quality Improvement in Study Program of Management of University of Muhammadiyah Ponorogo**
 
-Bachelor of Economics thesis, Universitas Muhammadiyah Ponorogo. The study applies service-quality and process-improvement methods to a higher-education setting.
+Bachelor of Economics thesis, Universitas Muhammadiyah Ponorogo. The study applies service-quality and process-improvement methods to a higher-education setting. [Repository record](https://eprints.umpo.ac.id/6041/)
+
+::: {.pm}
+**About.** The thesis measures the gap between what students expect and what they perceive in lecture services at the Management programme, then ranks which service attributes to fix first.
+
+**Key findings.** Using a sample of 71 sixth-semester Management students and SPSS-validated questionnaires, SERVQUAL flags 5 priority gaps among 23 service attributes. Three of them also appear among the 9 priority gaps found by Six Sigma. Wi-Fi access is the weakest attribute, with a sigma value below the average satisfaction level.
+
+**Policy implication.** Prioritise the weakest attributes, above all campus Wi-Fi, and address them across product, price, place and process dimensions.
+:::
 
 ## Books and book chapters
 
