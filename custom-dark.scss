@@ -17,10 +17,9 @@ p,li { color:#d8cbb6; }
 #quarto-header .navbar { background:rgba(23,16,10,.78)!important; }
 .navbar .nav-link.active { background:#3a2a1d; }
 .hero::before { background:radial-gradient(420px circle at var(--gx) var(--gy), rgba(224,166,58,.16), transparent 70%), radial-gradient(900px 500px at 85% 10%, rgba(107,68,35,.45), transparent 65%), radial-gradient(700px 480px at 0% 100%, rgba(139,94,60,.25), transparent 70%); }
+.art::before { border-color:rgba(232,213,176,.4); }
 .hero::after { background-image:radial-gradient(rgba(232,213,176,.18) 1.2px, transparent 1.4px); }
 .hero .lede,.about-meta p,.faq p { color:#cdbfa8; }
-.portrait { background:#21170f; }
-.about-meta img { background:#21170f; }
 .btn-d { background:#F2EBDD; color:#17100a!important; border-color:#F2EBDD; }
 .btn-d.ghost { background:transparent; color:#F2EBDD!important; border-color:#F2EBDD; }
 .btn-d.ghost::after { background:#F2EBDD; color:#17100a; }

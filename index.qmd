@@ -18,7 +18,7 @@ toc: false
   <div class="art">
     <div class="sh s1"><i></i></div><div class="sh s2"><i></i></div><div class="sh s3"><i></i></div>
     <div class="sh s4"><i></i></div><div class="sh s5"><i></i></div><div class="sh s6"><i></i></div><div class="sh s7"><i></i></div>
-    <figure class="portrait"><img src="images/profile.jpg" alt="Portrait of Muhammad Ismail Sunni"></figure>
+    <figure class="portrait"><img src="images/profile-bw.jpg" alt="Portrait of Muhammad Ismail Sunni"></figure>
   </div>
 </section>
 
@@ -33,7 +33,7 @@ toc: false
     <div>
       <p>I hold an M.A. in Economics from Universitas Islam Internasional Indonesia (UIII). Earlier work includes BRI Danareksa, Lemhannas RI, the Indonesia Business Council and Kobi Education.</p>
     </div>
-    <img src="images/profile.jpg" alt="Muhammad Ismail Sunni" data-par="-40">
+    <img src="images/profile-bw.jpg" alt="Muhammad Ismail Sunni" data-par="-40">
   </div>
   <div class="facts">
     <div class="rv"><b data-count="2">2</b><span>First prizes in 2026 article contests</span></div>
