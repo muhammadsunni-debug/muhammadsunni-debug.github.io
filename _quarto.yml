@@ -31,6 +31,12 @@ website:
           - href: contact.qmd
             text: CV & Contact
     right:
+      - icon: github
+        href: https://github.com/muhammadsunni-debug
+        aria-label: GitHub
+      - icon: instagram
+        href: https://www.instagram.com/svnni._/
+        aria-label: Instagram
       - icon: linkedin
         href: https://www.linkedin.com/in/ismailsunnimuhammad/
         aria-label: LinkedIn
