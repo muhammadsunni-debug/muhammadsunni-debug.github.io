@@ -19,10 +19,6 @@ Instruction covered:
 - Reading and listening strategies, test preparation and progress assessment.
 - Individual feedback and practical language-improvement plans.
 
-## Research and professional skills
-
-My analytical work involves EViews, Microsoft Excel, CEIC, quantitative economic analysis, time-series and panel-data methods, economic indicators, policy research and data visualisation. I have also completed training in Excel-based data analysis and Power BI dashboards.
-
 ## Learning resources
 
 The following notes are introductory, personal learning materials for students and practitioners. They are not a record of university courses I have taught or official training supplied by my employer. They are intended to illustrate general analytical and learning approaches using public or hypothetical information.
@@ -36,6 +32,13 @@ The following notes are introductory, personal learning materials for students a
 ### English-language learning
 
 - [IELTS Writing and Speaking: A Practical Learning Framework](resources/ielts-learning.qmd). A guide to deliberate practice, self-assessment and targeted revision.
+- [IELTS Listening: Five Recommended Resources](resources/ielts-listening.qmd). Books that build listening accuracy before authentic timed tests.
+- [IELTS Reading: Five Recommended Resources](resources/ielts-reading.qmd). Books for finding evidence, recognising paraphrases and managing the clock.
+- [IELTS Writing: Five Recommended Resources](resources/ielts-writing.qmd). Books on task response, organisation and grammatical control.
+- [IELTS Speaking: Five Recommended Resources](resources/ielts-speaking.qmd). Books for fluency, pronunciation and richer answers.
+- [IELTS on YouTube: Exam Preparation Channels](resources/ielts-youtube-exam-prep.qmd). Structured lessons and exam-specific guidance.
+- [IELTS on YouTube: Targeted Improvement and Official Channels](resources/ielts-youtube-targeted.qmd). Channels for specific weaknesses and official expectations.
+- [IELTS: An Eight-Week Study Sequence](resources/ielts-eight-week-plan.qmd). A simple plan that turns the recommendations into measurable progress.
 
 ## Workshops and professional development
 

@@ -1,0 +1,21 @@
+---
+title: "IELTS: An Eight-Week Study Sequence"
+---
+
+A simple sequence for turning book and channel recommendations into measurable progress. It is a suggested structure and not a guarantee of any band score.
+
+## Weeks 1 and 2: diagnose
+
+Take an authentic practice test and identify the weakest skill. Record the errors by type, for example attention, vocabulary, spelling or time management.
+
+## Weeks 3 to 5: targeted work
+
+Work through one targeted book for each weak skill and review every mistake. Use the notes on [Listening](ielts-listening.qmd), [Reading](ielts-reading.qmd), [Writing](ielts-writing.qmd) and [Speaking](ielts-speaking.qmd) to choose the material.
+
+## Weeks 6 and 7: timed practice
+
+Complete timed tests, obtain feedback on writing and speaking, and revise. The YouTube channels for [exam preparation](ielts-youtube-exam-prep.qmd) and [targeted improvement](ielts-youtube-targeted.qmd) can help with specific weaknesses.
+
+## Week 8: simulate the exam
+
+Simulate exam conditions and track evidence of progress. Confirm the current format and scoring through the official IELTS sources before the test.

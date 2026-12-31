@@ -24,6 +24,8 @@ website:
         text: Talks
       - href: teaching.qmd
         text: Teaching
+      - href: library.qmd
+        text: Library
       - href: awards.qmd
         text: Awards
       - href: contact.qmd

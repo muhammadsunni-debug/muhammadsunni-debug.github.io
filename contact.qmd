@@ -17,6 +17,10 @@ For details of my professional projects, see [Projects](projects.qmd).
 - M.A. in Economics, Universitas Islam Internasional Indonesia (UIII), 2023.
 - Bachelor of Economics (Operations Management), Universitas Muhammadiyah Ponorogo, 2019.
 
+## Research and professional skills
+
+My analytical work involves EViews, Microsoft Excel, CEIC, quantitative economic analysis, time-series and panel-data methods, economic indicators, policy research and data visualisation. I have also completed training in Excel-based data analysis and Power BI dashboards.
+
 ## Curriculum vitae
 
 My CV includes my educational background, work experience, publications, working papers, presentations, professional development and academic achievements.

@@ -185,4 +185,18 @@
     onScroll();
   });
 })();
+
+  (function(){
+    var h=document.querySelector(".hero h1"), l=document.querySelector(".hero .lede");
+    if(!h||!l) return;
+    function fit(){
+      var ws=h.querySelectorAll(".w"); var last=ws[ws.length-1]; if(!last){return}
+      var r=last.getBoundingClientRect(), lr=l.getBoundingClientRect(), hr=h.getBoundingClientRect();
+      var w=r.right-lr.left-parseFloat(getComputedStyle(last).paddingRight||0);
+      if(w>240) l.style.setProperty("--lw", Math.round(w)+"px"); else l.style.removeProperty("--lw");
+    }
+    fit(); window.addEventListener("resize",fit); window.addEventListener("load",fit);
+    if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fit);
+    setTimeout(fit,1200);
+  })();
 </script>
