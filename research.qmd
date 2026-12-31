@@ -11,23 +11,53 @@ My research interests span applied macroeconomics, international trade, labour m
 - Nisa’, M., & **Sunni, M. I.** (2024). Internet Users and Macroeconomic Factors’ Impact on Indonesia-Malaysia Islamic Finance Index. *Jurnal Ekonomi dan Bisnis Islam (Journal of Islamic Economics and Business), 10*(1). [DOI](https://doi.org/10.20473/jebis.v10i1.48772) · [UIII repository](https://repository.uiii.ac.id/items/055a6b8d-851c-4b25-a97f-a535e931ca50).  
   The study examines connections between internet access, macroeconomic indicators and the development of Islamic finance in Indonesia and Malaysia.
 
+  ::: {.pm}
+  **Key findings.** Using quarterly panel data for 2013 to 2020, internet users and the macroeconomic variables are significantly related to the Islamic Finance Index in the long run. Only labour force and the exchange rate show significant negative effects, poverty does not contribute, and causality runs from the determinants to the index but not the reverse.
+
+  **Policy implication.** The results help policymakers decide which variables to prioritise when accelerating Islamic finance development in both countries.
+  :::
+
 - **Sunni, M. I.**, Wanof, M. I., & Wijaya, A. K. (2024). Do Household Consumption and Literacy Rate Impact the Fluctuation of the Unemployment in Indonesia? *JAMPE (Journal of Asset Management and Public Economy), 3*(1), 14–30. [DOI](https://doi.org/10.12928/jampe.v3i1.9016).  
   The paper investigates the relationships between consumption, education, labour force participation and unemployment in Indonesia.
+
+  ::: {.pm}
+  **Key findings.** Time-series regressions for 2000 to 2021 show that consumption by households and non-profit institutions serving households (NPISHs) is the only determinant that significantly raises unemployment. Foreign direct investment may also raise it, while labour force participation significantly reduces it.
+
+  **Policy implication.** The authors suggest policymakers consider investing in NPISHs to support growth and job creation.
+  :::
 
 ### 2022
 
 - Sofiana, N. E., **Sunni, M. I.**, & Wijaya, A. K. (2022). Nyinglar Sasalad Ceremony as a Local Wisdom of Cireundeu Indigenous Group in Dealing with Covid-19. *Heritage of Nusantara: International Journal of Religious Literature and Heritage, 11*(2), 238–266. [DOI](https://doi.org/10.31291/hn.v11i2.640).  
   The article explores community institutions, local practices and responses to the COVID-19 pandemic in Cireundeu.
 
+  ::: {.pm}
+  **Key findings.** The Cireundeu indigenous group managed nearby forest resources for community benefit. They performed the Nyinglar Sasalad ceremony as a communal response to the plague, together with herbs and cassava-based rice (rasi) to strengthen immune defence.
+
+  **Policy implication.** The study can serve as a reference for pandemic mitigation that draws on local tradition and ways of living.
+  :::
+
 ### 2021
 
 - Sofiana, N. E., & **Sunni, M. I.** (2021). The Application of Article 53 of KHI (Islamic Law Compilation) Regarding Pregnant Marriage in Lottery Marriage. *Jurnal Ilmiah Al-Syir’ah, 19*(1), 122–135. [DOI](https://doi.org/10.30984/jis.v19i1.1453).  
   This interdisciplinary article examines questions about marriage and family law in an Indonesian local context.
 
+  ::: {.pm}
+  **Key findings.** A pregnant marriage arranged by lottery, where the husband is not the man who impregnated the woman, is ambiguous in its legal consequences under the Islamic Law Compilation.
+
+  **Policy implication.** The authors argue that Articles 53 and 99 of the Compilation need revision.
+  :::
+
 ## Peer-reviewed conference proceedings
 
 - Nisa’, M., & **Sunni, M. I.** (2023). Probing the Nexus of Trade, FDI, HDI, Non-renewable Energy, Subsidy and Globalization on Carbon Emission in ASEAN Countries: Evidence from Panel Estimations. In *Proceedings of the 2022 Brawijaya International Conference (BIC 2022)* (pp. 69–80). Atlantis Press. [DOI](https://doi.org/10.2991/978-94-6463-140-1_8).  
   The analysis explores relationships between economic, social and energy-related variables and carbon emissions across selected ASEAN economies. Presented in 2022; proceedings published on 30 April 2023.
+
+  ::: {.pm}
+  **Key findings.** Using panel data for six ASEAN economies for 2010 to 2019, FDI, trade openness, globalisation, subsidies and human development are significantly linked to emissions. Non-renewable energy is not significant in the long-run model but is in the short run. Some coefficient signs differ from expectations and should be read with caution.
+
+  **Policy implication.** Improve the quality of human development and FDI, steer investment toward clean energy with tax incentives, use subsidies to shift industries to renewables, and tax non-renewable energy more heavily.
+  :::
 
 ## Theses
 
@@ -40,6 +70,12 @@ M.A. thesis, Faculty of Economics and Business, Universitas Islam Internasional 
 Supervisors: Herbert Hasudungan (main supervisor) and Fajar Bambang Hirawan, Ph.D. (co-supervisor).
 
 The research investigates the socioeconomic determinants of carbon emission intensity in ASEAN and considers the relationship between economic development and environmental outcomes.
+
+::: {.pm}
+**Key findings.** Quarterly panel data for 10 ASEAN countries in 2010 to 2021 (432 observations) and a fixed-effects model show that higher GDP, lower inflation and limited technological development are significantly associated with lower emission intensity. FDI, the Human Development Index and the Gini index show no significant association, and Granger tests find no significant two-way causality.
+
+**Policy implication.** The results are intended to inform evidence-based environmental policy in the region.
+:::
 
 [University repository](https://repository.uiii.ac.id/items/e1400d31-939e-4159-9b50-41d138ead6d7/full) · [UIII thesis profile](https://profiles.uiii.ac.id/supervisees/muhammad-ismail-sunni)
 
@@ -67,7 +103,10 @@ Contributed to research and authorship during 2023–2024 at Lemhannas RI, in co
 
 **Strategic Study on Enhancing Water Resilience in Addressing Climate Change** — Lemhannas RI, preparation for the 2024 World Water Forum. Contributed to the policy brief and Terms of Reference.
 
-**Financial Development Studies** — Indonesia Business Council (IBC), 2024. Contributed as associate editor to two policy papers in the series *Financial Development for Strong and Equitable Growth*: [Enhancing Financial Efficiency through Banking Consolidation](https://cefd.ibc-institute.id/wp-content/uploads/2025/01/IBC-Riset-4-Policy-Paper-3-Revised-1.pdf) (Policy Paper 3) and [Increasing MSME Access to Credit through Collateral Assets and Credit Information Systems](https://cefd.ibc-institute.id/wp-content/uploads/2025/01/Policy-Paper-2-Increasing-MSME-Access-to-Credit-Through-Collateral-Assets-and-Credit-Information-System.pdf) (Policy Paper 2).
+**Financial Development Studies** — Indonesia Business Council (IBC), 2024. Contributed as associate editor to two policy papers in the series *Financial Development for Strong and Equitable Growth*. Findings and recommendations are summarised on the [Projects](projects.qmd) page.
+
+- [Increasing MSME Access to Credit through Collateral Assets and Credit Information Systems](https://cefd.ibc-institute.id/wp-content/uploads/2025/01/Policy-Paper-2-Increasing-MSME-Access-to-Credit-Through-Collateral-Assets-and-Credit-Information-System.pdf) (Policy Paper 2). Examines why MSMEs struggle to obtain credit, pointing to collateral rules, fragmented credit information, rigid ratings and limited literacy.
+- [Enhancing Financial Efficiency through Banking Consolidation](https://cefd.ibc-institute.id/wp-content/uploads/2025/01/IBC-Riset-4-Policy-Paper-3-Revised-1.pdf) (Policy Paper 3). Examines why bank consolidation has stalled in Indonesia and what regulatory and institutional changes could support it.
 
 My professional policy-research work includes macroeconomic surveillance, sectoral analysis, household consumption, trade resilience and institutional research. See [Projects](projects.qmd) for descriptions of these contributions. Internal reports and materials are not reproduced on this website unless authorised for public release.
 

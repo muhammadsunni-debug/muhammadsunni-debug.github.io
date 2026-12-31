@@ -10,6 +10,8 @@ This page records my academic paper presentations and conference participation a
 
 **Paper:** “Ketahanan Pangan dan Energi sebagai Amanat Pasal 33: Risiko Pemasok Tunggal dan Arah Pokok-Pokok Haluan Negara”
 
+*Summary, findings and policy implications are on the [Projects](projects.qmd) page.*
+
 15–16 December 2026 — Majelis Permusyawaratan Rakyat Republik Indonesia (MPR RI), Jakarta.
 
 Conference theme: *Penguatan Konstitusi dan Demokrasi untuk Kesinambungan Pembangunan Nasional*.
@@ -19,6 +21,8 @@ Conference theme: *Penguatan Konstitusi dan Demokrasi untuk Kesinambungan Pemban
 ### Joint International Conference: 2nd IFLP & 4th ICDSOS 2026
 
 **Paper:** “Who hires when households spend? Consumption, investment and formal versus informal employment in Indonesia”
+
+*Summary, findings and policy implications are on the [Projects](projects.qmd) page.*
 
 8–9 December 2026; paper presented on 9 December — Indonesia Forum on Labour and Productivity (IFLP) and International Conference on Data Science and Official Statistics (ICDSOS). Organised by BPS and the Ministry of Manpower with Politeknik Statistika STIS and the Centre for Manpower Policy Development, Jakarta.
 
@@ -30,6 +34,8 @@ Conference theme: *Breaking the Informality Trap: Using Official Statistics to D
 
 **Paper:** “Buried in Concrete: How Aggregation Hides Monetary Transmission to Indonesian Investment”
 
+*Summary, findings and policy implications are on the [Projects](projects.qmd) page.*
+
 12 November 2026 — Faculty of Economics and Business, Universitas Airlangga, Surabaya.
 
 Conference theme: *Resilience, Security, and Sustainability in a Fragmented Global Economy*.
@@ -40,6 +46,8 @@ Conference theme: *Resilience, Security, and Sustainability in a Fragmented Glob
 
 **Paper:** “Anchored but Adrift: Consumption, Investment, and the Growth of Indonesia’s Capital Market”
 
+*Summary, findings and policy implications are on the [Projects](projects.qmd) page.*
+
 November 2026 — The Indonesia Capital Market Institute (TICMI), Indonesia.
 
 [Conference information](https://tcmbc.ticmi.co.id/registrasi/)
@@ -47,6 +55,8 @@ November 2026 — The Indonesia Capital Market Institute (TICMI), Indonesia.
 ### 7th Conference of Sustainability Science (CSS) 2026
 
 **Paper:** “Does the Earmark Bind? Statutory Purpose and Actual Allocation of Indonesia’s Palm Oil Levy”
+
+*Summary, findings and policy implications are on the [Projects](projects.qmd) page.*
 
 21 October 2026 — Center for Environment and Sustainability Science (CESS), Universitas Padjadjaran; online.
 

@@ -33,17 +33,35 @@ I was selected for the Local Energy Action Fellowship (LEAF) organised by CELIOS
 
 This paper examines how household consumption and investment relate to employment, distinguishing formal and informal segments of Indonesia’s labour market. The study explores the implications of the composition of aggregate demand for employment outcomes.
 
+::: {.pm}
+**Key findings.** Using quarterly data for 2005 to 2026 and ARDL bounds tests, formal employment moves with consumption indicators in the long run (elasticities of 0.51 for real retail sales, 0.19 for motorcycle sales and 0.13 for consumption goods imports) but not with any investment indicator. Informal employment is not tied to market demand. The pandemic cut formal employment growth by 4.5 to 8.2 percentage points and had no significant effect on informal employment.
+
+**Policy implication.** Demand support reaches formal jobs mainly through household consumption, while informal employment responds to fiscal transfers rather than market demand.
+:::
+
 **Buried in Concrete: How Aggregation Hides Monetary Transmission to Indonesian Investment**
 
 2026 — Presented at the 10th ICEB. Publication status not confirmed.
 
 The research considers whether an aggregate measure of investment obscures differences in the way monetary conditions affect its underlying components.
 
+::: {.pm}
+**Key findings.** Using national accounts by asset type for 2011Q1 to 2026Q2, non-buildings investment responds to the user cost of capital (long-run elasticity of −0.18) and to the real effective exchange rate (0.83). Buildings, 74 per cent of the total, respond to output but not to the user cost. Aggregation reverses the sign: the share-weighted component effect is −0.04 while the aggregate equation gives +0.06.
+
+**Policy implication.** The interest-rate channel to investment is real but narrow, working through the import-intensive quarter of capital formation. Headline investment understates transmission, and real depreciation raises the cost of the capital goods that productivity growth depends on.
+:::
+
 **Anchored but Adrift: Consumption, Investment, and the Growth of Indonesia’s Capital Market**
 
 2026 — Revised full paper accepted and presented at TCMBC. Proceedings publication pending confirmation.
 
 The paper investigates how consumption and investment relate to Indonesia’s capital-market development within a broader macroeconomic framework.
+
+::: {.pm}
+**Key findings.** Twelve vector error correction models on monthly data for 2013 to 2026 measure market growth by the quantity of listed equity rather than price-driven capitalisation. Growth is tied more closely to household consumption than to fixed investment. No specification beats a naive forecast benchmark, and the investment relation is not an attractor.
+
+**Policy implication.** Listed value and market participation respond to different real-sector blocks, so treating market development as one construct hides the mechanism. The paper offers a measurement and evaluation protocol that institutions monitoring market development can apply.
+:::
 
 ### Trade vulnerability, food and energy security
 
@@ -53,17 +71,35 @@ The paper investigates how consumption and investment relate to Indonesia’s ca
 
 The analysis considers concentrated food and energy import sources and their implications for national economic resilience and long-term development policy.
 
+::: {.pm}
+**Key findings.** Of 70 product lines screened for 2021 to 2025, 21 (USD 4.46 billion, 8.0 per cent of screened imports) come persistently from one dominant supplier, with China supplying ten of them. Fifty-eight per cent of the concentrated value comes from suppliers that have restricted exports since 2021. After the Strait of Hormuz disruption in March 2026, the Gulf share of Indonesia’s fuel imports fell from 15.9 to 8.1 per cent while the world energy price index rose 41 per cent in a month.
+
+**Policy implication.** The state guidelines (PPHN) should measure security by the diversity of supply sources, review strategic commodities every year, link reserves to supplier concentration, pursue supply cooperation within ASEAN, keep Indonesia’s own export policy predictable, and build domestic battery and solar module industries.
+:::
+
 **When a Strategic Partnership Has Yet to Become an Economic Force: Indonesia, South Korea, and the Vulnerabilities Behind Global Supply Chains**
 
 2026 — Research-based op-ed manuscript.
 
 The study uses product-level trade data to assess import concentration and possible supplier diversification. It addresses the economic implications of supply-chain exposure in Indonesia–South Korea relations.
 
+::: {.pm}
+**Key findings.** In 2025, 19.1 per cent of Indonesia’s import value (USD 46 billion) met the initial concentration test, against 10.2 per cent for South Korea. After three filters, 655 Indonesian lines worth USD 15.3 billion and 412 Korean lines worth USD 21.2 billion are vulnerable. South Korea could supply up to USD 9.1 billion of Indonesia’s concentrated imports and Indonesia up to USD 2.3 billion of Korea’s. These are upper bounds, not forecasts.
+
+**Policy implication.** Use the bilateral trade agreement to prioritise vulnerable products with a credible partner supplier, focus battery cooperation on cathode materials backed by offtake commitments, pursue faster diversification in electronics and solar products, and monitor import concentration jointly each year.
+:::
+
 **Importing the Grid: Equipment Supply Security for Grid Integration in Indonesia and ASEAN**
 
 2026 — Abstract submitted to REGRID Integration Asia 2027; decision pending.
 
 The research explores supply-chain risks associated with equipment required to integrate regional electricity systems, with a focus on Indonesia and ASEAN.
+
+::: {.pm}
+**Key findings.** Across 52 product lines in solar, storage, transmission, generation and critical minerals, lines worth USD 14.9 billion (about 23 per cent of ASEAN grid-equipment imports) draw at least 80 per cent of their value from one supplier, and China leads in three quarters of that value. Indonesia’s exposure is USD 3.7 billion. US trade remedies shifted Southeast Asian solar exports from one country to the next. ASEAN members could supply about USD 3.2 billion of each other’s concentrated imports but supply only USD 31 million today.
+
+**Policy implication.** Keep an annual regional list of strategic grid equipment, recognise technical standards across members, reward a second qualified source in utility procurement, and track these import lines in macroeconomic surveillance.
+:::
 
 ### Palm oil, agriculture and industrial policy
 
@@ -73,17 +109,35 @@ The research explores supply-chain risks associated with equipment required to i
 
 The study examines the ageing structure of oil palm plantations and the challenges of improving productivity through replanting.
 
+::: {.pm}
+**Key findings.** Output growth fell from 9.7 per cent a year in 2005 to 2011 to 2.3 per cent in 2019 to 2023, and both area growth and yield growth slowed. Replanting delivered 22.2 per cent of the smallholder requirement in 2019 to 2025, a shortfall of 1.4 million hectares. Of the levy meant to finance renewal, 94.2 per cent went to biodiesel and 4.2 per cent to replanting.
+
+**Policy implication.** Raising the per-hectare grant will not close the gap. A package should separate programme eligibility from land-title completion for stands already planted, bridge farmer income through the immature years, and report delivery by province so bottlenecks can be located.
+:::
+
 **Does the Earmark Bind? Statutory Purpose and Actual Allocation of Indonesia’s Palm Oil Levy**
 
 2026 — Presented at the 7th CSS. Publication status not confirmed.
 
 The paper looks at how the palm oil levy is allocated relative to its statutory objectives and the policy trade-offs associated with prioritising different uses of the funds.
 
+::: {.pm}
+**Key findings.** This is an audit of the levy fund, not an estimation. The fund closed 2024 holding cash worth 472,500 to 1.2 million hectares of smallholder replanting, 5.2 times the programme’s entire disbursement over five years. Palm-based biofuel took 94.2 per cent of disbursement on average in 2021 to 2025 against 4.2 per cent for replanting, and the fund ran a deficit of IDR 16.6 trillion in 2025.
+
+**Policy implication.** Money was not the binding constraint on replanting. The allocation rule and delivery governance need attention, because an earmark that does not bind weakens the main defence of the levy.
+:::
+
 **The Mandate Takes Twice: Fiscal and Physical Claims of Indonesia’s Palm Oil Blending Programme**
 
 2026 — Working manuscript.
 
 The paper examines the fiscal and commodity-balance implications of Indonesia’s biodiesel blending programme, including trade-offs for food security and smallholder replanting.
+
+::: {.pm}
+**Key findings.** By 2023, fuel accounted for more than half of the palm oil retained domestically, while non-fuel use fell 11 to 20 per cent with production broadly flat. The blending incentive absorbs most levy disbursement, leaving little for replanting. Applying the announced B50 allocation would claim most of the oil available for domestic use.
+
+**Policy implication.** Publish a monthly national supply and utilisation balance with fuel as a separate line, report the feedstock needed for each blending rate as a share of domestic availability, make each increase conditional on a published minimum non-fuel supply, and ring-fence a share of the levy for replanting.
+:::
 
 ## Past professional projects
 
@@ -117,8 +171,25 @@ Contributed to a banking feasibility study and territorial analysis of IKN, incl
 
 As an associate editor, I supported peer review and assessment of policy-research manuscripts for the Financial Development Studies initial report series, including:
 
-- [Increasing MSME Access to Credit through Collateral Assets and Credit Information Systems](https://cefd.ibc-institute.id/wp-content/uploads/2025/01/Policy-Paper-2-Increasing-MSME-Access-to-Credit-Through-Collateral-Assets-and-Credit-Information-System.pdf) (Policy Paper 2).
-- [Enhancing Financial Efficiency through Banking Consolidation](https://cefd.ibc-institute.id/wp-content/uploads/2025/01/IBC-Riset-4-Policy-Paper-3-Revised-1.pdf) (Policy Paper 3).
+**[Increasing MSME Access to Credit through Collateral Assets and Credit Information Systems](https://cefd.ibc-institute.id/wp-content/uploads/2025/01/Policy-Paper-2-Increasing-MSME-Access-to-Credit-Through-Collateral-Assets-and-Credit-Information-System.pdf)** (Policy Paper 2)
+
+::: {.pm}
+**About.** Why do MSMEs struggle to get credit? The paper identifies four obstacles: heavy reliance on traditional collateral, fragmented credit information, rigid credit ratings, and gaps in financial and digital literacy.
+
+**Key findings.** About 91.9 per cent of loans require collateral and 69.5 per cent of MSMEs are excluded from formal banking. The national credit registry covers only about 30 per cent of potential borrowers, and recording movable assets as collateral is reported to raise bank access by 7 to 8 per cent.
+
+**Policy implication.** Accept a wider range of collateral such as movable assets, unify credit information using business identification numbers and payment data, introduce innovative credit scoring, relax rigid ratings and create a unique digital identity for business actors.
+:::
+
+**[Enhancing Financial Efficiency through Banking Consolidation](https://cefd.ibc-institute.id/wp-content/uploads/2025/01/IBC-Riset-4-Policy-Paper-3-Revised-1.pdf)** (Policy Paper 3)
+
+::: {.pm}
+**About.** Why has bank consolidation stalled? The paper examines how mergers could improve efficiency and resilience and points to regulatory fragmentation, unclear authority, shareholder disputes, cultural clashes and weak support for small banks.
+
+**Key findings.** Indonesia has the highest net interest margin among the ASEAN-5 and 106 commercial banks. Sixteen large banks hold 74 per cent of assets while 62 per cent of banks sit in the lowest core-capital group. Neither the financial services authority nor the central bank has a clear mandate to lead consolidation.
+
+**Policy implication.** Create a specialised advisory body for merger guidance, offer incentives such as tax relief and streamlined procedures, simplify regulation, and resolve shareholder disputes faster with clearer post-merger integration.
+:::
 
 These were editorial contributions, rather than publications claimed as my own authorship.
 

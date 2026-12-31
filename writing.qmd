@@ -12,11 +12,23 @@ Beyond academic publications, I write research-informed commentary on economic p
 
 The article considers the digital divide not only as an economic or technological challenge but also as a barrier to the effective exercise of rights. It explores the implications of unequal digital access for participation and access to services.
 
+::: {.pm}
+**Key findings.** A Digital Readiness Index for 38 provinces, built from four 2024 household survey indicators, averages 66.53 points. Scores run from 99.84 in DKI Jakarta to 0.00 in Papua Pegunungan (min-max scaled), a gap of nearly 100 points. Provinces fall into four groups of 2, 16, 15 and 5.
+
+**Policy implication.** Five groups of human-rights-based recommendations: connectivity and infrastructure, digital financial inclusion, digital literacy and adoption, participation in the digital economy, and guaranteed offline public services, with every province keeping a minimum service standard.
+:::
+
 ### Ketika Sawit Menua, Mengapa Hutan yang Terancam? Mengubah Arah Pemulihan Pascakebakaran
 
 **First Prize, Korea-Indonesia Forest Cooperation Center (KIFC) Article Contest 2026 — November 2026.**
 
 This article explores the interaction between ageing oil palm plantations, productivity improvements, land-use pressures and the need to align post-fire forest recovery with agricultural renewal.
+
+::: {.pm}
+**Key findings.** Across 22 provinces, palm oil output growth slowed from 9.7 per cent a year in 2005 to 2011 to 2.3 per cent in 2019 to 2023, and yield growth added only 0.19 points in the latest period. Smallholder replanting reached 15.8 per cent of the indicative need in 2025. Between 89 and 97 per cent of fund disbursement in 2021 to 2024 went to biodiesel incentives against 2.5 to 8.3 per cent for renewal.
+
+**Policy implication.** Use maps of fire history, peat and plantation age to target recovery, tie replanting aid to a commitment of no burning and no new clearing, finance farmers through the years without harvest, and report real outcomes such as survival, yield and land cover.
+:::
 
 ## Research-informed opinion manuscripts
 
@@ -28,17 +40,29 @@ Op-ed pitch submitted to SEA Daily, December 2026.
 
 The article discusses how dependence on concentrated import suppliers may affect ASEAN and Indonesia’s food and energy resilience, and considers the potential trade-offs between supply reliability and exposure to external shocks.
 
+::: {.pm}
+**Key findings.** Of 70 import categories examined, 21 come mainly from one supplier, worth USD 4.46 billion or 8 per cent of the total. About 58 per cent of that value comes from suppliers that have restricted exports since 2021. Indonesia could become an alternative supplier for 38 concentrated import categories elsewhere in ASEAN, a potential market of about USD 3.93 billion.
+
+**Policy implication.** Diversification is necessary but not sufficient. It should be combined with higher domestic productivity, fiscal preparedness, efficient distribution and deeper ASEAN supply cooperation.
+:::
+
 ### When a Strategic Partnership Has Yet to Become an Economic Force: Indonesia, South Korea, and the Vulnerabilities Behind Global Supply Chains
 
 Research-based op-ed manuscript, 2026.
 
 A product-level perspective on trade concentration and supplier diversification in the context of Indonesia–South Korea economic relations.
 
+::: {.pm}
+**Key findings.** Bilateral trade fell from USD 23 billion in 2022 to USD 17.1 billion in 2025 even as political ties deepened. After three vulnerability filters, 655 Indonesian lines worth USD 15.3 billion and 412 Korean lines worth USD 21.2 billion are vulnerable. South Korea could supply up to USD 9.1 billion of Indonesia’s concentrated imports.
+
+**Policy implication.** Sequence the agenda: use the bilateral trade agreement for vulnerable products with a credible partner, focus battery cooperation on cathode materials with offtake commitments, diversify electronics and solar sourcing, and monitor concentration jointly.
+:::
+
 ## Other submitted policy and public-interest writing
 
-- **Kesenjangan Digital UMKM Halal: Analisis Kesiapan Provinsi dan Implikasinya terhadap Strategi Penetrasi Pasar.** Submitted to LKTI IOU in 2026. Examines provincial digital readiness and opportunities for halal MSMEs.
-- **Industrialisasi dan Ongkos Udara Kotor.** Submitted to an air-pollution opinion-writing competition in 2026. Considers the trade-offs between industrialisation and environmental costs.
-- **Narkotika yang Mengakar: Tegas Menghukum, Lupa Memulihkan?** Submitted to the LBHM 2026 article competition. Discusses punishment and rehabilitation in drug policy.
+- **Kesenjangan Digital UMKM Halal: Analisis Kesiapan Provinsi dan Implikasinya terhadap Strategi Penetrasi Pasar.** Submitted to LKTI IOU in 2026. Examines provincial digital readiness and opportunities for halal MSMEs. **Findings:** a vulnerability index for 34 provinces ranks Papua as most vulnerable (0.567) and Gorontalo (0.261) and Bali (0.284) as least, while 78 per cent of Islamic boarding schools (pesantren) are in Java without matching digital readiness. **Implication:** combine regional priorities with pesantren readiness checks, halal certification support and marketplace partnerships, and pilot before scaling.
+- **Industrialisasi dan Ongkos Udara Kotor.** Submitted to an air-pollution opinion-writing competition in 2026. Considers the trade-offs between industrialisation and environmental costs. **Findings:** studies cited show that cleaner air raises manufacturing productivity and that heavy pollution cuts worker efficiency, a cost that firms do not book. **Implication:** measure productivity losses from pollution, target emission sources with cross-jurisdiction enforcement, and protect workers now through air monitoring and ventilation.
+- **Narkotika yang Mengakar: Tegas Menghukum, Lupa Memulihkan?** Submitted to the LBHM 2026 article competition. Discusses punishment and rehabilitation in drug policy. **Findings:** Indonesia scores 29 of 100 on the 2021 Global Drug Policy Index, ranking 28th of 30 countries, and annual prevalence has stayed near 1.6 to 2.2 per cent since 2008. **Implication:** distinguish users, dependents, small dealers and network leaders through independent assessment, expand community-based rehabilitation and harm reduction, and strengthen enforcement accountability.
 
 Selection and publication status for these submissions remains unconfirmed as of 28 December 2026.
 
