@@ -7,15 +7,15 @@
 
   /* ---------- scroll progress bar ---------- */
   var sb = d.createElement("div"); sb.className = "sbar"; sb.setAttribute("aria-hidden","true");
-  sb.innerHTML = '<i class="fill"></i><i class="head"><b class="halo"></b><em class="pct">0%</em></i>';
+  sb.innerHTML = '<i class="trk"></i><i class="fill"></i><i class="head"><em class="pct">0%</em></i>';
   d.body.appendChild(sb);
-  var sFill = $(".fill", sb), sHead = $(".head", sb), sPct = $(".pct", sb), ticks = [], pctT;
+  var sHead = $(".head", sb), sPct = $(".pct", sb), ticks = [], pctT;
   var up = d.createElement("button"); up.type = "button"; up.className = "totop"; up.setAttribute("aria-label","Back to top");
-  up.innerHTML = '<svg class="ring" viewBox="0 0 56 56" aria-hidden="true"><circle class="rt" cx="28" cy="28" r="25"/><circle class="rp" cx="28" cy="28" r="25"/></svg><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 11.5l6-6 6 6"/></svg><svg class="arr two" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 11.5l6-6 6 6"/></svg>';
+  up.innerHTML = '<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 11.5l6-6 6 6"/></svg><svg class="arr two" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 11.5l6-6 6 6"/></svg>';
   d.body.appendChild(up);
-  var RC = 2 * Math.PI * 25; var rp = $(".rp", up); rp.style.strokeDasharray = RC;
+  
   up.addEventListener("click", function(){ scrollTo({top:0, behavior: reduce ? "auto" : "smooth"}); });
-  function buildTicks(){
+  function buildTicks(){ return;
     ticks.forEach(function(t){ t.el.remove(); }); ticks = [];
     var max = d.documentElement.scrollHeight - innerHeight; if (max < 400) return;
     var seen = [];
@@ -27,12 +27,12 @@
     });
   }
   function setProgress(p){
-    sFill.style.transform = "scaleX(" + p + ")";
-    sHead.style.left = "calc(9px + " + p + " * (100% - 18px))"; sPct.style.setProperty("--sh", p>.9 ? "-88%" : p<.07 ? "-12%" : "-50%");
+    sb.style.setProperty("--p", p); up.style.setProperty("--p", p);
+     sPct.style.setProperty("--sh", p>.9 ? "-88%" : p<.07 ? "-12%" : "-50%");
     sPct.textContent = Math.round(p*100) + "%";
     sb.classList.add("live"); clearTimeout(pctT); pctT = setTimeout(function(){ sb.classList.remove("live"); }, 1100);
     ticks.forEach(function(t){ t.el.classList.toggle("on", p >= t.p); });
-    rp.style.strokeDashoffset = RC * (1 - p);
+    
     up.classList.toggle("show", scrollY > 480);
   }
   addEventListener("load", buildTicks); addEventListener("resize", buildTicks); setTimeout(buildTicks, 900);

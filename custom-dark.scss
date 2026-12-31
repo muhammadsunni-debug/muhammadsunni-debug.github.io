@@ -9,6 +9,7 @@ $primary: #E0A63A;
   --bg:#17100a; --paper:#21170f; --ink:#F2EBDD; --muted:#b3a58f; --line:#3a2b20; --card:#21170f;
   --cocoa:#E8D5B0; --mocha:#D9A441; --clay:#C98B5E; --gold:#E0A63A; --amber:#E0A63A; --sand:#4b3624;
   --accent:#E0A63A; --accent-ink:#E0A63A;
+  --c1:#3a2a1d; --c2:#4d3623; --c3:#664527; --c4:#82592d; --c5:#A87335; --c6:#E0A63A; --a1:#E0A63A; --a2:#E0A63A; --a3:#E0A63A; --a4:#17100a; --a5:#17100a; --a6:#17100a; --caf:#17100a;
   --k1:#3a2a1d; --k1f:#F2EBDD; --k2:#4d3623; --k2f:#F2EBDD; --k3:#664527; --k3f:#F2EBDD;
   --k4:#82592d; --k4f:#F2EBDD; --k5:#A87335; --k5f:#17100a; --k6:#E0A63A; --k6f:#17100a;
   --grad:linear-gradient(100deg,#6B4423 0%,#A87335 45%,#E0A63A 100%);
@@ -37,3 +38,8 @@ p,li { color:#d8cbb6; }
 .closing .btn-d { background:#F2EBDD; color:#17100a!important; }
 .nav-footer { color:var(--muted); }
 code { background:#21170f; color:#E8D5B0; }
+
+.scard { --cfg:#F2EBDD; }
+.scard:nth-child(n+4) { --cfg:#F2EBDD; } .scard:nth-child(n+5) { --cfg:#17100a; } .scard:nth-child(6) { --cfg:#17100a; }
+.scard:nth-child(n+4) .tab, .scard:nth-child(n+4) .num { color:var(--caf); }
+.scard:nth-child(n+4) { --ca:#17100a; }
