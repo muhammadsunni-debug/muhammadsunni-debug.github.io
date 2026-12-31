@@ -1,0 +1,22 @@
+/*-- scss:defaults --*/
+$body-bg: #121317;
+$body-color: #e9e8e4;
+$link-color: #8fa0ff;
+$primary: #8fa0ff;
+$navbar-fg: #e9e8e4;
+
+/*-- scss:rules --*/
+:root {
+  --ink: #e9e8e4;
+  --muted: #9a9ba5;
+  --line: #2a2c34;
+  --card: #181a20;
+  --accent: #8fa0ff;
+  --soft: #1d2030;
+}
+p, li { color: #cfcfca; }
+.navbar { background: rgba(18,19,23,.82) !important; }
+.hero .lede { color: #b4b5bd; }
+.btn-d:hover, .btn-d.solid { color: #121317 !important; }
+.btn-d.solid { background: var(--ink); }
+.btn-d.solid:hover { background: var(--accent); border-color: var(--accent); }

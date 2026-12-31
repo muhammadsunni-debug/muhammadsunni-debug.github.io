@@ -1,0 +1,48 @@
+---
+title: "Excel for Economic Data Analysis"
+---
+
+A practical introduction to organising economic time series and producing reproducible charts in Excel. This is a personal learning note, not a reproduction of the Talentiv Academy training materials.
+
+## Organise the workbook
+
+Maintain separate sheets for raw data, cleaned data, analysis and charts. Preserve a metadata sheet recording the series name, unit, frequency, source URL, retrieval date and transformation. Never overwrite the raw series.
+
+## Clean a time series
+
+- Convert dates to a consistent format.
+- Standardise numerical formats and units.
+- Check for duplicate observations and missing values.
+- Match each series to the appropriate frequency.
+- Distinguish nominal from real values and seasonally adjusted from unadjusted series.
+
+## Example (hypothetical quarterly index)
+
+| Date | Index |
+|---|---:|
+| 2025 Q1 | 100 |
+| 2025 Q2 | 102 |
+| 2025 Q3 | 103 |
+| 2025 Q4 | 104 |
+| 2026 Q1 | 106 |
+
+If the index values occupy cells B2:B6, quarterly growth for Q2 2025 can be calculated as `=B3/B2-1`. Format the result as a percentage. Q1 2026 year-on-year growth is `=B6/B2-1`, or 6%. Quarterly growth and annual growth should be labelled clearly.
+
+## Summarise datasets using pivot tables
+
+Suppose a dataset has the columns Date, Sector, Region and Value. A pivot table can group data by year, display sectors as rows and summarise values by region. Before aggregating, consider whether the variable may legitimately be summed: indices and growth rates generally should not be added.
+
+## Build a useful chart
+
+Choose a line chart for a continuous time series, a bar chart for sectoral comparisons and a simple table for exact values. Use clear units, consistent scales and an informative title. Specify whether the displayed growth rate is year-on-year, quarter-on-quarter or another measure.
+
+## Quality assurance checklist
+
+- Reconcile the totals with the source.
+- Review missing or duplicate observations.
+- Check formulas against a small hand calculation.
+- Preserve source definitions and retrieval dates.
+- Label the chart with the correct unit and observation period.
+- Separate factual observations from analytical interpretation.
+
+Excel is effective for inspection, transformation and communication. For a large or highly repetitive project, consider an auditable workflow in an appropriate statistical environment and maintain clear documentation.

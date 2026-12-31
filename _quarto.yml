@@ -1,0 +1,67 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Sunni"
+  description: "Economic policy analyst. Applied macroeconomics, international trade and development."
+  site-url: "https://muhammadsunni-debug.github.io"
+  favicon: images/favicon.png
+  navbar:
+    background: transparent
+    pinned: true
+    search: false
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: projects.qmd
+        text: Projects
+      - href: writing.qmd
+        text: Writing
+      - href: presentations.qmd
+        text: Talks
+      - href: teaching.qmd
+        text: Teaching
+      - text: About
+        menu:
+          - href: awards.qmd
+            text: Awards & Development
+          - href: contact.qmd
+            text: CV & Contact
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/ismailsunnimuhammad/
+        aria-label: LinkedIn
+      - icon: person-badge
+        href: https://orcid.org/0000-0002-1899-5144
+        aria-label: ORCID
+  page-footer:
+    border: false
+    left: "© 2026 Muhammad Ismail Sunni"
+    right: "Views are my own. Built with [Quarto](https://quarto.org)."
+
+format:
+  html:
+    theme:
+      light: [default, custom.scss]
+      dark: [default, custom.scss, custom-dark.scss]
+    toc: false
+    anchor-sections: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    page-layout: full
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    include-after-body:
+      text: |
+        <script>
+        document.addEventListener("DOMContentLoaded",function(){
+          var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.08});
+          document.querySelectorAll(".reveal").forEach(function(n){io.observe(n)});
+        });
+        </script>

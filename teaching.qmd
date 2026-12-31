@@ -1,0 +1,44 @@
+---
+title: "Teaching & Learning Resources"
+---
+
+I have experience in English-language instruction and academic communication. I also use applied economic analysis and data visualisation in my professional and research work. This page brings together my teaching experience and personal learning resources.
+
+## Teaching experience
+
+### IELTS Tutor — Kobi Education
+
+May 2023–January 2025 | Jakarta, Indonesia (remote, part-time)
+
+Designed and delivered more than 1,070 hours of IELTS preparation for approximately 650 learners. My work included planning lessons, evaluating speaking and writing performance, providing individualised feedback and designing study plans tailored to learners’ needs.
+
+Instruction covered:
+
+- IELTS Academic Writing, including argument development, task response, coherence and grammatical accuracy.
+- IELTS Speaking, including fluency, lexical resource, grammatical range and pronunciation.
+- Reading and listening strategies, test preparation and progress assessment.
+- Individual feedback and practical language-improvement plans.
+
+## Research and professional skills
+
+My analytical work involves EViews, Microsoft Excel, CEIC, quantitative economic analysis, time-series and panel-data methods, economic indicators, policy research and data visualisation. I have also completed training in Excel-based data analysis and Power BI dashboards.
+
+## Learning resources
+
+The following notes are introductory, personal learning materials for students and practitioners. They are not a record of university courses I have taught or official training supplied by my employer. They are intended to illustrate general analytical and learning approaches using public or hypothetical information.
+
+### Applied economics and data analysis
+
+- [Reading High-Frequency Economic Indicators](resources/macro-indicators.qmd). A practical framework for interpreting indicators of household demand, investment and economic activity.
+- [Measuring Import Concentration and Supplier Dependence](resources/trade-concentration.qmd). A short guide to product-level trade shares, concentration measures and their limitations.
+- [Excel for Economic Data Analysis](resources/excel-economic-data.qmd). A workflow for cleaning, transforming and visualising economic datasets.
+
+### English-language learning
+
+- [IELTS Writing and Speaking: A Practical Learning Framework](resources/ielts-learning.qmd). A guide to deliberate practice, self-assessment and targeted revision.
+
+## Workshops and professional development
+
+I have participated in and coordinated professional development activities, including the Dekonas–AMRO ARTEMIS workshop on global trade and macroeconomic resilience, the BREAD–IGC PhD-level political economy course, and training in Excel and data analysis.
+
+Further information on these activities, fellowships and certifications is available under [Awards & Development](awards.qmd).

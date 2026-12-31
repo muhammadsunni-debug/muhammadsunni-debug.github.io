@@ -1,0 +1,53 @@
+---
+title: "Measuring Import Concentration and Supplier Dependence"
+---
+
+This note introduces a product-level approach to screening concentrated import sources. It is motivated by my research interest in trade vulnerability and economic security. Illustrations use hypothetical data rather than unpublished research results.
+
+## Why concentration matters
+
+Imports from a dominant supplier may be efficient in normal conditions, but limited alternatives can increase exposure to disruptions. Concentration is not itself proof of vulnerability: the importance of a product, domestic production, substitution possibilities, logistics and inventory matter as well.
+
+## Data and preparation
+
+A useful dataset contains the year, reporting economy, partner economy, product code (preferably at a consistently defined level of the Harmonized System), import value and unit. The researcher should reconcile product-code revisions and distinguish genuine zero trade from missing observations.
+
+Public starting points include [UN Comtrade](https://comtradeplus.un.org/) and [World Integrated Trade Solution (WITS)](https://wits.worldbank.org/).
+
+## Three simple measures
+
+For each product:
+
+- **Top-supplier share:** import value from the largest supplying partner divided by total imports of that product.
+- **Top-three supplier share:** cumulative share of the three largest suppliers.
+- **Herfindahl–Hirschman Index (HHI):** sum of the squared import shares of all supplying partners, using shares expressed as fractions. HHI approaches 1 under a single supplier.
+
+## Worked example (hypothetical)
+
+| Supplier | Import value (million USD) | Share |
+|---|---:|---:|
+| A | 60 | 60% |
+| B | 25 | 25% |
+| C | 15 | 15% |
+| Total | 100 | 100% |
+
+Top-supplier share = 60%.
+
+HHI = 0.60² + 0.25² + 0.15² = 0.445.
+
+If shares change to 40%, 35% and 25%, HHI falls to 0.345. This is consistent with a more diversified supplier structure, holding other conditions constant. Whether it is more resilient depends on the independence and reliability of alternatives.
+
+## A practical screening workflow
+
+1. Consolidate data by product and origin.
+2. Calculate import shares, concentration measures and the value of trade exposed to each supplier.
+3. Add measures of import dependency where reliable domestic production data are available.
+4. Identify product categories of particular economic or social importance.
+5. Test alternative supplier availability, costs, market capacity and logistical constraints.
+6. Run sensitivity checks across years, product definitions and concentration thresholds.
+
+This basic screen can be extended using additional indicators or a composite index, including principal component analysis (PCA) where appropriate. Method choices should be transparent and checked for robustness.
+
+## Interpretation
+
+A high concentration measure is a signal for further investigation, not an automatic recommendation for import restrictions. A policy response should weigh reliability, costs, competitiveness and the availability of credible alternatives.

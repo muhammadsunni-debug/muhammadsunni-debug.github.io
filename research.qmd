@@ -1,0 +1,76 @@
+---
+title: "Research & Publications"
+---
+
+My research interests span applied macroeconomics, international trade, labour markets, development economics and sustainable development. Below are my published academic contributions, theses and selected policy-related research outputs. Ongoing and submitted manuscripts are listed separately under [Projects](projects.qmd).
+
+## Peer-reviewed journal articles
+
+### 2024
+
+- Nisa’, M., & **Sunni, M. I.** (2024). Internet Users and Macroeconomic Factors’ Impact on Indonesia-Malaysia Islamic Finance Index. *Jurnal Ekonomi dan Bisnis Islam (Journal of Islamic Economics and Business), 10*(1). [DOI](https://doi.org/10.20473/jebis.v10i1.48772) · [UIII repository](https://repository.uiii.ac.id/items/055a6b8d-851c-4b25-a97f-a535e931ca50).  
+  The study examines connections between internet access, macroeconomic indicators and the development of Islamic finance in Indonesia and Malaysia.
+
+- **Sunni, M. I.**, Wanof, M. I., & Wijaya, A. K. (2024). Do Household Consumption and Literacy Rate Impact the Fluctuation of the Unemployment in Indonesia? *JAMPE (Journal of Asset Management and Public Economy), 3*(1), 14–30. [DOI](https://doi.org/10.12928/jampe.v3i1.9016).  
+  The paper investigates the relationships between consumption, education, labour force participation and unemployment in Indonesia.
+
+### 2022
+
+- Sofiana, N. E., **Sunni, M. I.**, & Wijaya, A. K. (2022). Nyinglar Sasalad Ceremony as a Local Wisdom of Cireundeu Indigenous Group in Dealing with Covid-19. *Heritage of Nusantara: International Journal of Religious Literature and Heritage, 11*(2), 238–266. [DOI](https://doi.org/10.31291/hn.v11i2.640).  
+  The article explores community institutions, local practices and responses to the COVID-19 pandemic in Cireundeu.
+
+### 2021
+
+- Sofiana, N. E., & **Sunni, M. I.** (2021). The Application of Article 53 of KHI (Islamic Law Compilation) Regarding Pregnant Marriage in Lottery Marriage. *Jurnal Ilmiah Al-Syir’ah, 19*(1), 122–135. [DOI](https://doi.org/10.30984/jis.v19i1.1453).  
+  This interdisciplinary article examines questions about marriage and family law in an Indonesian local context.
+
+## Peer-reviewed conference proceedings
+
+- Nisa’, M., & **Sunni, M. I.** (2023). Probing the Nexus of Trade, FDI, HDI, Non-renewable Energy, Subsidy and Globalization on Carbon Emission in ASEAN Countries: Evidence from Panel Estimations. In *Proceedings of the 2022 Brawijaya International Conference (BIC 2022)* (pp. 69–80). Atlantis Press. [DOI](https://doi.org/10.2991/978-94-6463-140-1_8).  
+  The analysis explores relationships between economic, social and energy-related variables and carbon emissions across selected ASEAN economies. Presented in 2022; proceedings published on 30 April 2023.
+
+## Theses
+
+### Master’s thesis (2023)
+
+**The Determinants of Carbon Emission Intensity on Socio-Economic Indicators: A Causal Analysis in the ASEAN Region**
+
+M.A. thesis, Faculty of Economics and Business, Universitas Islam Internasional Indonesia (UIII).
+
+Supervisors: Herbert Hasudungan (main supervisor) and Fajar Bambang Hirawan, Ph.D. (co-supervisor).
+
+The research investigates the socioeconomic determinants of carbon emission intensity in ASEAN and considers the relationship between economic development and environmental outcomes.
+
+[University repository](https://repository.uiii.ac.id/items/e1400d31-939e-4159-9b50-41d138ead6d7/full) · [UIII thesis profile](https://profiles.uiii.ac.id/supervisees/muhammad-ismail-sunni)
+
+### Undergraduate thesis (2019)
+
+**Analysis of SERVQUAL and Six Sigma Methods as Efforts of Service Quality Improvement in Study Program of Management of University of Muhammadiyah Ponorogo**
+
+Bachelor of Economics thesis, Universitas Muhammadiyah Ponorogo. The study applies service-quality and process-improvement methods to a higher-education setting.
+
+## Books and book chapters
+
+### Chapter contribution
+
+**The Role of Palm Oil in National Resilience and Sustainable Development**
+
+Chapter VIII in *Menuju Kejayaan Sawit 2045*. Contributed as chapter author during the 2023–2024 research period at Lemhannas RI, in collaboration with GAPKI. The chapter discusses the role of the palm oil sector in national resilience and sustainable development.
+
+### Collaborative book contribution
+
+**Melawan Kemiskinan Ekstrem: Menuju Titik Nol**
+
+Contributed to research and authorship during 2023–2024 at Lemhannas RI, in collaboration with SIGMAPHI Research Centre. The project examines extreme poverty in Indonesia.
+
+## Policy research and briefs
+
+**Strategic Study on Enhancing Water Resilience in Addressing Climate Change** — Lemhannas RI, preparation for the 2024 World Water Forum. Contributed to the policy brief and Terms of Reference.
+
+My professional policy-research work includes macroeconomic surveillance, sectoral analysis, household consumption, trade resilience and institutional research. See [Projects](projects.qmd) for descriptions of these contributions. Internal reports and materials are not reproduced on this website unless authorised for public release.
+
+## Works in progress
+
+My ongoing research manuscripts and conference papers are listed on the [Projects](projects.qmd) page, with their respective statuses. Research-informed opinion pieces and article submissions are listed under [Policy Writing](writing.qmd).
+
+For publication records, see my [ORCID profile](https://orcid.org/0000-0002-1899-5144).

@@ -1,0 +1,129 @@
+---
+title: "Projects & Ongoing Research"
+---
+
+My work combines applied economic analysis, policy research and independent academic projects. This page separates institutional work from personal research manuscripts and past professional projects.
+
+## Current applied policy work
+
+### Indonesia’s National Economic Council (Dekonas) — December 2024–present
+
+As an economic policy analyst, I contribute to evidence-based monitoring and analysis of Indonesia’s economic performance and its exposure to external developments.
+
+- **Macroeconomic surveillance and business-cycle monitoring.** Monitor domestic and global indicators, contribute to leading-index construction and analyse economic developments for policy briefings.
+- **Household consumption and investment nowcasting.** Contribute to the assessment of high-frequency indicators of household consumption and gross fixed capital formation (GFCF), with attention to demand conditions, financing and investment composition.
+- **Investment and consumption monitoring.** Prepare regular investment and consumption briefs, macroeconomic chartbooks and ad hoc analytical material for senior leadership.
+- **International macroeconomics and external balance.** Contribute to analyses of balance-of-payments developments, commodity and geopolitical shocks, external vulnerability and documentation of a behavioural equilibrium exchange rate (BEER) model.
+- **Thematic policy analysis.** Contribute to research on agricultural productivity, trade misinvoicing and the socioeconomic implications of illegal online gambling.
+- **Institutional collaboration.** Supported the preparation and coordination of the Dekonas–AMRO ARTEMIS workshop on global trade and macroeconomic resilience in November 2026.
+
+These descriptions summarise the scope of my work, not the contents of confidential documents or official policy positions.
+
+### Local energy action — December 2026–January 2027
+
+I was selected for the Local Energy Action Fellowship (LEAF) organised by CELIOS. The programme is relevant to my interests in local energy policy, sustainable development and the economic dimensions of the energy transition. It is ongoing as of 28 December 2026.
+
+## Working papers and research manuscripts
+
+### Macroeconomics, consumption, investment and employment
+
+**Who hires when households spend? Consumption, investment and formal versus informal employment in Indonesia**
+
+2026 — Presented at IFLP–ICDSOS. Manuscript in preparation for journal submission.
+
+This paper examines how household consumption and investment relate to employment, distinguishing formal and informal segments of Indonesia’s labour market. The study explores the implications of the composition of aggregate demand for employment outcomes.
+
+**Buried in Concrete: How Aggregation Hides Monetary Transmission to Indonesian Investment**
+
+2026 — Presented at the 10th ICEB. Publication status not confirmed.
+
+The research considers whether an aggregate measure of investment obscures differences in the way monetary conditions affect its underlying components.
+
+**Anchored but Adrift: Consumption, Investment, and the Growth of Indonesia’s Capital Market**
+
+2026 — Revised full paper accepted and presented at TCMBC. Proceedings publication pending confirmation.
+
+The paper investigates how consumption and investment relate to Indonesia’s capital-market development within a broader macroeconomic framework.
+
+### Trade vulnerability, food and energy security
+
+**Ketahanan Pangan dan Energi sebagai Amanat Pasal 33: Risiko Pemasok Tunggal dan Arah Pokok-Pokok Haluan Negara**
+
+2026 — Presented at KONAS; working manuscript.
+
+The analysis considers concentrated food and energy import sources and their implications for national economic resilience and long-term development policy.
+
+**When a Strategic Partnership Has Yet to Become an Economic Force: Indonesia, South Korea, and the Vulnerabilities Behind Global Supply Chains**
+
+2026 — Research-based op-ed manuscript.
+
+The study uses product-level trade data to assess import concentration and possible supplier diversification. It addresses the economic implications of supply-chain exposure in Indonesia–South Korea relations.
+
+**Importing the Grid: Equipment Supply Security for Grid Integration in Indonesia and ASEAN**
+
+2026 — Abstract submitted to REGRID Integration Asia 2027; decision pending.
+
+The research explores supply-chain risks associated with equipment required to integrate regional electricity systems, with a focus on Indonesia and ASEAN.
+
+### Palm oil, agriculture and industrial policy
+
+**Growing Old Before Growing Better: The Two Margins of Indonesian Palm Oil and the Replanting Gap**
+
+2026 — Revised manuscript submitted to JESSD. Publication not yet confirmed.
+
+The study examines the ageing structure of oil palm plantations and the challenges of improving productivity through replanting.
+
+**Does the Earmark Bind? Statutory Purpose and Actual Allocation of Indonesia’s Palm Oil Levy**
+
+2026 — Presented at the 7th CSS. Publication status not confirmed.
+
+The paper looks at how the palm oil levy is allocated relative to its statutory objectives and the policy trade-offs associated with prioritising different uses of the funds.
+
+**The Mandate Takes Twice: Fiscal and Physical Claims of Indonesia’s Palm Oil Blending Programme**
+
+2026 — Working manuscript.
+
+The paper examines the fiscal and commodity-balance implications of Indonesia’s biodiesel blending programme, including trade-offs for food security and smallholder replanting.
+
+## Past professional projects
+
+### BRI Danareksa (BRIDS) — November 2023–November 2024
+
+**Sectoral Analysis of Four Key Agribusiness Sectors**
+
+As a public policy analyst, I assessed economic and regulatory developments across crude palm oil, rice, livestock and fisheries. The work included sectoral and financial analysis, surveys of producers and consumers, policy presentations, expert discussions and preparation of research deliverables.
+
+**Crude Palm Oil Credit-Scoring Training Module**
+
+Developed a CPO credit-scoring learning module and assessment materials in collaboration with BRI Corporate University, drawing on sectoral research and industry considerations.
+
+**Territorial Opportunities Analysis of Indonesia’s New Capital (IKN)**
+
+Contributed to a banking feasibility study and territorial analysis of IKN, including regional economic trends, urbanisation, infrastructure, opportunities and risks, and consumer perspectives on the new capital.
+
+### Lembaga Ketahanan Nasional Republik Indonesia (Lemhannas RI) — November 2023–November 2024
+
+**Research on extreme poverty and national resilience.** Contributed to the research and collaborative authorship of *Melawan Kemiskinan Ekstrem: Menuju Titik Nol* with SIGMAPHI Research Centre.
+
+**Palm oil and sustainable development.** Authored Chapter VIII, “The Role of Palm Oil in National Resilience and Sustainable Development”, in *Menuju Kejayaan Sawit 2045*, in collaboration with GAPKI.
+
+**Water resilience and climate change.** Prepared a policy brief and Terms of Reference for a strategic study ahead of the 2024 World Water Forum.
+
+**Marine carbon sinks.** Prepared research discussion materials for expert engagement on Indonesia’s marine carbon-sink potential in the context of net-zero emissions.
+
+**Jewellery industry research.** Translated research findings on the Indonesian and ASEAN jewellery industry in 2023.
+
+### Indonesia Business Council (IBC) — May–November 2024
+
+As an associate editor, I supported peer review and assessment of policy-research manuscripts for the Financial Development Studies initial report series, including:
+
+- Increasing MSME Access to Credit through Collateral Assets and Credit Information Systems.
+- Enhancing Financial Efficiency through Banking Consolidation.
+
+These were editorial contributions, rather than publications claimed as my own authorship.
+
+## Research status
+
+Manuscript statuses reflect the latest information available to me as of 28 December 2026. A presented or submitted paper is not treated as a published article unless a publication record is available.
+
+See [Research & Publications](research.qmd) for my published research and [Presentations](presentations.qmd) for the conference record.

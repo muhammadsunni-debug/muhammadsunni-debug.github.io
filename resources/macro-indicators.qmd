@@ -1,0 +1,45 @@
+---
+title: "Reading High-Frequency Economic Indicators"
+---
+
+This introductory note outlines a workflow for building a timely view of economic activity from indicators published at different frequencies. It is intended as a practical learning resource, not a description of a proprietary forecasting system or an official forecast.
+
+## What are high-frequency indicators?
+
+Quarterly GDP is indispensable, but it arrives with a lag. Monthly and weekly indicators can help form an earlier picture of how demand, production and financing conditions are evolving. They should be treated as signals, rather than substitutes for the national accounts.
+
+## Choosing indicators
+
+| Area | Illustrative indicators | Interpretation |
+|---|---|---|
+| Household demand | Retail sales, consumer confidence, vehicle sales | Purchasing conditions and household sentiment |
+| Investment | Capital goods imports, cement sales, commercial credit | Activity related to equipment and construction |
+| Production | Manufacturing PMI, industrial production, electricity consumption | Production conditions and business activity |
+| External sector | Exports, imports, exchange rate | Exposure to global demand and external financing |
+| Financial conditions | Lending rates, credit growth, policy rates | Financing costs and access |
+
+Choose indicators by economic relevance, timeliness, historical coverage and consistency. Distinguish hard data (observed transactions) from survey indicators (expectations or sentiment).
+
+## A simple workflow
+
+1. Define the target variable, such as real household consumption or gross fixed capital formation.
+2. Assemble a time series of candidate indicators from public statistical sources.
+3. Check frequency, units, seasonal effects and missing values. Preserve the original source and release dates.
+4. Transform the data consistently. Year-on-year and month-on-month rates answer different questions.
+5. Compare each signal with the target and examine stability across different economic periods.
+6. Build a small dashboard and a narrative: which indicators point in the same direction, and which disagree?
+7. Validate any forecasting model against data available at the relevant historical dates. Avoid using future observations unintentionally.
+
+## Worked example (hypothetical)
+
+Suppose an illustrative retail sales index is 100 in January last year and 105 in January this year.
+
+Year-on-year growth = (105 / 100 − 1) × 100 = 5%.
+
+If vehicle sales decline at the same time, the signals are mixed. A defensible interpretation is that retail spending strengthened while demand for a particular durable-goods category weakened. Additional evidence is needed before drawing conclusions about total household consumption.
+
+## Limitations
+
+GDP components may be affected by purchasing power, inflation, revisions, holidays, changing coverage and sectoral composition. A useful dashboard makes uncertainty visible rather than concealing it. Correlation with GDP is a starting point, not proof of causation.
+
+Suggested public sources: [Statistics Indonesia (BPS)](https://www.bps.go.id/) and [Bank Indonesia](https://www.bi.go.id/). Use the release calendars and methodological notes that accompany each indicator.
