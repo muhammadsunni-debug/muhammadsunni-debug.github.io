@@ -520,3 +520,22 @@ main.content table { display:block; max-width:100%; overflow-x:auto; }
 .dock a::after { content:attr(data-t); position:absolute; left:calc(100% + 16px); top:50%; transform:translateY(-50%) scale(calc(1 / var(--s))); transform-origin:left center; white-space:nowrap; font-size:.8rem; font-weight:600; padding:.3rem .7rem; border-radius:8px; background:var(--ink); color:var(--bg); opacity:0; pointer-events:none; transition:opacity .15s; }
 .dock a:hover::after { opacity:1; }
 @media (max-width:1100px){ .dock{display:none;} }
+
+/* shocks page: banners, toc dock, non-italic labels */
+main.content .ev-cols h4, main.content .ev-less h4, .ev-cols h4 { font-style:normal; }
+.ev-art { margin:-1.4rem -1.5rem 1.1rem; height:150px; overflow:hidden; border-radius:6px 6px 0 0; border-bottom:1px solid var(--line); }
+.ev-art svg { display:block; width:100%; height:100%; }
+.ev-art .bg { fill:var(--sand); }
+.ev-art .yr { font-family:var(--serif); font-size:74px; fill:var(--cocoa); opacity:.1; }
+.ev-art .a { fill:var(--cocoa); } .ev-art .b { fill:var(--mocha); } .ev-art .c { fill:var(--clay); } .ev-art .d { fill:var(--paper); } .ev-art .e { fill:var(--gold); }
+.ev-art .ls { stroke-width:6; stroke-linecap:round; stroke-linejoin:round; fill:none; }
+.ev-art .ls.a { stroke:var(--cocoa); } .ev-art .ls.b { stroke:var(--mocha); } .ev-art .ls.c { stroke:var(--clay); } .ev-art .ls.d { stroke:var(--paper); stroke-width:5; } .ev-art .ls.e { stroke:var(--gold); }
+.ev-art polyline.ls:not([class*=" "]) , .ev-art .ls:not(.a):not(.b):not(.c):not(.d):not(.e) { stroke:var(--mocha); }
+.ev-art .big { font-family:var(--serif); font-size:52px; fill:var(--sand); }
+.ev-art .ti { font-family:var(--sans); font-size:13px; letter-spacing:.14em; text-transform:uppercase; fill:var(--mocha); }
+.dock.toc { gap:5px; padding:10px 7px; border-radius:22px; max-height:92vh; }
+.dock.toc a { width:32px; height:32px; border-radius:10px; font-size:.74rem; }
+.dock.toc a b { font-weight:700; font-size:.72rem; letter-spacing:.02em; }
+.dock.toc a svg { width:17px; height:17px; }
+@media (max-height:820px){ .dock.toc{gap:3px;padding:8px 6px;} .dock.toc a{width:27px;height:27px;border-radius:8px;} .dock.toc a b{font-size:.64rem;} .dock.toc a svg{width:14px;height:14px;} }
+.dock a.on { background:var(--gold)!important; color:#fff; } .dock.toc a.on b { color:#fff; }
