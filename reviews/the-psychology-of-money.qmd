@@ -3,7 +3,7 @@ title: "The Psychology of Money"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b18.webp" alt="The Psychology of Money"></div><div><span class="rv-kick">Book review. Morgan Housel, 2020</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b18.webp" alt="The Psychology of Money"></div><div><span class="rv-kick">Featured review. Morgan Housel, 2020</span></div></div>
 ```
 
 | | |
@@ -14,39 +14,53 @@ title: "The Psychology of Money"
 | **Field** | Beyond textbooks |
 | **Publisher, edition and ISBN** | Vary by edition. Check the edition you own |
 
+## Why it deserves your attention
+
+Housel argues that how you behave with money matters more than how much you know about it. The book is a set of short essays on luck, risk, greed, patience and humility, and it has found a wide audience because it says plainly what many experienced investors know and textbooks skip.
+
 ## Angle of this review
 
-Practical. This note reads the book through economics.
+Practical and behavioural. The review explains the argument, tests it against cases and shows how to use it in economic analysis.
 
-## Theme and main topic
+## The argument in brief
 
-How behaviour, uncertainty and long-term thinking shape financial decisions.
+The main claim is that financial outcomes depend less on intelligence than on behaviour, and that behaviour is shaped by personal history, emotion and luck. People experience different economic eras and so form different beliefs about risk. The book stresses the power of compounding, the importance of staying in the game, the role of tail events in determining long-run returns, the value of a margin of safety, and the difference between getting wealthy and staying wealthy. It also argues that knowing what is enough protects against taking risks that do not need to be taken.
 
-## Synopsis
+## How the book is built
 
-Morgan Housel builds the case in The Psychology of Money around one question. How behaviour, uncertainty and long-term thinking shape financial decisions. The discussion moves from the core argument to the evidence that supports it, and the conclusions are meant to be argued with, not simply accepted.
+The book has about twenty short chapters, each centred on a theme and illustrated with anecdotes from finance and history. It is not a technical book and does not give investment recommendations. Its tone is reflective, and the chapters can be read in any order.
 
-## The author
+## Why it still matters today
 
-Morgan Housel. Credibility rests on the author's published research and on how openly the book shows its sources. Read the notes and references before trusting a headline claim.
+The book resonates in an era of easy retail trading, social media finance and volatile assets. Many new investors entered markets in recent years, and the book's warnings about overconfidence, herd behaviour and the role of luck are timely.
 
-## Structure and style
+## Using it in economic analysis
 
-The chapters build on one another, so reading in order helps. Expect an argument-led style. Use the contents page to jump to the parts that match your research question.
+For economists, it offers a bridge between behavioural finance research and practical communication. The stories correspond to concepts such as present bias, loss aversion, survivorship bias and the difference between ex ante and ex post rationality. Analysts working on household finance or retail investors can use these ideas to interpret data on participation, turnover and the response of households to volatility. In Indonesia, where the number of capital market investors has grown rapidly and many are young and new to markets, understanding behaviour is essential for designing financial literacy programmes and consumer protection. The book also helps explain why households may hold low-yield assets or avoid markets after bad experiences.
 
-## Strengths and weaknesses
+## A worked case
 
-**Strength.** It gives a clear argument that a reader can test against evidence and other authors.
+Consider using transaction data on retail investors if accessible, or survey evidence. Look at how trading frequency, holding periods and asset choices change after large market moves, and whether newer investors behave differently from experienced ones. Compare with the book's claims on patience and risk. A finding that trading spikes after sharp rises and that returns are lower for frequent traders would match the behavioural account and could motivate disclosure or education measures.
 
-**Limitation.** Every book selects its evidence. Read it alongside a contrasting source before relying on a single claim.
+## A critical assessment
 
-## Who should read it
+The book is anecdotal, based on a few well-known examples, and it mostly reflects the American context and experience of a long bull market. It lacks systematic evidence and does not address structural issues such as inequality of access to financial products. Some advice, such as focusing on savings rates, is easier for those with higher incomes. Readers should treat it as a source of hypotheses and reflection, not as a scientific study.
 
-Students and practitioners in the field of beyond textbooks who want a serious starting point. Pair it with an opposing view to keep your own judgement independent.
+## Who should read it and what to read next
+
+Read it as a short, reflective complement to technical finance. It suits students, young professionals and policy staff working on financial inclusion or literacy. Follow it with behavioural finance research by Kahneman, Thaler and Barberis.
+
+For the academic background, read Kahneman's Thinking, Fast and Slow and Thaler's Misbehaving. For evidence on individual investors, see work by Barber and Odean. These show how the intuitions in the book are tested.
+
+## Questions to carry away
+
+1. Which behavioural bias most affects the investors or households you study?
+2. How do differing life experiences change risk attitudes across generations?
+3. What policy tools could reduce harmful behaviour without restricting access?
 
 ## Verdict
 
-Recommended as part of a balanced reading list. Read The Psychology of Money critically, take notes on the argument and check the key claims against data.
+A thoughtful and accessible book on behaviour. Pair it with empirical research before drawing policy lessons.
 
 
 

@@ -3,7 +3,7 @@ title: "The Rise and Fall of American Growth"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b09.webp" alt="The Rise and Fall of American Growth"></div><div><span class="rv-kick">Book review. Robert J. Gordon, 2016</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b09.webp" alt="The Rise and Fall of American Growth"></div><div><span class="rv-kick">Featured review. Robert J. Gordon, 2016</span></div></div>
 ```
 
 | | |
@@ -14,39 +14,53 @@ title: "The Rise and Fall of American Growth"
 | **Field** | Economic history |
 | **Publisher, edition and ISBN** | Vary by edition. Check the edition you own |
 
+## Why it deserves your attention
+
+Gordon's central claim is provocative. The decades between 1870 and 1970 were a special century in which a cluster of inventions transformed daily life, and that pace of progress may not repeat. The book is long and rich in detail, yet the argument is simple enough to shape a debate about the future of growth, including the current discussion of artificial intelligence.
+
 ## Angle of this review
 
-Historical. This note reads the book through long-run divergence and the forces behind it.
+Historical and analytical. The review explains the argument, tests it against cases and shows how to use it in economic analysis.
 
-## Theme and main topic
+## The argument in brief
 
-How transformative innovations changed living standards, and whether digital technology can repeat them.
+Gordon argues that the second industrial revolution, based on electricity, the internal combustion engine, running water, sanitation, chemicals and communications, produced a one-time leap in living standards and productivity growth. Growth in total factor productivity was much higher in the mid twentieth century than in the decades since. The digital revolution, he argues, has been less transformative in its overall effect. He also describes six headwinds that will slow growth, namely demographics, education, inequality, globalisation, energy and environment, and household and government debt.
 
-## Synopsis
+## How the book is built
 
-Robert J. Gordon builds the case in The Rise and Fall of American Growth around one question. How transformative innovations changed living standards, and whether digital technology can repeat them. The discussion moves from the core argument to the evidence that supports it, and the conclusions are meant to be argued with, not simply accepted.
+The first part describes how life changed, with chapters on food, clothing, housing, transport, communication, health and work. The second part discusses the causes and the slowdown, and the last part considers the future and the headwinds. The household-level detail, such as the end of hauling water or the change in the daily routine of housework, makes the economic data vivid.
 
-## The author
+## Why it still matters today
 
-Robert J. Gordon. Credibility rests on the author's published research and on how openly the book shows its sources. Read the notes and references before trusting a headline claim.
+The book anchors the debate about whether new technology, especially artificial intelligence, will revive productivity growth. Gordon is the leading sceptic, and optimists such as Brynjolfsson and Mokyr argue that measurement problems and delayed adoption hide gains. The headwinds framework is also relevant to discussion of ageing societies and high debt.
 
-## Structure and style
+## Using it in economic analysis
 
-The chapters build on one another, so reading in order helps. Expect an argument-led style. Use the contents page to jump to the parts that match your research question.
+The book is a practical guide to thinking about productivity. It reminds analysts to separate labour productivity from total factor productivity, and to consider that major technologies often take decades to show up in statistics. For Indonesia, the logic can be applied to the demographic dividend, since the headwinds of ageing and education are central to the medium-term growth outlook. It also helps in assessing claims about digital transformation. One can ask which of the effects Gordon attributes to earlier inventions, such as sanitation, electrification and transport, remain to be realised in parts of Indonesia, and how large a gain from basic infrastructure could be relative to frontier technologies. This reframes policy priorities from a focus on novelty toward a focus on diffusion.
 
-## Strengths and weaknesses
+## A worked case
 
-**Strength.** It gives a clear argument that a reader can test against evidence and other authors.
+Apply Gordon's headwinds to a country projection. Take a medium-term growth forecast and decompose it into labour input, capital and productivity. Then ask how each of the headwinds affects each component. Ageing reduces labour force growth, education gains may be slowing, inequality may reduce human capital accumulation for lower-income groups, debt limits fiscal space, and energy and environmental costs may raise the price of production. An analyst can test the forecast's assumptions against historical productivity growth rates and ask whether the assumed rebound in productivity is consistent with past experience. The result is a more transparent forecast with clearly stated assumptions, and a discussion of which policies, such as education reform or investment in diffusion of basic infrastructure, could offset the headwinds.
 
-**Limitation.** Every book selects its evidence. Read it alongside a contrasting source before relying on a single claim.
+## A critical assessment
 
-## Who should read it
+Critics argue that Gordon underestimates the consumer benefits of digital goods that are hard to measure, and that the timing of general purpose technologies makes predictions uncertain. The book focuses on the United States, so its lessons for emerging economies need translation. At over seven hundred pages it is also long, and many readers will prefer the summary chapters.
 
-Students and practitioners in the field of economic history who want a serious starting point. Pair it with an opposing view to keep your own judgement independent.
+## Who should read it and what to read next
+
+Read it if you follow productivity, innovation or long-run growth. It suits economists, policy analysts and general readers who enjoy social history. Read the introduction and conclusion first, then select the chapters closest to your interests.
+
+For the optimistic side, read Brynjolfsson and McAfee on the second machine age and Mokyr on the culture of technological progress. For measurement, read work on the productivity paradox and on the value of free digital goods. For emerging economies, Rodrik's work on premature deindustrialisation provides a relevant contrast to Gordon's American case.
+
+## Questions to carry away
+
+1. Which of the headwinds matters most for the economy you study?
+2. How would you measure the productivity gains from a new technology that is free to users?
+3. Which basic technologies have not yet diffused fully in your country, and what would diffusion add?
 
 ## Verdict
 
-Recommended as part of a balanced reading list. Read The Rise and Fall of American Growth critically, take notes on the argument and check the key claims against data.
+An ambitious and influential account of growth. Its scepticism is a valuable counterweight in a field prone to technological optimism.
 
 
 

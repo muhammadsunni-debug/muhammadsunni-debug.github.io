@@ -3,7 +3,7 @@ title: "The Ascent of Money"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b10.webp" alt="The Ascent of Money"></div><div><span class="rv-kick">Book review. Niall Ferguson, 2008</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b10.webp" alt="The Ascent of Money"></div><div><span class="rv-kick">Featured review. Niall Ferguson, 2008</span></div></div>
 ```
 
 | | |
@@ -14,39 +14,53 @@ title: "The Ascent of Money"
 | **Field** | Economic history |
 | **Publisher, edition and ISBN** | Vary by edition. Check the edition you own |
 
+## Why it deserves your attention
+
+Ferguson presents financial history as a story of innovations that let people borrow, lend, insure and invest more efficiently, and of the crises that follow when those innovations outrun understanding. It is accessible, wide-ranging and full of characters, which makes it a good way into financial history for readers who find textbooks dry.
+
 ## Angle of this review
 
-Historical. This note reads the book through long-run divergence and the forces behind it.
+Historical and practical. The review explains the argument, tests it against cases and shows how to use it in economic analysis.
 
-## Theme and main topic
+## The argument in brief
 
-Money, credit, bonds, insurance and crises across history, as a backdrop to modern finance.
+The book follows the main building blocks of finance. Credit and debt began with money lending, bonds grew with city states and the Rothschilds, equities developed with joint-stock companies and early bubbles such as the Mississippi scheme, insurance spread risk, and real estate became the basis of household wealth. Ferguson argues that finance is central to human progress but that it is prone to boom and bust because of human behaviour and institutional weakness. The last chapters discuss global finance, including the term Chimerica, used for the linked economies of China and America.
 
-## Synopsis
+## How the book is built
 
-Niall Ferguson builds the case in The Ascent of Money around one question. Money, credit, bonds, insurance and crises across history, as a backdrop to modern finance. The discussion moves from the core argument to the evidence that supports it, and the conclusions are meant to be argued with, not simply accepted.
+Each chapter takes one financial instrument, traces its origin, and follows it to a recent crisis. The book was written just before the global financial crisis and finished as it unfolded, so it reads as both a history and a prelude. The style is journalistic, with vivid anecdotes, which helps retention but requires caution on details.
 
-## The author
+## Why it still matters today
 
-Niall Ferguson. Credibility rests on the author's published research and on how openly the book shows its sources. Read the notes and references before trusting a headline claim.
+The recurring themes of leverage, asset bubbles, moral hazard and regulatory lag remain central. The book also provides context for current discussions of digital assets, shadow banking, sovereign debt and financial stability.
 
-## Structure and style
+## Using it in economic analysis
 
-The chapters build on one another, so reading in order helps. Expect an argument-led style. Use the contents page to jump to the parts that match your research question.
+For an economist, the book offers a repertoire of historical analogies. When you assess a credit boom, a bond market stress or an equity valuation surge, you can compare it with earlier episodes and identify which features are familiar. Indonesia provides its own cases, including the Asian financial crisis of 1997 to 1998 and the subsequent bank restructuring, and the development of the government securities market, which is discussed in domestic databases of auction results. The book also supports teaching, since it explains to non-specialists why bond yields, equity flows and insurance coverage matter. A good exercise is to take one instrument and map its development in Indonesia against the historical stages Ferguson describes.
 
-## Strengths and weaknesses
+## A worked case
 
-**Strength.** It gives a clear argument that a reader can test against evidence and other authors.
+Use the book's structure to audit a financial system. For each of the five building blocks, ask how developed it is, who provides it, and where the vulnerabilities lie. For credit, examine household and corporate leverage and the share of lending to risky segments. For bonds, examine the investor base, foreign ownership and the maturity structure. For equities, look at market depth and the role of retail investors. For insurance, check coverage and the strength of insurers. For property, examine price trends and the link to bank balance sheets. An analyst who compiles these indicators for Indonesia can draw a map of strengths and weak points, and compare it with the historical episodes in the book to judge which vulnerabilities seem most relevant today.
 
-**Limitation.** Every book selects its evidence. Read it alongside a contrasting source before relying on a single claim.
+## A critical assessment
 
-## Who should read it
+Historians and economists criticise the book for simplification, for pushing a narrative of cyclical recurrence, and for glossing over details on some episodes. Some arguments, such as those on Chimerica, were influential but later debated. It is a narrative introduction, not a rigorous treatment, so it should be supplemented with academic sources like Kindleberger's work on manias and crashes.
 
-Students and practitioners in the field of economic history who want a serious starting point. Pair it with an opposing view to keep your own judgement independent.
+## Who should read it and what to read next
+
+Read it as a lively introduction for students, journalists and policy staff. It is especially useful for those who need to communicate financial concepts to a broad audience. Pair it with a textbook on money and banking and with data on your own financial system.
+
+For rigorous treatments of financial crises, read Kindleberger on manias, panics and crashes and Reinhart and Rogoff on eight centuries of financial folly. For the Asian crisis, read Radelet and Sachs, and for the Indonesian case, the central bank and IMF retrospectives. These provide the data and analysis that the narrative approach of Ferguson leaves out.
+
+## Questions to carry away
+
+1. Which historical episode most resembles the market stress you are analysing?
+2. How did regulation change after earlier crises, and what gaps remained?
+3. Which financial instrument in your country is least understood by the public, and why does that matter?
 
 ## Verdict
 
-Recommended as part of a balanced reading list. Read The Ascent of Money critically, take notes on the argument and check the key claims against data.
+A readable and broad introduction to financial history. Use it for orientation and analogy, then check the details in specialist sources.
 
 
 

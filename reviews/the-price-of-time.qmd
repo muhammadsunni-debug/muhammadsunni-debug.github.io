@@ -3,7 +3,7 @@ title: "The Price of Time"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b19.webp" alt="The Price of Time"></div><div><span class="rv-kick">Book review. Edward Chancellor, 2022</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b19.webp" alt="The Price of Time"></div><div><span class="rv-kick">Featured review. Edward Chancellor, 2022</span></div></div>
 ```
 
 | | |
@@ -14,39 +14,53 @@ title: "The Price of Time"
 | **Field** | Beyond textbooks |
 | **Publisher, edition and ISBN** | Vary by edition. Check the edition you own |
 
+## Why it deserves your attention
+
+Interest is the price of time, and Chancellor argues that for more than a decade it was set too low. The book is a historical and polemical account of how interest rates shape economic life, and it appeared just before the global tightening of 2022, which made its warnings feel unusually timely.
+
 ## Angle of this review
 
-Practical. This note reads the book through economics.
+Historical and critical. The review explains the argument, tests it against cases and shows how to use it in economic analysis.
 
-## Theme and main topic
+## The argument in brief
 
-A historical argument about interest rates, credit and speculative cycles, to read critically.
+The author contends that the suppression of interest rates to very low or negative levels after the global financial crisis distorted the economy. Cheap credit, he argues, inflated asset prices, sustained unproductive firms, encouraged leverage and speculative behaviour, and widened inequality by boosting asset owners. He traces the history of thinking about interest from ancient rules against usury through Adam Smith, Wicksell and the Austrian school to modern central banking, and argues that a market-determined rate plays a vital role in allocating capital.
 
-## Synopsis
+## How the book is built
 
-Edward Chancellor builds the case in The Price of Time around one question. A historical argument about interest rates, credit and speculative cycles, to read critically. The discussion moves from the core argument to the evidence that supports it, and the conclusions are meant to be argued with, not simply accepted.
+The book begins with the history of interest, then examines the classical and neoclassical theories, and turns to episodes such as Japan's lost decades, the railway mania, the dot-com bubble and the post-2008 period. It ends with a critique of contemporary monetary policy and a call for normalisation. The presentation is narrative and opinionated.
 
-## The author
+## Why it still matters today
 
-Edward Chancellor. Credibility rests on the author's published research and on how openly the book shows its sources. Read the notes and references before trusting a headline claim.
+The debates on the natural rate of interest, zombie firms, the effects of quantitative easing and the risk of financial instability when rates rise are central to current monetary economics. The book offers one influential side of those debates.
 
-## Structure and style
+## Using it in economic analysis
 
-The chapters build on one another, so reading in order helps. Expect an argument-led style. Use the contents page to jump to the parts that match your research question.
+To use the book well, treat it as a structured set of hypotheses to test. For example, does a prolonged period of low rates correlate with a rise in firms that cannot cover interest from earnings, and with weaker productivity growth. Does credit growth accelerate and then reverse. These questions can be examined with firm-level data, credit statistics and asset valuations. For Indonesia, with a policy rate set in a different context from advanced economies, the analysis could focus on how global rate cycles transmit through capital flows, exchange rates and bond yields, and whether domestic lending responds. The concept of a natural rate of interest is also central to assessing whether policy is tight or loose.
 
-## Strengths and weaknesses
+## A worked case
 
-**Strength.** It gives a clear argument that a reader can test against evidence and other authors.
+Construct a simple dashboard. Include the policy rate, inflation, a proxy for the neutral rate, credit growth and a measure of corporate interest coverage. Track them through a cycle of rate changes, and consider how each moved. Compare the outcomes with the book's predictions about the build-up of fragilities during low rates and their exposure when rates rise. This provides a structured way to evaluate the thesis with local data instead of relying on narrative.
 
-**Limitation.** Every book selects its evidence. Read it alongside a contrasting source before relying on a single claim.
+## A critical assessment
 
-## Who should read it
+Economists criticise the book for one-sided arguments. Other explanations for low rates, such as ageing, high savings and lower productivity growth, suggest that central banks followed rather than caused the decline in the natural rate. The link between low rates and specific harms is debated, and the evidence on zombie firms and misallocation is mixed. The post-2021 inflation also showed that policy can be too loose in another sense. Read the book as a strong argument, not as a consensus.
 
-Students and practitioners in the field of beyond textbooks who want a serious starting point. Pair it with an opposing view to keep your own judgement independent.
+## Who should read it and what to read next
+
+Read it if you follow monetary policy and financial stability. It suits analysts and advanced students. Balance it with mainstream accounts of secular stagnation and the global savings glut.
+
+For the mainstream view, read work by Summers on secular stagnation, Bernanke on the savings glut and Laubach and Williams on the natural rate. The contrast helps isolate what is evidence and what is interpretation.
+
+## Questions to carry away
+
+1. What evidence would show that low rates caused misallocation instead of reflecting weak fundamentals?
+2. How does the global rate cycle transmit to your economy?
+3. What indicators would warn that financial fragility is building?
 
 ## Verdict
 
-Recommended as part of a balanced reading list. Read The Price of Time critically, take notes on the argument and check the key claims against data.
+A forceful and informative argument. Use it to stress-test your views on monetary policy.
 
 
 

@@ -3,7 +3,7 @@ title: "Why Nations Fail"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b11.webp" alt="Why Nations Fail"></div><div><span class="rv-kick">Book review. Daron Acemoglu and James A. Robinson, 2012</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b11.webp" alt="Why Nations Fail"></div><div><span class="rv-kick">Featured review. Daron Acemoglu and James A. Robinson, 2012</span></div></div>
 ```
 
 | | |
@@ -14,39 +14,53 @@ title: "Why Nations Fail"
 | **Field** | Political economy |
 | **Publisher, edition and ISBN** | Vary by edition. Check the edition you own |
 
+## Why it deserves your attention
+
+Few books in recent economics have been as widely read by policymakers as this one, and the authors received the 2024 Nobel Memorial Prize in economics together with Simon Johnson for their work on how institutions shape prosperity. Its opening image is memorable. The town of Nogales is split by a border, yet the two halves, in Arizona and in Sonora, differ sharply in income, health and public services. Geography and culture are the same. What differs, the authors say, are the rules under which people live.
+
 ## Angle of this review
 
-Comparative. This note reads the book through how institutions and power shape economic outcomes.
+Thematic and critical. The review explains the argument, tests it against cases and shows how to use it in economic analysis.
 
-## Theme and main topic
+## The argument in brief
 
-Inclusive and extractive institutions as an explanation of prosperity. Compare with accounts of state capacity.
+The argument separates inclusive from extractive institutions. Inclusive economic institutions protect property, enforce contracts and allow people to start firms and choose careers. They depend on inclusive political institutions that spread power widely and constrain rulers. Extractive institutions concentrate power and channel the gains to a narrow elite, which blunts incentives to invest and innovate. The authors add that extractive systems can grow for a while, for instance by moving resources into industry under command, but such growth is fragile because it does not create the creative destruction that sustains it. Institutions change at critical junctures, such as the Black Death or the Glorious Revolution, when existing equilibria are shaken.
 
-## Synopsis
+## How the book is built
 
-Daron Acemoglu and James A. Robinson builds the case in Why Nations Fail around one question. Inclusive and extractive institutions as an explanation of prosperity. Compare with accounts of state capacity. The discussion moves from the core argument to the evidence that supports it, and the conclusions are meant to be argued with, not simply accepted.
+The book moves through history and regions in short, story-driven chapters. It covers the Roman Empire, Venice, the Spanish colonies, Botswana, the Congo, North and South Korea, China and the Soviet Union, and shows how small early differences became large through feedback loops they call virtuous and vicious circles. It builds on academic work, including the well-known paper on settler mortality and colonial institutions, but avoids equations and is written for a general audience.
 
-## The author
+## Why it still matters today
 
-Daron Acemoglu and James A. Robinson. Credibility rests on the author's published research and on how openly the book shows its sources. Read the notes and references before trusting a headline claim.
+Institutions remain at the centre of development policy. Debates on anti-corruption agencies, judicial independence, competitive politics, data transparency and the rule of law all draw on this framework. It also feeds into current arguments about whether technological change will concentrate or spread power, a theme the authors pursued in later work.
 
-## Structure and style
+## Using it in economic analysis
 
-The chapters build on one another, so reading in order helps. Expect an argument-led style. Use the contents page to jump to the parts that match your research question.
+As an analytical tool the book encourages you to ask, for any reform proposal, who gains, who loses and who can block it. That question separates technocratic fixes that fail in practice from those with a political base. For an analyst studying Indonesia, the contrast between growth under a centralised regime and the decentralisation and competitive politics that followed 1998 provides a rich testing ground. One can examine whether regions with stronger local accountability show better public service outcomes, whether anti-corruption bodies maintain independence, and whether business licensing reforms actually reduce the discretion of officials. Comparing provinces or districts on institutional indicators and on outcomes such as infrastructure quality or investment is a natural empirical extension.
 
-## Strengths and weaknesses
+## A worked case
 
-**Strength.** It gives a clear argument that a reader can test against evidence and other authors.
+A practical exercise is to evaluate a resource-sector reform through the extractive-inclusive lens. List the decision rights, such as who grants licences, who collects revenue and who audits. Identify the beneficiaries of the current arrangement and the groups that could gain from reform. Check whether the reform widens or narrows access, for example by making licensing transparent or by keeping it discretionary. Then look for observable implications, such as changes in the number of new entrants, in concentration ratios and in the share of revenue reaching public budgets. If indicators show concentrated control even after the reform, the framework would predict limited gains.
 
-**Limitation.** Every book selects its evidence. Read it alongside a contrasting source before relying on a single claim.
+## A critical assessment
 
-## Who should read it
+The book has drawn serious criticism. Jeffrey Sachs argues that geography, disease and technology diffusion matter more than the authors allow. Francis Fukuyama and others say that state capacity and the sequencing of institutions are underplayed, since strong states preceded democracy in successful cases. China's rapid growth under limited political openness is the standard challenge, and the authors respond that it is not sustainable without change, a prediction that remains open. Empirical work by Glaeser and coauthors questions whether institutions cause growth or reflect it. The book's simple dichotomy also leaves a lot of variation unexplained.
 
-Students and practitioners in the field of political economy who want a serious starting point. Pair it with an opposing view to keep your own judgement independent.
+## Who should read it and what to read next
+
+Read it as a starting point for institutional economics and political economy. It is suited to students, policymakers and journalists. Follow it with the academic papers by the authors and with critiques, and compare it with The Dictator's Handbook, which reaches related conclusions through the logic of political survival.
+
+Compare with Fukuyama on political order, Sachs on geography and with North, Wallis and Weingast on limited access orders. Reading them together shows how social scientists test competing explanations for the same historical pattern.
+
+## Questions to carry away
+
+1. Which institutions matter most for investment in the sector you study, and who controls them?
+2. What observable outcomes would distinguish an extractive from an inclusive arrangement in a given reform?
+3. How would you test whether institutions cause growth instead of the reverse?
 
 ## Verdict
 
-Recommended as part of a balanced reading list. Read Why Nations Fail critically, take notes on the argument and check the key claims against data.
+Influential, readable and open to challenge. Read it for the framework and read the critics for the evidence.
 
 
 

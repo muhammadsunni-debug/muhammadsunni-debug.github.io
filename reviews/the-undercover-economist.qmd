@@ -3,7 +3,7 @@ title: "The Undercover Economist"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b17.webp" alt="The Undercover Economist"></div><div><span class="rv-kick">Book review. Tim Harford, 2005</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b17.webp" alt="The Undercover Economist"></div><div><span class="rv-kick">Featured review. Tim Harford, 2005</span></div></div>
 ```
 
 | | |
@@ -14,39 +14,53 @@ title: "The Undercover Economist"
 | **Field** | Beyond textbooks |
 | **Publisher, edition and ISBN** | Vary by edition. Check the edition you own |
 
+## Why it deserves your attention
+
+Harford takes a cup of coffee and a city street as his laboratory. The book shows that the logic of scarcity, pricing, information and strategy is visible in everyday life, and it explains it with clarity and humour. It is one of the best books to give someone who says economics sounds dull.
+
 ## Angle of this review
 
-Practical. This note reads the book through economics.
+Practical and explanatory. The review explains the argument, tests it against cases and shows how to use it in economic analysis.
 
-## Theme and main topic
+## The argument in brief
 
-Uses ordinary markets to explain scarcity, pricing, information and strategy.
+The book argues that many puzzles of daily life, such as why coffee costs what it does, why some products are cheaper in poorer neighbourhoods, why used cars can be bad buys and why traffic jams form, have clear economic explanations. Scarcity forces choice, prices carry information, markets can fail when information is uneven or when costs are imposed on others, and good design of rules and auctions can improve outcomes. It weaves these ideas into a coherent view that markets are powerful but require good institutions.
 
-## Synopsis
+## How the book is built
 
-Tim Harford builds the case in The Undercover Economist around one question. Uses ordinary markets to explain scarcity, pricing, information and strategy. The discussion moves from the core argument to the evidence that supports it, and the conclusions are meant to be argued with, not simply accepted.
+Chapters cover scarcity and rents, supermarkets and pricing, information problems such as adverse selection, the economics of cities and traffic, strategy and auctions, trade and development, and the nature of economic growth. The approach is narrative, using short case studies, and ends with a discussion of global inequality and institutions.
 
-## The author
+## Why it still matters today
 
-Tim Harford. Credibility rests on the author's published research and on how openly the book shows its sources. Read the notes and references before trusting a headline claim.
+The book's topics remain live. Dynamic pricing in ride-hailing, congestion charging, platform markets and the design of spectrum auctions all draw on the same concepts. It also helps readers interpret policy claims about markets, subsidies and regulation.
 
-## Structure and style
+## Using it in economic analysis
 
-The chapters build on one another, so reading in order helps. Expect an argument-led style. Use the contents page to jump to the parts that match your research question.
+For analysts, the book is a communication tool. It provides analogies and examples for explaining complex ideas to non-economists, such as colleagues, ministers and the public. It also offers practical prompts, such as asking what the marginal decision maker faces, how information is distributed, and what the design of a market or auction implies for efficiency. Governments, including Indonesia's, have used auctions for allocating spectrum and for procuring services, and the design principles discussed in the book apply to examining such processes. Road pricing and parking policy in large cities such as Jakarta are another area where the logic of scarcity and externalities speaks directly.
 
-## Strengths and weaknesses
+## A worked case
 
-**Strength.** It gives a clear argument that a reader can test against evidence and other authors.
+Take congestion in a large city. Describe road space as a scarce resource and ask who pays the cost of an extra vehicle. Show how the private cost of a trip is below the social cost, and illustrate how a charge could align the two. Then gather data on travel times, vehicle counts and alternatives, and estimate how a modest charge might change behaviour. Consider distributional effects and how revenue might be used. This is a typical way of applying the book's reasoning to a live policy question.
 
-**Limitation.** Every book selects its evidence. Read it alongside a contrasting source before relying on a single claim.
+## A critical assessment
 
-## Who should read it
+As an introduction, the book simplifies. It leans toward a market-friendly view and does not deeply examine critiques of markets or of the methods used. The chapter on development is brief, and some arguments are stylised. The examples are largely from the United Kingdom and United States, so readers need to adapt them to local contexts.
 
-Students and practitioners in the field of beyond textbooks who want a serious starting point. Pair it with an opposing view to keep your own judgement independent.
+## Who should read it and what to read next
+
+Read it for pleasure and as a primer. It suits students, professionals in other fields and anyone who wants a friendly entry to economics. Follow it with a principles textbook and then a more advanced study of the area that interests you.
+
+Harford's later book The Logic of Life and his writing on evidence are good follow-ups. For auction design and market design more broadly, see work by Milgrom and Roth, both recipients of the Nobel prize.
+
+## Questions to carry away
+
+1. Which everyday price in your city has an economic explanation you could not have given a year ago?
+2. What information problem affects a market you follow?
+3. How would you explain a subsidy or a tax to a non-economist using an everyday example?
 
 ## Verdict
 
-Recommended as part of a balanced reading list. Read The Undercover Economist critically, take notes on the argument and check the key claims against data.
+An engaging and accurate primer. Use it to sharpen intuition and to improve how you explain economics.
 
 
 

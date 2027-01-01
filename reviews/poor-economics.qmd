@@ -3,7 +3,7 @@ title: "Poor Economics"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b01.webp" alt="Poor Economics"></div><div><span class="rv-kick">Book review. Abhijit V. Banerjee and Esther Duflo, 2011</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b01.webp" alt="Poor Economics"></div><div><span class="rv-kick">Featured review. Abhijit V. Banerjee and Esther Duflo, 2011</span></div></div>
 ```
 
 | | |
@@ -14,39 +14,53 @@ title: "Poor Economics"
 | **Field** | Development economics |
 | **Publisher, edition and ISBN** | Vary by edition. Check the edition you own |
 
+## Why it deserves your attention
+
+Few books change how a profession argues with itself. Poor Economics did. It took a question that usually invites sweeping slogans, why are poor people poor and what should be done, and replaced it with a patient habit of asking what the evidence on a specific intervention actually shows. The authors later shared the 2019 Nobel Memorial Prize with Michael Kremer for this experimental approach, so reading the book is also reading the founding statement of a research programme that now shapes aid budgets, ministries and the way graduate students are trained.
+
 ## Angle of this review
 
-Thematic. This note reads the book through poverty, growth and institutions in developing countries.
+Thematic and methodological. The review explains the argument, tests it against cases and shows how to use it in economic analysis.
 
-## Theme and main topic
+## The argument in brief
 
-How careful empirical research changes our understanding of poverty, health, education and household decisions.
+The central claim is that the poor are not a puzzle to be solved by one big idea. They are ordinary decision makers facing unusual constraints: little information, tiny and irregular incomes, weak access to credit and insurance, and institutions that treat them badly. The book walks through food, health, education, family size, saving, borrowing and entrepreneurship, and at each step asks why a sensible person might choose what looks irrational from outside. Its recurring answer is that small frictions, such as a fee, a delay or a confusing rule, can change behaviour enormously, and that policy works best when it is designed around those frictions rather than around assumptions about what the poor should want.
 
-## Synopsis
+## How the book is built
 
-Abhijit V. Banerjee and Esther Duflo builds the case in Poor Economics around one question. How careful empirical research changes our understanding of poverty, health, education and household decisions. The discussion moves from the core argument to the evidence that supports it, and the conclusions are meant to be argued with, not simply accepted.
+Each chapter pairs a puzzle with field evidence, often from randomised trials the authors or their colleagues ran in India, Kenya, Indonesia and elsewhere. Examples include whether free or subsidised bed nets get used, why immunisation camps with a small incentive raise coverage, and how remedial teaching that focuses on what children actually know can lift learning. The prose is narrative and humane, with vivid households and vendors. The structure is deliberately modular, so you can read the chapter on health or on microfinance alone and still follow the logic.
 
-## The author
+## Why it still matters today
 
-Abhijit V. Banerjee and Esther Duflo. Credibility rests on the author's published research and on how openly the book shows its sources. Read the notes and references before trusting a headline claim.
+The book matters more, not less, with time. Governments now routinely ask whether a cash transfer, a school programme or a digital platform has been tested, and many evaluation units and research labs exist because of this tradition. The same questions arise in current debates on conditional cash transfers, food assistance targeting, digital payments and learning loss after the pandemic. It also set the language of a broader field, with terms such as nudges, take-up, targeting errors and scale-up now standard in policy memos.
 
-## Structure and style
+## Using it in economic analysis
 
-The chapters build on one another, so reading in order helps. Expect an argument-led style. Use the contents page to jump to the parts that match your research question.
+For an economic analyst the practical gain is a disciplined way to read policy claims. Before trusting a programme's promised effect, ask what the counterfactual is, who was actually reached, and how large the effect is relative to cost. Indonesian cases make this concrete. A field experiment on the national rice subsidy found that giving households clear information about their entitlements, through social security cards, increased the subsidy they received. Another experiment compared community-based and proxy-means targeting for cash transfers and showed that the two methods trade off accuracy against local legitimacy. Both results speak directly to how Program Keluarga Harapan and later food assistance schemes should be designed and audited. The book also trains a useful instinct for unit economics. Asking what a programme costs per additional child enrolled or per additional life year is often more informative than reporting total spending.
 
-## Strengths and weaknesses
+## A worked case
 
-**Strength.** It gives a clear argument that a reader can test against evidence and other authors.
+Consider a worked example an analyst could run today. Suppose a ministry wants to raise immunisation coverage in remote districts. The book's lesson is to start with the friction, not the slogan. Survey evidence may show that parents value vaccination but face long travel, unreliable clinics and uncertain schedules. The Rajasthan immunisation experiment described in the book found that reliable camps plus a small gift of lentils raised full immunisation sharply, at a modest cost per additional child. An analyst would then compute cost per additional fully immunised child, compare it with alternatives such as training nurses or improving supply, and check whether effects persisted after the incentive ended. Doing this teaches three habits at once. Define the outcome precisely, compare against a credible counterfactual, and express results as cost-effectiveness so that a finance ministry can rank options. The same template applies to school feeding, digital cash transfers and job training.
 
-**Limitation.** Every book selects its evidence. Read it alongside a contrasting source before relying on a single claim.
+## A critical assessment
 
-## Who should read it
+The approach has serious critics, and a thorough reader should know them. Angus Deaton and others argue that a randomised trial tells you about a particular place and time, so external validity is never guaranteed. Dani Rodrik and Lant Pritchett have argued that a focus on small, testable interventions can distract from growth, industrial policy and state capacity, which determine most long-run change. Others point to general equilibrium effects, since a programme that works at pilot scale can behave differently when a whole economy adopts it. The authors are aware of some of this, but the book's tone can make micro-level findings sound more portable than they are. Treat it as a method for asking better questions, not as a complete theory of development.
 
-Students and practitioners in the field of development economics who want a serious starting point. Pair it with an opposing view to keep your own judgement independent.
+## Who should read it and what to read next
+
+Read it if you want to understand the evidence revolution in development, or if you need a model of how to write about economics for non-specialists. It suits students, officials who commission evaluations, and researchers who want context before reading the technical trial literature. Read it with Development as Freedom for a values-based counterweight and with The Elusive Quest for Growth for a growth-centred critique. A good rhythm is one chapter, then one original paper from the trial it describes.
+
+The book sits at the centre of a lively debate, so it helps to read around it. Deaton's critique of randomised trials and the response by Banerjee and Duflo in the same journal pages frame the methodological dispute. The Indonesian studies on targeting and information in food subsidies show the approach applied at national scale. For growth and structure, read Rodrik on the limits of micro interventions. For the poverty trap question, the S-shaped curve discussion in the book connects to Ray's theoretical treatment, which is on this list. Together these readings give you both the practical toolkit and the reasons to stay humble about it.
+
+## Questions to carry away
+
+1. Which of the book's findings would you expect to travel to your own country, and which would not, and why?
+2. What would a randomised trial of a major national programme in your field look like, and what ethical or practical limits would it face?
+3. How does the book change the way you read a press release claiming a programme has cut poverty?
 
 ## Verdict
 
-Recommended as part of a balanced reading list. Read Poor Economics critically, take notes on the argument and check the key claims against data.
+A landmark that is both readable and influential. Read it for the questions it teaches you to ask, and read its critics to keep those questions honest.
 
 
 

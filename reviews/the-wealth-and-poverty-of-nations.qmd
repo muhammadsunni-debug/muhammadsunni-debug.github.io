@@ -3,7 +3,7 @@ title: "The Wealth and Poverty of Nations"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b08.webp" alt="The Wealth and Poverty of Nations"></div><div><span class="rv-kick">Book review. David S. Landes, 1998</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b08.webp" alt="The Wealth and Poverty of Nations"></div><div><span class="rv-kick">Featured review. David S. Landes, 1998</span></div></div>
 ```
 
 | | |
@@ -14,39 +14,53 @@ title: "The Wealth and Poverty of Nations"
 | **Field** | Economic history |
 | **Publisher, edition and ISBN** | Vary by edition. Check the edition you own |
 
+## Why it deserves your attention
+
+Landes wrote a sweeping and opinionated answer to the question of why some nations are rich and others poor. It covers a thousand years and several continents, and its strength is narrative range. Its weakness, which makes it a good book to read critically, is a confident emphasis on culture and geography that not all economists share.
+
 ## Angle of this review
 
-Historical. This note reads the book through long-run divergence and the forces behind it.
+Critical and historical. The review explains the argument, tests it against cases and shows how to use it in economic analysis.
 
-## Theme and main topic
+## The argument in brief
 
-A wide-ranging account of technology, institutions and divergence, worth reading critically.
+Landes argues that Europe's rise resulted from a mix of climate, institutions and, above all, culture. He points to inventions such as the mechanical clock and the printing press, to a tradition of open inquiry, and to values that supported work, thrift and honesty. He contrasts this with the Islamic world, China, India and Spain, where he sees institutions and attitudes that blocked innovation. Geography also features, with temperate climates and disease environments shaping the ability to work and invest.
 
-## Synopsis
+## How the book is built
 
-David S. Landes builds the case in The Wealth and Poverty of Nations around one question. A wide-ranging account of technology, institutions and divergence, worth reading critically. The discussion moves from the core argument to the evidence that supports it, and the conclusions are meant to be argued with, not simply accepted.
+The book proceeds through thematic and regional chapters. It begins with the impact of climate and geography, then moves through Europe's intellectual and technical history, the industrial revolution, imperialism and the later experience of Asia, Latin America and Africa. The prose is lively and argumentative, and it uses anecdotes freely, which makes it readable but requires checking.
 
-## The author
+## Why it still matters today
 
-David S. Landes. Credibility rests on the author's published research and on how openly the book shows its sources. Read the notes and references before trusting a headline claim.
+The culture-versus-institutions debate is still active. Work by Acemoglu and Robinson stresses institutions, while others return to culture, trust and norms as drivers of development. Landes is a useful representative of one side, and the book is a reminder that large narratives about national character deserve scrutiny.
 
-## Structure and style
+## Using it in economic analysis
 
-The chapters build on one another, so reading in order helps. Expect an argument-led style. Use the contents page to jump to the parts that match your research question.
+The book is valuable as a source of hypotheses. Each claim about values, institutions or climate can be turned into a testable question. For example, does trust in a society correlate with investment and growth, and what happens when institutions change but culture does not. For Indonesian analysis, it prompts discussion of how to treat culture in economic explanations without resorting to stereotypes, and how to compare the impact of colonial institutions, geography and policy choices. A practical exercise is to take one claim, such as the importance of time discipline, and look for data or natural experiments that could confirm or refute it.
 
-## Strengths and weaknesses
+## A worked case
 
-**Strength.** It gives a clear argument that a reader can test against evidence and other authors.
+Turn one of Landes's cultural claims into a research design. He argues that attitudes toward time and work mattered for industrial success. An analyst could operationalise this by using survey measures of trust and time preference, and relating them to investment rates or firm productivity across regions. The design would need to address reverse causation, since wealth can shape values, and omitted variables, since institutions and culture are correlated. Natural experiments such as historical boundaries that divide similar groups under different institutions could help. Even if the analysis does not settle the matter, it shows how to convert a grand narrative into testable propositions, which is a core skill of the applied economist.
 
-**Limitation.** Every book selects its evidence. Read it alongside a contrasting source before relying on a single claim.
+## A critical assessment
 
-## Who should read it
+The book is criticised for Eurocentrism, for deterministic arguments about culture and for selective use of examples. Pomeranz and Allen present alternative explanations, and many economists find cultural explanations hard to test and prone to circular reasoning. The treatment of non-European societies is sometimes dismissive. These criticisms are part of why reading the book alongside contrasting work is so instructive.
 
-Students and practitioners in the field of economic history who want a serious starting point. Pair it with an opposing view to keep your own judgement independent.
+## Who should read it and what to read next
+
+Read it for its breadth and as a case study in grand historical argument. It suits advanced undergraduates and general readers with an interest in history. Balance it with The Great Divergence and Why Nations Fail.
+
+For the modern literature on culture and economics, read Guiso, Sapienza and Zingales on culture and institutions, and Alesina and Giuliano on culture and development. Acemoglu and Robinson give the institutional counterargument. Reading these sources alongside Landes clarifies what evidence would be persuasive on each side.
+
+## Questions to carry away
+
+1. Which claim in the book can be tested with modern data, and how?
+2. How can economists take culture seriously without reducing it to stereotype?
+3. What evidence would convince you that institutions, not culture, drive the outcome Landes describes?
 
 ## Verdict
 
-Recommended as part of a balanced reading list. Read The Wealth and Poverty of Nations critically, take notes on the argument and check the key claims against data.
+Compelling and contestable. Read it as a provocative thesis to be tested, not as the last word.
 
 
 

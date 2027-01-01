@@ -3,7 +3,7 @@ title: "The Great Transformation"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b12.webp" alt="The Great Transformation"></div><div><span class="rv-kick">Book review. Karl Polanyi, 1944</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b12.webp" alt="The Great Transformation"></div><div><span class="rv-kick">Featured review. Karl Polanyi, 1944</span></div></div>
 ```
 
 | | |
@@ -14,39 +14,53 @@ title: "The Great Transformation"
 | **Field** | Political economy |
 | **Publisher, edition and ISBN** | Vary by edition. Check the edition you own |
 
+## Why it deserves your attention
+
+Polanyi wrote this book in the shadow of depression, fascism and war, and it asks why the liberal market order of the nineteenth century collapsed. His answer is surprising. The market economy, he argues, was not the natural outgrowth of human behaviour but a political project, and attempts to make society serve the market provoked protective reactions that eventually tore the system apart.
+
 ## Angle of this review
 
-Comparative. This note reads the book through how institutions and power shape economic outcomes.
+Historical and theoretical. The review explains the argument, tests it against cases and shows how to use it in economic analysis.
 
-## Theme and main topic
+## The argument in brief
 
-The political construction of market economies and the social responses they generate.
+The key concept is the fictitious commodity. Land, labour and money are not produced for sale, yet a self-regulating market requires them to be treated as if they were. Doing so exposes people and nature to the swings of price, which generates demands for protection. Polanyi calls this the double movement. Markets expand, and society resists through factory laws, tariffs, social insurance and central banking. The gold standard, which tied domestic policy to international finance, made it hard to reconcile these pressures and contributed to the crises of the 1920s and 1930s.
 
-## Synopsis
+## How the book is built
 
-Karl Polanyi builds the case in The Great Transformation around one question. The political construction of market economies and the social responses they generate. The discussion moves from the core argument to the evidence that supports it, and the conclusions are meant to be argued with, not simply accepted.
+The book is organised in three parts. The first analyses the international system, including the gold standard, the balance of power and liberal finance. The second describes the rise of the market economy in England, including the enclosure movement and the Poor Law debates. The third examines the protective counter-movement. The argument is historical and interpretive, with extensive use of English social history.
 
-## The author
+## Why it still matters today
 
-Karl Polanyi. Credibility rests on the author's published research and on how openly the book shows its sources. Read the notes and references before trusting a headline claim.
+The ideas reappear in discussions of globalisation backlash, labour market flexibility, climate transitions and the politics of debt. The concept of embeddedness, the idea that markets are shaped by social institutions, is used in sociology and economics alike. The double movement is a useful frame for understanding why populist movements arise when change is rapid and protections are weak.
 
-## Structure and style
+## Using it in economic analysis
 
-The chapters build on one another, so reading in order helps. Expect an argument-led style. Use the contents page to jump to the parts that match your research question.
+For economic analysis the book offers a way to think about the social limits of reform. When a policy commodifies something further, for example by liberalising labour rules, removing food price stabilisation or opening land markets, expect a reaction that could reshape the policy. Analysts can map which groups bear adjustment costs, what protections exist, and whether the reform is paired with compensation. In Indonesia, debates over labour law reform, fuel subsidy changes and agrarian conflict are cases where the double movement can be examined. Protest intensity, legal challenges and political responses provide observable indicators of how far a reform has moved ahead of social acceptance.
 
-## Strengths and weaknesses
+## A worked case
 
-**Strength.** It gives a clear argument that a reader can test against evidence and other authors.
+Take a fuel subsidy reform. List the channels of impact, including prices, transport costs, food prices and wages. Identify protected groups and the existing safety nets, and examine whether cash transfers or other compensation were announced and implemented before prices changed. Record the timeline of public reaction, and compare with the policy design. The framework predicts that reforms that expose households to price risk without protection are more likely to be reversed or diluted. Compare episodes with different sequencing to see whether the predictions hold.
 
-**Limitation.** Every book selects its evidence. Read it alongside a contrasting source before relying on a single claim.
+## A critical assessment
 
-## Who should read it
+Historians have challenged some of the book's factual claims, notably the account of the Speenhamland system and the claim that markets were largely absent before the nineteenth century. Economists note that the book gives little formal analysis and that some protective measures, such as tariffs, may have harmed growth. Polanyi's characterisation of classical liberalism is also seen as a caricature by defenders of market economies. Nonetheless, the central insight about the social embedding of markets has aged well.
 
-Students and practitioners in the field of political economy who want a serious starting point. Pair it with an opposing view to keep your own judgement independent.
+## Who should read it and what to read next
+
+Read selected chapters, especially those on the double movement and fictitious commodities, if you work on social policy, labour or political economy. Pair with Kicking Away the Ladder for the history of state intervention, and with Hayek's writings for the opposing view.
+
+For the other side, read Hayek's The Road to Serfdom. For modern discussions, read Rodrik's The Globalization Paradox, which echoes Polanyi, and Fred Block's introduction to the later edition.
+
+## Questions to carry away
+
+1. Which reform in your country treated land, labour or money as an ordinary commodity, and how did society respond?
+2. What protections would make a market reform politically sustainable?
+3. Is the double movement visible in your data, and through which indicators?
 
 ## Verdict
 
-Recommended as part of a balanced reading list. Read The Great Transformation critically, take notes on the argument and check the key claims against data.
+A demanding but rewarding classic. It teaches you to look beyond efficiency to legitimacy when judging reform.
 
 
 

@@ -3,7 +3,7 @@ title: "Capital in the Twenty-First Century"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b13.webp" alt="Capital in the Twenty-First Century"></div><div><span class="rv-kick">Book review. Thomas Piketty, 2014</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b13.webp" alt="Capital in the Twenty-First Century"></div><div><span class="rv-kick">Featured review. Thomas Piketty, 2014</span></div></div>
 ```
 
 | | |
@@ -14,39 +14,53 @@ title: "Capital in the Twenty-First Century"
 | **Field** | Political economy |
 | **Publisher, edition and ISBN** | Vary by edition. Check the edition you own |
 
+## Why it deserves your attention
+
+Piketty assembled long-run data on income and wealth from tax records across many countries, and the result reignited the global debate on inequality. The book became an unlikely bestseller, and whatever one thinks of its conclusions, it changed the standards for evidence on distribution by making historical series of top income shares and wealth-to-income ratios central to the discussion.
+
 ## Angle of this review
 
-Comparative. This note reads the book through how institutions and power shape economic outcomes.
+Empirical and critical. The review explains the argument, tests it against cases and shows how to use it in economic analysis.
 
-## Theme and main topic
+## The argument in brief
 
-Long-run data on wealth concentration and the distributional effects of capitalism.
+The book argues that when the rate of return on capital, r, exceeds the growth rate of the economy, g, wealth tends to concentrate, because returns to existing wealth outpace the growth of incomes. The mid-twentieth century compression of inequality, in his reading, was an exception caused by wars, depression, taxation and inflation. Without deliberate policy, such as progressive income and inheritance taxes and a global wealth tax, inequality may rise to levels reminiscent of the nineteenth century. He also relates the capital-to-income ratio to savings and growth rates through a simple dynamic relation.
 
-## Synopsis
+## How the book is built
 
-Thomas Piketty builds the case in Capital in the Twenty-First Century around one question. Long-run data on wealth concentration and the distributional effects of capitalism. The discussion moves from the core argument to the evidence that supports it, and the conclusions are meant to be argued with, not simply accepted.
+The book is organised into parts on income and capital, the dynamics of the capital-income ratio, the structure of inequality, and proposals for regulating capital. It presents large amounts of data through simple charts and supplements them with literary references from Austen and Balzac that illustrate what wealth meant in the past. The online data appendix and the World Inequality Database that grew from this work are valuable resources.
 
-## The author
+## Why it still matters today
 
-Thomas Piketty. Credibility rests on the author's published research and on how openly the book shows its sources. Read the notes and references before trusting a headline claim.
+Inequality, taxation of high wealth and inheritance, and the labour share of income remain prominent topics. The data infrastructure the project created is widely used for cross-country comparison. The book also informs debates on automation, market power and the distribution of gains from growth.
 
-## Structure and style
+## Using it in economic analysis
 
-The chapters build on one another, so reading in order helps. Expect an argument-led style. Use the contents page to jump to the parts that match your research question.
+Analysts can use the framework in several ways. First, use top income share and wealth-to-income data to put national inequality in comparative context, taking into account data limitations. Second, examine whether the relation between returns and growth makes sense for your own economy, by comparing returns on financial and real assets with nominal GDP growth. Third, think about policy, including property and inheritance taxation, and test how much revenue different designs could raise using administrative data. In Indonesia, the limited availability of tax micro data means that survey-based measures miss the top of the distribution, and that is a good example of why Piketty's use of tax records matters. Studying how capital gains, property and land are taxed, and how ownership is concentrated, follows naturally.
 
-## Strengths and weaknesses
+## A worked case
 
-**Strength.** It gives a clear argument that a reader can test against evidence and other authors.
+Construct a simple comparison. Gather recent average returns on a broad asset class, such as equities or bonds, and the growth rate of nominal GDP over the same period. Compare the gap with the book's claim, and consider that returns are taxed and that returns to small savers differ from returns to large ones. Then gather data on wealth concentration from whatever sources exist, such as property records or rich lists, and ask how the gap might translate into shares over time. The exercise reveals how sensitive the conclusion is to assumptions, which is itself a central part of the debate.
 
-**Limitation.** Every book selects its evidence. Read it alongside a contrasting source before relying on a single claim.
+## A critical assessment
 
-## Who should read it
+Critics raise several points. Matthew Rognlie argued that much of the rise in capital's share reflects housing and depreciation, so net returns are less striking. Acemoglu and Robinson criticise the lack of an institutional mechanism, and others note that r greater than g is not a law. Data for many countries are sparse, and the proposal for a global wealth tax is seen as politically unrealistic. Some economists also argue that the savings and growth response of the economy is more complex than the simple dynamics suggest.
 
-Students and practitioners in the field of political economy who want a serious starting point. Pair it with an opposing view to keep your own judgement independent.
+## Who should read it and what to read next
+
+Read the introduction and the chapters on top incomes and on policy first, then selected data chapters. It is valuable for students, analysts and anyone working on fiscal policy. Follow it with critical papers and with the World Inequality Database.
+
+Read Atkinson's Inequality: What Can Be Done, Milanovic on global inequality and the critical reviews in academic journals. Together they show how distribution research combines data, theory and normative debate.
+
+## Questions to carry away
+
+1. What data would you need to estimate wealth concentration in your country?
+2. How sensitive is the r versus g argument to taxation and to differences in returns by wealth level?
+3. Which tax instrument could be designed and administered effectively in your setting?
 
 ## Verdict
 
-Recommended as part of a balanced reading list. Read Capital in the Twenty-First Century critically, take notes on the argument and check the key claims against data.
+A landmark for its data and questions. Use its evidence carefully and engage with the critiques.
 
 
 

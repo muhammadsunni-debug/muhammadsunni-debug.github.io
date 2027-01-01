@@ -3,7 +3,7 @@ title: "Freakonomics"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b16.webp" alt="Freakonomics"></div><div><span class="rv-kick">Book review. Steven D. Levitt and Stephen J. Dubner, 2005</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b16.webp" alt="Freakonomics"></div><div><span class="rv-kick">Featured review. Steven D. Levitt and Stephen J. Dubner, 2005</span></div></div>
 ```
 
 | | |
@@ -14,39 +14,53 @@ title: "Freakonomics"
 | **Field** | Beyond textbooks |
 | **Publisher, edition and ISBN** | Vary by edition. Check the edition you own |
 
+## Why it deserves your attention
+
+Freakonomics made economics fashionable by showing that its tools can illuminate questions far from money, such as cheating teachers, drug gangs and baby names. What the book actually teaches is a habit of mind. Look for incentives, be suspicious of conventional wisdom and find data that can test an explanation.
+
 ## Angle of this review
 
-Practical. This note reads the book through economics.
+Practical and methodological. The review explains the argument, tests it against cases and shows how to use it in economic analysis.
 
-## Theme and main topic
+## The argument in brief
 
-Builds the habit of looking for incentives and testing explanations.
+The authors argue that economics is the study of incentives, and that most behaviour, even in odd settings, responds to them. Conventional wisdom is often wrong because it is based on assumption, and experts often exploit information asymmetries. The book suggests that cleverly chosen data, natural experiments and careful thinking can reveal hidden patterns. The chapters explore, among other topics, cheating among teachers and sumo wrestlers, the economics of drug dealing, the effect of parenting choices and the relationship between legalised abortion and crime.
 
-## Synopsis
+## How the book is built
 
-Steven D. Levitt and Stephen J. Dubner builds the case in Freakonomics around one question. Builds the habit of looking for incentives and testing explanations. The discussion moves from the core argument to the evidence that supports it, and the conclusions are meant to be argued with, not simply accepted.
+The book is a collection of loosely linked stories. Each starts with a puzzle, introduces the data and reasoning, and ends with a surprising conclusion. It is light and journalistic, with brief academic background on the researchers. It is divided into chapters rather than a single argument, so readers can sample.
 
-## The author
+## Why it still matters today
 
-Steven D. Levitt and Stephen J. Dubner. Credibility rests on the author's published research and on how openly the book shows its sources. Read the notes and references before trusting a headline claim.
+The style created a genre of popular economics and influenced how media and policymakers talk about evidence. The spirit lives on in the use of administrative data, randomised trials and natural experiments in policy research, and in the behavioural insights movement.
 
-## Structure and style
+## Using it in economic analysis
 
-The chapters build on one another, so reading in order helps. Expect an argument-led style. Use the contents page to jump to the parts that match your research question.
+The practical value is as training in empirical thinking. When you see a claim, ask what alternative explanations exist, what data could discriminate between them, and whether a natural experiment is available. In Indonesia, examples might include using cut-off rules in eligibility for a programme as a source of variation, examining whether incentives in performance-based bureaucracy lead to gaming of indicators, or studying how school exam changes alter behaviour. The chapter on cheating teachers also illustrates how to detect manipulation using patterns in data, a useful skill in reviewing statistics quality.
 
-## Strengths and weaknesses
+## A worked case
 
-**Strength.** It gives a clear argument that a reader can test against evidence and other authors.
+Try a small exercise inspired by the book. Choose a performance indicator used by an agency, such as reported completion rates or reported project progress. Think about what behaviour the indicator rewards, and what manipulation it invites. Look at the distribution of reported values for suspicious heaping at thresholds, or for implausible regularities. If there is bunching just above a threshold, it suggests gaming. This kind of forensic check is cheap and often revealing, and it is a direct application of the book's approach.
 
-**Limitation.** Every book selects its evidence. Read it alongside a contrasting source before relying on a single claim.
+## A critical assessment
 
-## Who should read it
+The book is a product of popularisation and has been criticised on several grounds. The abortion and crime argument has been challenged by studies that found coding errors and alternative explanations. Some findings have not replicated, and the book sometimes draws strong conclusions from single studies. The stories are entertaining, but they can leave the impression that cleverness alone is enough, when credible inference requires careful design and sometimes luck.
 
-Students and practitioners in the field of beyond textbooks who want a serious starting point. Pair it with an opposing view to keep your own judgement independent.
+## Who should read it and what to read next
+
+Read it for inspiration and as a gateway to empirical work. It suits undergraduates and general readers. After it, read a text on causal inference, so that the method behind the stories is clear.
+
+For serious follow-up, read Angrist and Pischke's Mastering Metrics, and the critical literature on replication in economics. The sequel books by the same authors extend the approach.
+
+## Questions to carry away
+
+1. Which incentive explains a puzzling behaviour in your field, and what data would test it?
+2. What evidence would convince you that a surprising result is real?
+3. Which statistic in your work might be gamed, and how would you detect it?
 
 ## Verdict
 
-Recommended as part of a balanced reading list. Read Freakonomics critically, take notes on the argument and check the key claims against data.
+A fun and stimulating introduction. Treat its stories as prompts to investigate, not as settled findings.
 
 
 

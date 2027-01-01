@@ -3,7 +3,7 @@ title: "Kicking Away the Ladder"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b15.webp" alt="Kicking Away the Ladder"></div><div><span class="rv-kick">Book review. Ha-Joon Chang, 2002</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b15.webp" alt="Kicking Away the Ladder"></div><div><span class="rv-kick">Featured review. Ha-Joon Chang, 2002</span></div></div>
 ```
 
 | | |
@@ -14,39 +14,53 @@ title: "Kicking Away the Ladder"
 | **Field** | Political economy |
 | **Publisher, edition and ISBN** | Vary by edition. Check the edition you own |
 
+## Why it deserves your attention
+
+Chang asks an uncomfortable question. Did today's rich countries get rich using the policies they now urge on poorer countries. His answer, based on economic history, is often no. The book argues that Britain, the United States, Germany and others used tariffs, subsidies and weak intellectual property enforcement while they developed, and then advocated free trade and strict rules once they had climbed to the top, thereby kicking away the ladder.
+
 ## Angle of this review
 
-Comparative. This note reads the book through how institutions and power shape economic outcomes.
+Historical and critical. The review explains the argument, tests it against cases and shows how to use it in economic analysis.
 
-## Theme and main topic
+## The argument in brief
 
-Asks whether rich countries followed the policies they now recommend. Relevant to industrial policy debates.
+The book distinguishes between the policies and the institutions of developed countries when they were developing and those recommended today. Chang shows that protection of infant industries was common, as were state support for strategic sectors and lax regulation of patents and foreign investment. He argues that today's good governance agenda, including strong property rights, independent central banks and democratic institutions, was also absent or partial in history, so requiring them of poor countries is unrealistic. The conclusion is that developing countries should retain policy space to use tools that worked in the past.
 
-## Synopsis
+## How the book is built
 
-Ha-Joon Chang builds the case in Kicking Away the Ladder around one question. Asks whether rich countries followed the policies they now recommend. Relevant to industrial policy debates. The discussion moves from the core argument to the evidence that supports it, and the conclusions are meant to be argued with, not simply accepted.
+The chapters cover trade and industrial policy, foreign investment, intellectual property, and institutions such as democracy, bureaucracy, and the financial system. Each compares past and present rules with historical evidence from Britain, the United States, Germany, Japan and East Asia. The later sections discuss the politics of the international economic order.
 
-## The author
+## Why it still matters today
 
-Ha-Joon Chang. Credibility rests on the author's published research and on how openly the book shows its sources. Read the notes and references before trusting a headline claim.
+Debates on industrial policy have returned in force, with tariffs, subsidies and local content requirements appearing in major economies. The book offers historical context for arguments on green subsidies, semiconductor support and reshoring. It also informs discussions about the rules of the World Trade Organization and trade agreements.
 
-## Structure and style
+## Using it in economic analysis
 
-The chapters build on one another, so reading in order helps. Expect an argument-led style. Use the contents page to jump to the parts that match your research question.
+In analysis, the book is a reminder to examine claimed best practices with historical evidence. For industrial policy evaluation, ask what the policy targets, how long it lasts, what performance conditions apply and how success is measured. Chang's own examples, such as export performance requirements in East Asia, provide useful criteria. For Indonesia, policies such as downstreaming of mineral exports and local content rules are natural subjects. One can compare them with historical cases on whether protection was temporary, tied to export discipline and backed by capability building, or whether it supported domestic production without pressure for efficiency. Measuring productivity, export sophistication and domestic value added gives evidence.
 
-## Strengths and weaknesses
+## A worked case
 
-**Strength.** It gives a clear argument that a reader can test against evidence and other authors.
+Assess a local content requirement by gathering data on the value added of the protected sector, the price of inputs for downstream users and exports over time. Compare with the historical criteria of the book, namely whether protection was time-limited, whether firms faced competition abroad and whether support was conditional on performance. If protection persists without export discipline, the historical record suggests higher risk of entrenched inefficiency. If the sector gains export share and technology, it resembles the successful cases.
 
-**Limitation.** Every book selects its evidence. Read it alongside a contrasting source before relying on a single claim.
+## A critical assessment
 
-## Who should read it
+Critics say the history is selective. Some argue that protection often hurt growth and that countries grew despite tariffs, not because of them, and that modern global value chains change the calculus. Studies of openness and growth suggest benefits from trade that Chang downplays. The book also does not provide a detailed manual on how to design good industrial policy or avoid capture, which is where many failures occur.
 
-Students and practitioners in the field of political economy who want a serious starting point. Pair it with an opposing view to keep your own judgement independent.
+## Who should read it and what to read next
+
+Read it for a counterweight to textbook trade advocacy and for historical evidence on state intervention. It suits policy analysts and students. Read it with Allen's global economic history and with empirical evaluations of industrial policy.
+
+For the economics of industrial policy, read Rodrik's work on industrial policy for the twenty-first century and the papers by Juhasz and others on modern evaluation. Chang's later book Bad Samaritans extends the argument to the current policy debate.
+
+## Questions to carry away
+
+1. Which historical case best resembles a policy you are evaluating, and what distinguished success from failure?
+2. How would you measure whether protection led to learning and productivity gains?
+3. What safeguards prevent industrial policy from being captured by incumbents?
 
 ## Verdict
 
-Recommended as part of a balanced reading list. Read Kicking Away the Ladder critically, take notes on the argument and check the key claims against data.
+A stimulating historical challenge. Its lessons are strongest when combined with modern evaluation methods.
 
 
 

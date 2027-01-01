@@ -3,7 +3,7 @@ title: "The Great Divergence"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b07.webp" alt="The Great Divergence"></div><div><span class="rv-kick">Book review. Kenneth Pomeranz, 2000</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b07.webp" alt="The Great Divergence"></div><div><span class="rv-kick">Featured review. Kenneth Pomeranz, 2000</span></div></div>
 ```
 
 | | |
@@ -14,39 +14,53 @@ title: "The Great Divergence"
 | **Field** | Economic history |
 | **Publisher, edition and ISBN** | Vary by edition. Check the edition you own |
 
+## Why it deserves your attention
+
+Pomeranz challenged the comfortable story that Europe was destined to industrialise first because of its culture or institutions. By comparing the most developed regions of China and Europe around 1800, he argued that they were much more alike than the older literature assumed, and that the great divergence in incomes came later and partly by circumstance. The book helped found what is often called the California School of economic history.
+
 ## Angle of this review
 
-Historical. This note reads the book through long-run divergence and the forces behind it.
+Historical and comparative. The review explains the argument, tests it against cases and shows how to use it in economic analysis.
 
-## Theme and main topic
+## The argument in brief
 
-Challenges Europe-centred accounts of industrialisation. Important for Asia-focused research.
+Pomeranz contends that the Yangzi Delta and England had comparable living standards, markets and commercial sophistication until roughly the late eighteenth century. Both faced ecological constraints, because land was needed for food, fuel, fibre and timber. England escaped the constraint through two advantages that were partly accidental. Coal deposits lay close to industrial centres and could substitute for wood, and the Americas supplied cheap land-intensive goods such as sugar and cotton through colonial and coercive systems, which he calls ghost acres. These eased the land constraint and allowed industrial growth to continue.
 
-## Synopsis
+## How the book is built
 
-Kenneth Pomeranz builds the case in The Great Divergence around one question. Challenges Europe-centred accounts of industrialisation. Important for Asia-focused research. The discussion moves from the core argument to the evidence that supports it, and the conclusions are meant to be argued with, not simply accepted.
+The book begins with careful comparisons of consumption, demography, capital markets and technology, then turns to ecological limits and the role of coal and the New World. It engages deeply with the data and with earlier interpretations, and it is detailed, so it is best read selectively. The later chapters discuss why China's core regions did not follow the same path.
 
-## The author
+## Why it still matters today
 
-Kenneth Pomeranz. Credibility rests on the author's published research and on how openly the book shows its sources. Read the notes and references before trusting a headline claim.
+The approach is especially relevant to Asia-focused work. It supports a view of global economic history as connected, in which the rise of one region depends on resource flows and coercion elsewhere. It also informs current debates on resource constraints, the energy transition and the conditions under which countries can sustain growth.
 
-## Structure and style
+## Using it in economic analysis
 
-The chapters build on one another, so reading in order helps. Expect an argument-led style. Use the contents page to jump to the parts that match your research question.
+For an economic analyst, the book teaches how to compare regions carefully rather than assuming differences from present outcomes. It is useful when investigating historical sources of divergence within Asia, including the role of colonial commodity systems in Java and Sumatra. It also encourages attention to resource constraints, such as land, energy and water, as limits on growth, which is a useful lens for today's discussions of land-intensive exports like palm oil and the competition between food, fuel and conservation. Its emphasis on windfalls and geography offers a counterpoint to purely institutional explanations, and is worth testing against data when you evaluate a country's growth history.
 
-## Strengths and weaknesses
+## A worked case
 
-**Strength.** It gives a clear argument that a reader can test against evidence and other authors.
+Use the comparison method on a modern regional question. Suppose you want to understand why one region of a country industrialised faster than another. Pomeranz's approach would begin by comparing the regions on the basis of basic conditions, including income, market integration, demographics and ecological constraints, and then look for the shocks or resources that distinguished them. An analyst could gather historical data on wages, land productivity, proximity to energy sources and trade routes, and examine whether differences in early outcomes were small before divergence. The lesson is to avoid explaining divergence with variables that were themselves results of growth. The method applies to Java and the Outer Islands, coastal and inland provinces, or any pair of regions with similar starts and different paths.
 
-**Limitation.** Every book selects its evidence. Read it alongside a contrasting source before relying on a single claim.
+## A critical assessment
 
-## Who should read it
+The core claim about comparable living standards has been challenged, notably by Robert Allen and Stephen Broadberry using wage and productivity data that suggest England was already richer. Critics also say Pomeranz underplays internal European factors, such as institutions and innovation. The thesis on ghost acres is imaginative, but some historians question its magnitude. Nevertheless, the book succeeded in forcing a re-examination of assumptions, which is the mark of an important work.
 
-Students and practitioners in the field of economic history who want a serious starting point. Pair it with an opposing view to keep your own judgement independent.
+## Who should read it and what to read next
+
+Read it if you care about Asia in world history or about methods of comparison. It suits advanced students and researchers, though the opening chapters reward any patient reader. Pair it with Allen's short introduction for a wage-based counterargument.
+
+The main counterarguments are in Allen's work on wages and in Broadberry's national accounts for England and China. Bin Wong's China Transformed is a related comparative study. For the global connections theme, read Sven Beckert on cotton. These works together give a balanced picture of how historians and economists argue about evidence.
+
+## Questions to carry away
+
+1. Which data would you need to compare living standards across two regions fairly?
+2. How would you test whether resource windfalls or institutions explain a divergence you observe?
+3. What present-day equivalents of ghost acres shape your country's growth?
 
 ## Verdict
 
-Recommended as part of a balanced reading list. Read The Great Divergence critically, take notes on the argument and check the key claims against data.
+A landmark of comparative history. Read it critically alongside its rivals, and it will sharpen any discussion of Asia's economic past.
 
 
 
