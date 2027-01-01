@@ -40,9 +40,9 @@
   /* ---------- page transition (soft curtain) ---------- */
   var curtain = d.createElement("div"); curtain.className = "curtain"; d.body.appendChild(curtain);
   d.addEventListener("click", function(e){
-    var a = e.target.closest && e.target.closest("a[href]");
+    var a = e.target.closest && e.target.closest("a[href], .shk-m");
     if(a && a.classList && a.classList.contains("shk-m")){
-      var mh = a.getAttribute("href") || ""; e.preventDefault();
+      var mh = a.getAttribute("data-href") || a.getAttribute("href") || ""; e.preventDefault();
       if(mh.charAt(0)==="#"){ var tg = d.getElementById(mh.slice(1)); if(tg){ tg.scrollIntoView({behavior: reduce ? "auto" : "smooth", block:"start"}); try{ history.pushState(null,"",mh) }catch(x){} } }
       else { var mu; try{ mu = new URL(mh, location.href) }catch(x){ return } d.documentElement.classList.add("leaving"); setTimeout(function(){ location.href = mu.href }, reduce ? 0 : 300); }
       return;

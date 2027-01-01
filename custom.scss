@@ -746,3 +746,12 @@ main.content .vy-head h2::before, main.content .vy-head h2::after { display:none
 .lr-d { font-size:.82rem; line-height:1.45; color:var(--muted); flex:1; }
 .lr-go { font-size:.7rem; letter-spacing:.14em; text-transform:uppercase; font-weight:700; color:var(--gold); } .lr-go i { font-style:normal; display:inline-block; transition:transform .3s; } .lr-card:hover .lr-go i { transform:translateX(4px); }
 main.content a.lr-card, main.content a.lr-card:hover { border-bottom:1px solid var(--line); background-image:none; } main.content a.lr-card:hover { border-color:var(--gold); }
+
+/* Phone safeguards: lighter rendering on the Library page to avoid iOS Safari memory crashes */
+.shk-m { outline:none; }
+@media (max-width: 820px), (hover: none) {
+  .wrap.lib .lib-group, .wrap.lib .sch, .wrap.lib .vis, .wrap.lib .shk { content-visibility:auto; contain-intrinsic-size:auto 700px; }
+  .wrap.lib .art::before, .wrap.lib .marq .track, .wrap.lib [class*="s1"] i, .wrap.lib .closing { animation:none !important; }
+  .wrap.lib .ball, .wrap.lib .ball * { animation:none !important; }
+  .dock, .totop { -webkit-backdrop-filter:none !important; backdrop-filter:none !important; }
+}
