@@ -18,7 +18,7 @@ Inspirational and thematic, with a critical reading. It looks at the research fo
 
 ## Background and career
 
-Sri Mulyani studied economics at the University of Indonesia and received her doctorate from the University of Illinois at Urbana-Champaign. She taught at the University of Indonesia and directed its Institute for Economic and Social Research (LPEM). She served as Minister of National Development Planning in 2004 and then Minister of Finance from 2005 to 2010. She later became a Managing Director and Chief Operating Officer of the World Bank from 2010 to 2016, returned as Minister of Finance in 2016, and served in that post until 2025. Roles change, so check the current position before citing it.
+Sri Mulyani studied economics at the University of Indonesia and received her doctorate from the University of Illinois at Urbana-Champaign. She taught at the University of Indonesia and directed its Institute for Economic and Social Research (LPEM). She served as Minister of National Development Planning from 2004 to 2005 and then Minister of Finance from 2005 to 2010. She later became a Managing Director and Chief Operating Officer of the World Bank from 2010 to 2016, returned as Minister of Finance in July 2016, and served in that post until September 2025. Roles change, so check the current position before citing it.
 
 ## Why this economist is well known
 
@@ -27,6 +27,12 @@ She is one of the best known Indonesian economists abroad, associated with tax a
 ## Policy and research context
 
 Her tenures covered the 2008 global crisis, the commodity boom and bust, the 2013 taper tantrum, and the pandemic. In each, the design of the budget and the credibility of the fiscal framework were tested. Tax revenue as a share of GDP remained low by regional standards, so the challenge of financing development while holding the deficit down stayed central.
+
+## Dates and sources checked
+
+Key dates: born 26 August 1962 in Bandar Lampung. Bachelor's degree at the University of Indonesia in 1986. PhD at the University of Illinois in 1992. IMF Executive Director from 2002 to 2004. Finance Minister from December 2005 to May 2010. World Bank Managing Director from June 2010 to July 2016. Finance Minister again from 27 July 2016 to 8 September 2025.
+
+Suggested sources: the finance ministry's Financial Notes, the IMF Finance and Development interview of December 2024, and the World Bank biography.
 
 ## Core ideas and approach
 
@@ -59,6 +65,14 @@ Data sources include the finance ministry's budget documents and Financial Notes
 ## A project you could run on Indonesian data
 
 A project could estimate fiscal multipliers for Indonesia using quarterly spending and revenue data and local projections, and compare the effect of social transfers, infrastructure and subsidies. Another could assess the revenue impact of the 2021 tax law by modelling changes in rates and compliance.
+
+## How this career compares
+
+Her tenure invites comparison with the technocrats of the New Order, such as Ali Wardhana. Like them she defended macroeconomic discipline and tax reform, but she worked in a democracy where budgets are negotiated with a parliament and with regional governments. Ask how much of the credit for fiscal stability belongs to rules such as the deficit ceiling of three percent of GDP, and how much to personal credibility with markets.
+
+## Debates and open questions
+
+Open debates include the pace of tax revenue growth, the use of state guarantees for large infrastructure projects, and the balance between education, health and social spending. A fair reading looks at the tax ratio, the deficit path and the debt to GDP ratio across the whole period, and does not rely on a single year.
 
 ## A critical assessment
 

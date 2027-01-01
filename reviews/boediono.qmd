@@ -18,7 +18,7 @@ Inspirational and thematic, with a critical reading. It looks at the research fo
 
 ## Background and career
 
-Boediono studied economics in Australia and the United States, and earned his doctorate at the Wharton School of the University of Pennsylvania. He was a professor of economics at Gadjah Mada University and held several official posts, including Minister of National Development Planning in the late 1990s, Minister of Finance from 2001 to 2004, Coordinating Minister for the Economy from 2005 to 2008, Governor of Bank Indonesia from 2008 to 2009 and Vice President from 2009 to 2014. He has since returned to academic and public roles.
+Boediono studied economics in Australia and the United States, and earned his doctorate at the Wharton School of the University of Pennsylvania. He was a professor of economics at Gadjah Mada University and held several official posts, including Minister of National Development Planning in the late 1990s, Deputy Governor of Bank Indonesia in 1997 to 1998, Minister of Finance from 2001 to 2004, Coordinating Minister for the Economy from 2005 to 2008, Governor of Bank Indonesia from 2008 to 2009 and Vice President from 2009 to 2014. He has since returned to academic and public roles.
 
 ## Why this economist is well known
 
@@ -27,6 +27,12 @@ He is known as a technocrat who held the top positions in economic policy across
 ## Policy and research context
 
 He worked through the Asian financial crisis and recovery, the return to inflation stability in the 2000s and the global crisis of 2008. The Bank Century rescue of 2008 became a major political controversy, and the debate over the decision to rescue the bank continued for years, touching on questions of systemic risk and accountability.
+
+## Dates and sources checked
+
+Key dates: born 1943 in Blitar. PhD from the Wharton School. Deputy Governor of Bank Indonesia from 1997 to 1998. State Minister of National Development Planning from 1998 to 1999. Minister of Finance from August 2001 to October 2004. Coordinating Minister for the Economy from December 2005 to June 2008. Governor of Bank Indonesia from May 2008 to May 2009. Vice President from 20 October 2009 to 20 October 2014.
+
+Suggested sources: the Wharton Knowledge piece on his legacy, the Wharton Magazine profile, and East Asia Forum's 2009 portrait.
 
 ## Core ideas and approach
 
@@ -59,6 +65,14 @@ Data sources include Bank Indonesia monetary statistics, bank-level financial re
 ## A project you could run on Indonesian data
 
 A project could examine the transmission of the policy rate to lending and deposit rates in Indonesia and how it changed after the 2008 crisis, or compare the bank resolution framework before and after 2008 with international standards.
+
+## How this career compares
+
+Few Indonesians have held so many senior economic posts, from central bank deputy governor to vice president. Compare him with Widjojo, who led planning for fifteen years, and notice that Boediono's roles spanned monetary, fiscal and planning institutions in different decades.
+
+## Debates and open questions
+
+Open debates include the handling of the bank rescue of 2008, the quality of the institutional reforms at the central bank, and the political limits on economic reform under a vice president. Read the official inquiry documents and the press coverage together before drawing conclusions.
 
 ## A critical assessment
 

@@ -18,7 +18,7 @@ Inspirational and thematic, with a critical reading. It looks at the research fo
 
 ## Background and career
 
-Bambang Brodjonegoro studied economics at the University of Indonesia and earned his doctorate at the University of Illinois at Urbana-Champaign. He taught at the University of Indonesia, and served as Minister of Finance from 2014 to 2016, Minister of National Development Planning from 2016 to 2019, and Minister of Research and Technology from 2019 to 2021. He later took a leadership role at the Asian Development Bank Institute. Check the current position before citing it.
+Bambang Brodjonegoro studied economics at the University of Indonesia and earned his doctorate at the University of Illinois at Urbana-Champaign. He taught at the University of Indonesia, and served as Minister of Finance from 2014 to 2016, Minister of National Development Planning from 2016 to 2019, and Minister of Research and Technology from 2019 to 2021. He later became Dean and CEO of the Asian Development Bank Institute. Check the current position before citing it.
 
 ## Why this economist is well known
 
@@ -28,13 +28,19 @@ He is known for his work on fiscal decentralisation, for the fuel subsidy reform
 
 Indonesia decentralised rapidly after 1999, shifting responsibilities and funds to local governments. The quality of local spending, the dependence on transfers and the need for infrastructure were key issues. The fall in oil prices in 2014 created the opportunity to reduce fuel subsidies without large price shocks.
 
+## Dates and sources checked
+
+Key dates: born 3 October 1966 in Jakarta. Director General of the Islamic Research and Training Institute from 2009 to 2010. Vice Minister of Finance from October 2013 to October 2014. Minister of Finance from 27 October 2014 to 27 July 2016. Minister of National Development Planning from 2016 to 2019. Minister of Research and Technology from October 2019 to April 2021. Later Dean and CEO of the Asian Development Bank Institute.
+
+Suggested sources: the Asian Development Bank Institute profile, the University of Illinois alumni note, and the 2015 and 2016 budget documents.
+
 ## Core ideas and approach
 
 His research and policy stress fiscal decentralisation, intergovernmental transfers, the quality of public spending and infrastructure as a driver of growth. He argues that spending should shift from consumption subsidies to productive investment.
 
 ## Significant contributions
 
-Contributions include the restructuring of the energy subsidy in the 2015 budget, the design of the village fund transfers, the medium-term development plan 2015 to 2019 and 2020 to 2024 processes, planning for the relocation of the capital, and research on regional finance.
+Contributions include the restructuring of the energy subsidy in the 2015 budget, the fiscal policy framework for the 2015 and 2016 budgets, the medium-term development plan 2015 to 2019 and 2020 to 2024 processes, planning for the relocation of the capital, and research on regional finance.
 
 ## Terms to know
 
@@ -59,6 +65,14 @@ Data sources include regional budget realisation reports, the finance ministry's
 ## A project you could run on Indonesian data
 
 A project could evaluate the effect of the village fund on poverty, infrastructure and local governance using village-level panel data, with attention to heterogeneity across regions and to the quality of administration.
+
+## How this career compares
+
+He links the fiscal work of the finance ministry with the planning work of Bappenas and the research agenda of a ministry of science. Compared with Boediono he is more identified with the shift of spending from fuel subsidies toward infrastructure and social programmes.
+
+## Debates and open questions
+
+Open debates concern the quality of spending on infrastructure, the space for subsidy reform, and the effect of the 2015 and 2016 budgets on growth. Compare budget outlines with realisation reports to see how far plans matched outcomes.
 
 ## A critical assessment
 

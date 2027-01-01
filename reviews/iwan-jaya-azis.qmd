@@ -18,7 +18,7 @@ Inspirational and thematic, with a critical reading. It looks at the research fo
 
 ## Background and career
 
-Iwan Jaya Azis is an Indonesian economist who has been a professor at Cornell University and has also taught at the University of Indonesia. He has worked with the Asian Development Bank on regional economic integration and has written on macro-financial issues, spillovers, regional economics and modelling. Check his current affiliations before citing them.
+Iwan Jaya Azis was born in Surabaya in 1953. He took his bachelor's degree in economics at the University of Indonesia in 1976 and his master's and doctorate in regional science and economics at Cornell University. He has taught at the University of Indonesia since 1977 and at Cornell since 1992, and from 2010 to 2014 he headed the Asian Development Bank's Office of Regional Economic Integration. He has also advised Bank Indonesia and the deposit insurance agency. Check his current affiliations before citing them.
 
 ## Why this economist is well known
 
@@ -27,6 +27,12 @@ He is known for academic work that bridges macroeconomics and regional analysis,
 ## Policy and research context
 
 The Asian financial crisis of 1997 and 1998 demonstrated how quickly financial trouble spreads across borders. Later episodes, including 2008 and 2013, renewed interest in contagion, and in Indonesia the uneven development across islands made regional modelling relevant.
+
+## Dates and sources checked
+
+Key dates: born in Surabaya on 17 February 1953. Bachelor's degree at the University of Indonesia in 1976. Cornell master's in 1981 and doctorate in 1982. Teaching at the University of Indonesia from 1977 and at Cornell from 1992. Head of the Asian Development Bank's Office of Regional Economic Integration from 2010 to 2014. Author of Managing Elevated Risk (2015) and Mathematical Modeling for Economic Analysis (2018).
+
+Suggested sources: the Bank Indonesia research scholar page, the Cornell Dyson School profile, and the Springer chapter by Resosudarmo and Mansury on his life and contributions.
 
 ## Core ideas and approach
 
@@ -59,6 +65,14 @@ Data sources include national and regional input-output tables, social accountin
 ## A project you could run on Indonesian data
 
 A project could estimate spillovers from Java to other regions using provincial data and spatial econometrics, and test whether infrastructure investment changed the strength of these links.
+
+## How this career compares
+
+He is a link between Indonesian economics and the global regional science community, and a teacher of many Indonesian economists. Compared with Arief Yusuf he is more focused on macro-financial linkages, spillovers and complexity, and less on household welfare.
+
+## Debates and open questions
+
+Open debates include how to model financial contagion, how regional integration should be sequenced, and whether models that assume stable relationships can handle shocks. His own books are the best entry points for students who want the method and not only the policy message.
 
 ## A critical assessment
 

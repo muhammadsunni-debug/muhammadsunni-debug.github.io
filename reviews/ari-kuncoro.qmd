@@ -18,7 +18,7 @@ Inspirational and thematic, with a critical reading. It looks at the research fo
 
 ## Background and career
 
-Ari Kuncoro is an economist at the University of Indonesia, where he served as rector from 2019 to 2024. He has taught in the Faculty of Economics and Business, and has held positions on boards of financial institutions. He studied economics in Indonesia and abroad. Check his present roles before citing them.
+Ari Kuncoro, born in 1962, is an economist at the University of Indonesia. He was dean of its Faculty of Economics and Business and then rector from December 2019 to 2024. He served as president commissioner of Bank Negara Indonesia from 2017 to 2020 and as deputy president commissioner of Bank Rakyat Indonesia from 2020, resigning from that post in July 2021 after public criticism that a rector should not hold a state company commissioner role. Check his present roles before citing them.
 
 ## Why this economist is well known
 
@@ -27,6 +27,12 @@ He is known for empirical research on industrial organisation, firm behaviour an
 ## Policy and research context
 
 Indonesian manufacturing has gone through boom, crisis and restructuring, and decentralisation changed the relationship between firms and local governments. Understanding productivity and investment therefore requires firm-level data and attention to local institutions.
+
+## Dates and sources checked
+
+Key dates: born 28 January 1962 in Jakarta. Dean of the Faculty of Economics and Business at the University of Indonesia from 2013. President commissioner of Bank Negara Indonesia from November 2017 to 2020. Rector of the University of Indonesia from 4 December 2019 to 2024. Deputy president commissioner of Bank Rakyat Indonesia from February 2020 to July 2021.
+
+Suggested sources: the University of Indonesia announcements, the bank disclosures of July 2021, and his academic papers on Indonesian manufacturing.
 
 ## Core ideas and approach
 
@@ -59,6 +65,14 @@ Data sources include the annual large and medium manufacturing survey, the econo
 ## A project you could run on Indonesian data
 
 A project could assess the effect of the online licensing system on firm entry across districts using difference-in-differences with staggered adoption, or the concentration trend in key manufacturing industries.
+
+## How this career compares
+
+He combines an academic career in industrial and development economics with leadership of a large university and service on bank boards. Compared with Boediono he has shaped Indonesian economics through institutions of learning and finance rather than through cabinet posts.
+
+## Debates and open questions
+
+Open debates include the proper line between academic leadership and commercial board roles, a question raised publicly in 2021, and how universities should engage with state-owned enterprises. The topic is best discussed neutrally, with reference to the regulations and the disclosures at the time.
 
 ## A critical assessment
 

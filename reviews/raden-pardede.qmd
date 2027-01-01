@@ -18,7 +18,7 @@ Inspirational and thematic, with a critical reading. It looks at the research fo
 
 ## Background and career
 
-Raden Pardede is an Indonesian economist who has worked in the financial sector, in advisory roles for government and in public commentary on macroeconomic and financial policy. His roles have included positions in economic policy committees and boards of financial institutions. Because titles change, check his current position and the exact dates of earlier roles in a primary source before citing them.
+Raden Pardede is an Indonesian economist who has worked in finance, consulting and government advisory roles. Public records show that he was executive director of the Danareksa Research Institute from 2002 to 2004, chaired PT Indonesia Infrastructure Finance from 2004 to 2005, served as Vice Chair of the National Economic Committee from 2010 to 2014, founded CReco Consulting in 2010, and held independent commissioner posts at companies including Adaro and Bank Central Asia. In 2020 he served as Executive Secretary I of the Committee for Handling COVID-19 and National Economic Recovery. Titles change, so check the current position before citing it.
 
 ## Why this economist is well known
 
@@ -27,6 +27,12 @@ He is known in policy circles as a macro-financial analyst who comments on growt
 ## Policy and research context
 
 The Indonesian financial system is dominated by banks, with a shallow capital market, limited long-term finance and heavy dependence on foreign portfolio flows for government bonds. Financial deepening and stability therefore go together, and the policy agenda includes the development of bond and equity markets and the supervision of banks and non-bank institutions.
+
+## Dates and sources checked
+
+Key dates: executive director of Danareksa Research Institute from 2002 to 2004. Chair of PT Indonesia Infrastructure Finance from 2004 to 2005. Vice Chair of the National Economic Committee from 2010 to 2014. Founder of CReco Consulting in 2010. Executive Secretary I of the Committee for Handling COVID-19 and National Economic Recovery in 2020. Independent commissioner of Bank Central Asia.
+
+Suggested sources: the BCA management profile, market data profiles of his board roles, and the committee's published recovery budget reports of 2020.
 
 ## Core ideas and approach
 
@@ -59,6 +65,14 @@ Data sources include the financial authority's banking statistics, Bank Indonesi
 ## A project you could run on Indonesian data
 
 A project could estimate the effect of bond market development on corporate financing, or examine the concentration of bank lending and its relationship with productivity across sectors.
+
+## How this career compares
+
+His career mixes research, finance, consulting and advisory work. That makes him a useful example of the economist who speaks from the market and the boardroom as much as from the academy, in contrast to Arief Yusuf or Iwan Azis, whose influence runs through universities.
+
+## Debates and open questions
+
+Open debates concern the speed of the recovery during the pandemic, the design of the recovery budget and the role of private sector voices in public policy. The committee's published reports and the budget realisation data are the best primary sources.
 
 ## A critical assessment
 

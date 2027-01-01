@@ -393,11 +393,11 @@ main.content table { display:block; max-width:100%; overflow-x:auto; }
 @keyframes drop { from{opacity:0; transform:translateY(-26px) rotate(-140deg) scale(.7);} to{opacity:1; transform:none;} }
 .orb { position:relative; width:76px; height:76px; border-radius:50%; display:block; padding:4px; background:conic-gradient(from 210deg,#F2C14E,#8B5E3C,#3D2B1F,#C8860D,#F2C14E); box-shadow:0 10px 20px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.08); transition:transform .45s var(--ease), box-shadow .45s; }
 .orb img { width:100%; height:100%; border-radius:50%; object-fit:cover; display:block; background:#33241a; }
-.orb::before { content:""; position:absolute; left:4px; right:4px; top:50%; height:7px; transform:translateY(-50%); background:linear-gradient(#1a110a,#3D2B1F 50%,#1a110a); box-shadow:0 0 0 1px rgba(242,193,78,.45); z-index:2; }
+.orb::before { content:none; }
 .orb::after { content:""; position:absolute; inset:4px; border-radius:50%; background:radial-gradient(120% 70% at 30% 8%, rgba(255,255,255,.34), transparent 45%); z-index:3; pointer-events:none; }
-.orb b { position:absolute; left:50%; top:50%; width:22px; height:22px; margin:-11px 0 0 -11px; border-radius:50%; z-index:4; background:radial-gradient(circle at 50% 50%, #F2C14E 0 28%, #FAF8F3 30% 60%, #3D2B1F 62%); box-shadow:0 0 0 3px #1a110a, 0 2px 6px rgba(0,0,0,.5); transition:box-shadow .4s; }
+.orb b { display:none; }
 .ball:hover .orb,.ball:focus-visible .orb { transform:translateY(-6px) rotate(-8deg); box-shadow:0 18px 28px rgba(0,0,0,.5), 0 0 0 1px rgba(242,193,78,.5); }
-.ball:hover .orb b,.ball:focus-visible .orb b { box-shadow:0 0 0 3px #1a110a, 0 0 14px 4px rgba(242,193,78,.75); }
+
 .bn { font-family:var(--serif); font-size:1.05rem; color:#F2EBDD; line-height:1; } .bc { font-size:.68rem; letter-spacing:.06em; text-transform:uppercase; color:#b3a58f; text-align:center; line-height:1.2; }
 .vis-foot { margin:1.4rem 0 0; font-size:.78rem; color:#9c8f7a !important; border-top:1px solid rgba(242,235,221,.1); padding-top:.9rem; }
 @media (max-width: 980px) {

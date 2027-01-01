@@ -18,7 +18,7 @@ Inspirational and thematic, with a critical reading. It looks at the research fo
 
 ## Background and career
 
-Arief Anshory Yusuf is a professor of economics at Padjadjaran University in Bandung. He earned his doctorate at the Australian National University. He has directed research centres at Padjadjaran on economics and development and on sustainable development, and he is a frequent contributor to public debate on poverty, inequality and climate policy.
+Arief Anshory Yusuf is a professor of economics at Padjadjaran University in Bandung. He holds a bachelor's degree from Padjadjaran, a master's from University College London and a doctorate from the Australian National University (2008). He directed Padjadjaran's Center for Economics and Development Studies, is founding director of its SDGs Center, and has served as president of the Indonesian Regional Science Association. He is a frequent contributor to public debate on poverty, inequality and climate policy.
 
 ## Why this economist is well known
 
@@ -27,6 +27,12 @@ He is known for quantitative work on the economic effects of climate and energy 
 ## Policy and research context
 
 Indonesia's energy transition faces a heavy reliance on coal, large fuel and electricity subsidies and commitments under the Paris Agreement. Designing policy requires numbers on costs, emissions and who wins and loses, which is the niche for economy-wide modelling.
+
+## Dates and sources checked
+
+Key dates: bachelor's degree at Padjadjaran in 1997, master's at University College London in 2002, doctorate at the Australian National University in 2008. Director of the Center for Economics and Development Studies and founding director of the SDGs Center at Padjadjaran. Visiting fellow at the Crawford School and King's College London. Editorial board member of the Bulletin of Indonesian Economic Studies.
+
+Suggested sources: his publications on RePEc, the Economy and Environment Program for Southeast Asia reports on carbon tax in Indonesia, and the Asian Development Review article on the palm oil moratorium.
 
 ## Core ideas and approach
 
@@ -59,6 +65,14 @@ Data sources include the social accounting matrix from the statistics agency, th
 ## A project you could run on Indonesian data
 
 A project could compile a new social accounting matrix for a chosen year and run scenarios for the coal phase-out, including employment effects in coal regions, in the spirit of the just transition debate.
+
+## How this career compares
+
+He belongs to a younger generation whose work rests on household surveys and economy-wide models, a contrast to the institution-building style of the pioneers. His methods resemble those used in policy units worldwide, so his studies are easy to compare across countries.
+
+## Debates and open questions
+
+Open debates include how carbon pricing affects poor households, how to compensate them, and how reliable projections from general equilibrium models are. Reading the underlying assumptions in each study is more useful than reading only the headline results.
 
 ## A critical assessment
 

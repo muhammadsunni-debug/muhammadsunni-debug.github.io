@@ -18,7 +18,7 @@ Inspirational and thematic, with a critical reading. It looks at the research fo
 
 ## Background and career
 
-Armida Alisjahbana studied economics at the University of Indonesia and earned her doctorate at Washington State University. She taught at Padjadjaran University and directed research at its Institute of Economic and Social Research. She served as Minister of National Development Planning and head of Bappenas from 2009 to 2014, and from 2018 to 2023 as Executive Secretary of the United Nations Economic and Social Commission for Asia and the Pacific (ESCAP). Check the current position before citing it.
+Armida Alisjahbana is a professor of economics at Padjadjaran University, where she founded and directed the Centre for Sustainable Development Goals Studies from 2016. She served as Minister of National Development Planning and head of Bappenas from 2009 to 2014, and was appointed by the UN Secretary-General in September 2018 as Executive Secretary of the United Nations Economic and Social Commission for Asia and the Pacific (ESCAP). Check the current position before citing it.
 
 ## Why this economist is well known
 
@@ -27,6 +27,12 @@ She is known for leading national planning in the period of the medium-term plan
 ## Policy and research context
 
 Indonesia's planning in the early 2010s sought to turn a commodity boom into lasting capacity through infrastructure and regional economic corridors. Internationally, the Millennium Development Goals were giving way to the Sustainable Development Goals. At ESCAP the pandemic and the green transition shaped the agenda.
+
+## Dates and sources checked
+
+Key dates: Minister of National Development Planning from 2009 to 2014. Director of the Centre for Sustainable Development Goals Studies at Padjadjaran University from 2016. Appointed Executive Secretary of ESCAP by the UN Secretary-General on 13 September 2018, succeeding Shamshad Akhtar.
+
+Suggested sources: the United Nations biography at the time of appointment, the ESCAP page for the Executive Secretary, and the Bappenas plan documents.
 
 ## Core ideas and approach
 
@@ -59,6 +65,14 @@ Data sources include Bappenas plan documents, Statistics Indonesia indicators, t
 ## A project you could run on Indonesian data
 
 A project could measure regional convergence in Indonesia using provincial GDP data, and test whether corridor-based investments were followed by faster growth in the connected regions.
+
+## How this career compares
+
+Her path from a planning ministry to a regional United Nations commission gives her a view of development that is both national and regional. Compare her with Mari Pangestu, who also moved from a ministry to a global platform, and ask how each used international forums to support domestic goals.
+
+## Debates and open questions
+
+Open debates include how well national plans translate into Sustainable Development Goal results, how to finance them, and how regional cooperation in Asia and the Pacific can reduce inequality. The ESCAP yearly surveys are the natural source for this discussion.
 
 ## A critical assessment
 

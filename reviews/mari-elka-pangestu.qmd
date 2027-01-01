@@ -18,7 +18,7 @@ Inspirational and thematic, with a critical reading. It looks at the research fo
 
 ## Background and career
 
-Mari Pangestu studied economics at the University of California, Davis and received her doctorate there. She worked at the Centre for Strategic and International Studies in Jakarta, and taught at the University of Indonesia. She served as Minister of Trade from 2004 to 2011, Minister of Tourism and Creative Economy from 2011 to 2014, and then joined the World Bank in 2020 as Managing Director for Development Policy and Partnerships. Check the current position before citing it.
+Mari Pangestu studied economics at the University of California, Davis and received her doctorate there. She worked at the Centre for Strategic and International Studies in Jakarta, and taught at the University of Indonesia. She served as Minister of Trade from 2004 to 2011, Minister of Tourism and Creative Economy from 2011 to 2014, and from March 2020 to March 2023 was Managing Director for Development Policy and Partnerships at the World Bank. Check her current position before citing it.
 
 ## Why this economist is well known
 
@@ -27,6 +27,12 @@ She is known for her work on trade policy, regional integration in ASEAN and Asi
 ## Policy and research context
 
 Her period as trade minister saw the commodity boom, ASEAN community building and the global trade slowdown of 2008 to 2009. In this period debates about protection for local industry, food import restrictions and the role of free trade agreements were strong. The creative economy portfolio responded to the rise of digital content and tourism.
+
+## Dates and sources checked
+
+Key dates: born 23 October 1956. Minister of Trade from 2004 to 2011 and Minister of Tourism and Creative Economy from 2011 to 2014. World Bank Managing Director for Development Policy and Partnerships from March 2020 to March 2023, announced on 9 January 2020.
+
+Suggested sources: the World Bank press release of January 2020, the Brookings profile, and her papers with the Centre for Strategic and International Studies.
 
 ## Core ideas and approach
 
@@ -59,6 +65,14 @@ Data sources include the UN Comtrade database, the ASEAN trade database, the UNC
 ## A project you could run on Indonesian data
 
 A project could measure the effect of non-tariff measures on imports of intermediate goods and on downstream exports, using product-level data and firm surveys, to see whether protection of inputs harms export performance.
+
+## How this career compares
+
+She is often compared with Sadli, because both argued for openness and for policies that attract investment. Her training in trade economics and her years in a think tank before office make her a useful case of the scholar who moves into government and then into multilateral institutions.
+
+## Debates and open questions
+
+Open debates include how far trade liberalisation should go when domestic industries are weak, and whether the creative economy agenda produced measurable jobs. Check trade and tourism statistics for the years she served, and compare them with the targets her ministries announced.
 
 ## A critical assessment
 
