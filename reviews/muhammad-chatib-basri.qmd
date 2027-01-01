@@ -3,34 +3,80 @@ title: "Muhammad Chatib Basri"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ec03.webp" alt="Muhammad Chatib Basri"></div><div><span class="rv-kick">Profile. Living economist</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ec03.webp" alt="Muhammad Chatib Basri"></div><div><span class="rv-kick">Featured profile. Living economist</span></div></div>
 ```
 
 | | |
 |---|---|
 | **Name** | Muhammad Chatib Basri |
-| **Role** | Former Minister of Finance, former investment board chairman |
+| **Role (check current)** | Former Minister of Finance, former investment board chairman |
 | **Focus** | Macro policy, trade, investment |
 
-## Angle of this review
+## Angle of this profile
 
-Inspirational and thematic. The review looks at the research focus and what practitioners can learn from it.
+Inspirational and thematic, with a critical reading. It looks at the research focus and public work, and shows what practitioners can learn from it. Roles change, so verify current positions before citing.
 
-## Background
+## Background and career
 
-Muhammad Chatib Basri: Former Minister of Finance, former investment board chairman. Roles change, so check current appointments before citing them.
+Chatib Basri studied economics at the University of Indonesia and received his doctorate from the Australian National University. He taught at the University of Indonesia, led the Investment Coordinating Board in 2012, and served as Minister of Finance from 2013 to 2014. He has since been active as an adviser and in corporate governance roles. Check the current position before citing it.
 
-## Main contribution
+## Why this economist is well known
 
-Research and policy work in macro policy, trade, investment.
+He is known for managing Indonesia's policy response to the 2013 taper tantrum, when emerging market currencies fell and Indonesia was described as one of the Fragile Five. He is also a frequent commentator on macroeconomic policy.
 
-## Impact and relevance
+## Policy and research context
 
-The work shapes policy debate and teaching. Follow the primary publications and official statements for the precise positions.
+In 2013, the expectation that the United States would slow its bond purchases triggered capital outflows from emerging markets. Indonesia had a current account deficit, high reliance on portfolio inflows, and a large fuel subsidy. The policy response combined interest rate increases, fuel price adjustments, measures to curb imports and support exports.
 
-## Balance
+## Core ideas and approach
 
-The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+His approach emphasises macroeconomic stability, exchange rate flexibility, the importance of reducing the current account deficit and the value of reform of energy subsidies. He has written on political economy, including how reformers succeed in building coalitions.
+
+## Significant contributions
+
+Key contributions include the 2013 fuel price adjustment and the macroeconomic policy package of that year, research on trade and the political economy of reform, and the management of investment facilitation at the Investment Coordinating Board.
+
+## Terms to know
+
+Terms to know: taper tantrum, current account deficit, Fragile Five, sudden stop, macroprudential policy, subsidy reform and external vulnerability. The Fragile Five label, used by a bank analyst in 2013, referred to countries with large external deficits and inflation.
+
+## Why the work matters today
+
+The lessons of 2013 feed into the analysis of external vulnerability today. Indonesia's approach to capital flow volatility, reserves and exchange rate management is often compared with that episode, and debates on subsidies remain live.
+
+## Applying the approach in economic analysis
+
+The episode gives a template for a vulnerability assessment. Check the current account balance, short-term external debt relative to reserves, the share of foreign ownership of local bonds and the inflation trend. Then ask what policy room exists if a shock arrives.
+
+## A worked case
+
+Collect monthly data for 2012 to 2015 on the exchange rate, reserves, the policy rate, foreign bond holdings and the current account. Show the timing of the outflow and the policy reactions. Compare with the 2018 episode and the 2022 tightening of US policy. The comparison reveals how buffers improved.
+
+## Data sources and indicators
+
+Data sources include Bank Indonesia's balance of payments and reserves statistics, the debt management office's bond ownership data, IMF external sector reports and BIS data. Useful indicators are reserves to short-term debt, the current account to GDP ratio, foreign ownership share of government bonds and exchange rate volatility.
+
+## A project you could run on Indonesian data
+
+A project could build an early warning index for capital flow reversals in Indonesia using data on portfolio flows, global risk appetite and domestic fundamentals, and test how well it predicted the episodes of 2013, 2015 and 2018.
+
+## A critical assessment
+
+Critics argue that the policy response was late, that the reliance on high interest rates carried growth costs, and that fuel subsidy reform was partial. Supporters point to the stabilisation of the rupiah and a narrowing of the deficit in the following years.
+
+## Where to start reading
+
+Read his papers on trade and political economy, speeches on the 2013 policy response, IMF Article IV reports for 2013 and 2014, and studies of emerging market capital flows such as those by Hélène Rey and Barry Eichengreen.
+
+## Questions to carry away
+
+1. Which buffers matter most when global liquidity tightens?
+2. How can subsidy reform be timed to limit political costs?
+3. What distinguishes a vulnerable economy from a resilient one?
+
+## Verdict
+
+A macroeconomist and former minister whose crisis management is a useful case for external vulnerability analysis.
 
 
 

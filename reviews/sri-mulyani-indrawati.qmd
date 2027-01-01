@@ -3,34 +3,80 @@ title: "Sri Mulyani Indrawati"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ec01.webp" alt="Sri Mulyani Indrawati"></div><div><span class="rv-kick">Profile. Living economist</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ec01.webp" alt="Sri Mulyani Indrawati"></div><div><span class="rv-kick">Featured profile. Living economist</span></div></div>
 ```
 
 | | |
 |---|---|
 | **Name** | Sri Mulyani Indrawati |
-| **Role** | Former Minister of Finance, former World Bank Managing Director and COO |
+| **Role (check current)** | Former Minister of Finance, former World Bank Managing Director and COO |
 | **Focus** | Fiscal policy, public finance |
 
-## Angle of this review
+## Angle of this profile
 
-Inspirational and thematic. The review looks at the research focus and what practitioners can learn from it.
+Inspirational and thematic, with a critical reading. It looks at the research focus and public work, and shows what practitioners can learn from it. Roles change, so verify current positions before citing.
 
-## Background
+## Background and career
 
-Sri Mulyani Indrawati: Former Minister of Finance, former World Bank Managing Director and COO. Roles change, so check current appointments before citing them.
+Sri Mulyani studied economics at the University of Indonesia and received her doctorate from the University of Illinois at Urbana-Champaign. She taught at the University of Indonesia and directed its Institute for Economic and Social Research (LPEM). She served as Minister of National Development Planning in 2004 and then Minister of Finance from 2005 to 2010. She later became a Managing Director and Chief Operating Officer of the World Bank from 2010 to 2016, returned as Minister of Finance in 2016, and served in that post until 2025. Roles change, so check the current position before citing it.
 
-## Main contribution
+## Why this economist is well known
 
-Research and policy work in fiscal policy, public finance.
+She is one of the best known Indonesian economists abroad, associated with tax and customs reform, budget discipline, the fiscal response to the Global Financial Crisis and the pandemic, and with a reputation for holding the line on the deficit. She was named finance minister of the year by several international publications.
 
-## Impact and relevance
+## Policy and research context
 
-The work shapes policy debate and teaching. Follow the primary publications and official statements for the precise positions.
+Her tenures covered the 2008 global crisis, the commodity boom and bust, the 2013 taper tantrum, and the pandemic. In each, the design of the budget and the credibility of the fiscal framework were tested. Tax revenue as a share of GDP remained low by regional standards, so the challenge of financing development while holding the deficit down stayed central.
 
-## Balance
+## Core ideas and approach
 
-The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+Her work treats the budget as the core instrument of macro stability and development. Key themes include keeping the deficit within the legal ceiling of three percent of GDP in normal times, raising the tax ratio through administration and base broadening, using the budget for human capital, infrastructure and social protection, and building credibility with markets through transparency.
+
+## Significant contributions
+
+Contributions include customs and tax administration reform in the late 2000s, the 2016 tax amnesty, the 2021 Harmonised Tax Regulations law (UU HPP), the temporary suspension of the deficit ceiling in 2020 to 2022 with a plan to return below three percent in 2023, the launch of budget instruments for climate and social spending, and leadership of the G20 finance track during Indonesia's 2022 presidency.
+
+## Terms to know
+
+Terms to know: fiscal deficit ceiling, tax ratio, tax amnesty, value added tax rate, primary balance, debt to GDP, burden sharing with the central bank, countercyclical fiscal policy and fiscal space. Burden sharing, used in 2020 to 2022, refers to Bank Indonesia buying government bonds in the primary market to support pandemic financing.
+
+## Why the work matters today
+
+Debates about the tax ratio, the size of the deficit, debt sustainability, subsidies and the budget for social protection all relate to her tenure. International lessons from the pandemic fiscal response draw on Indonesia's experience of temporarily relaxing and then restoring the rule.
+
+## Applying the approach in economic analysis
+
+A practical way to use her legacy is to evaluate budgets against three tests. Is the deficit path credible, does the revenue side have a plan, and does the spending mix raise productivity? Analysts can compute the primary balance, the interest to revenue ratio and the share of spending on education, health and infrastructure.
+
+## A worked case
+
+Collect budget outturn data for 2019 to 2024, including the deficit, revenue, debt and interest costs. Show the widening in 2020 and the return to below three percent in 2022 or 2023. Compare with peers such as Thailand, the Philippines and Malaysia, and discuss why the consolidation was faster than many forecasts. The exercise shows how a fiscal rule can be suspended and restored.
+
+## Data sources and indicators
+
+Data sources include the finance ministry's budget documents and Financial Notes, debt statistics from the debt management office, the Statistics Indonesia national accounts, IMF fiscal monitor tables and World Bank fiscal data. Useful indicators are the tax ratio, revenue per category, the primary balance, interest payments to revenue and debt to GDP.
+
+## A project you could run on Indonesian data
+
+A project could estimate fiscal multipliers for Indonesia using quarterly spending and revenue data and local projections, and compare the effect of social transfers, infrastructure and subsidies. Another could assess the revenue impact of the 2021 tax law by modelling changes in rates and compliance.
+
+## A critical assessment
+
+Critics argue that the deficit ceiling constrained investment and that the tax ratio improved too slowly. Others criticise reliance on debt and the cost of interest, or argue that some measures favoured large firms. Supporters credit the framework for stability and market confidence. Policy debates on specific decisions are politically charged, so read the primary documents and independent analyses.
+
+## Where to start reading
+
+Read the annual budget speeches and Financial Notes, the IMF Article IV reports on Indonesia, and the World Bank's Indonesia Economic Prospects. Her speeches on development finance at the G20 are also informative.
+
+## Questions to carry away
+
+1. What should a credible fiscal rule look like for an emerging economy?
+2. How can the tax ratio rise without harming growth?
+3. What spending mix gives the highest return in human capital?
+
+## Verdict
+
+A central figure in Indonesian public finance whose record is best studied through the budget data and the institutional reforms.
 
 
 

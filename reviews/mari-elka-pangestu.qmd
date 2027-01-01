@@ -3,34 +3,80 @@ title: "Mari Elka Pangestu"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ec02.webp" alt="Mari Elka Pangestu"></div><div><span class="rv-kick">Profile. Living economist</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ec02.webp" alt="Mari Elka Pangestu"></div><div><span class="rv-kick">Featured profile. Living economist</span></div></div>
 ```
 
 | | |
 |---|---|
 | **Name** | Mari Elka Pangestu |
-| **Role** | Former Minister of Trade, former World Bank Managing Director |
+| **Role (check current)** | Former Minister of Trade, former World Bank Managing Director |
 | **Focus** | Trade, development, services |
 
-## Angle of this review
+## Angle of this profile
 
-Inspirational and thematic. The review looks at the research focus and what practitioners can learn from it.
+Inspirational and thematic, with a critical reading. It looks at the research focus and public work, and shows what practitioners can learn from it. Roles change, so verify current positions before citing.
 
-## Background
+## Background and career
 
-Mari Elka Pangestu: Former Minister of Trade, former World Bank Managing Director. Roles change, so check current appointments before citing them.
+Mari Pangestu studied economics at the University of California, Davis and received her doctorate there. She worked at the Centre for Strategic and International Studies in Jakarta, and taught at the University of Indonesia. She served as Minister of Trade from 2004 to 2011, Minister of Tourism and Creative Economy from 2011 to 2014, and then joined the World Bank in 2020 as Managing Director for Development Policy and Partnerships. Check the current position before citing it.
 
-## Main contribution
+## Why this economist is well known
 
-Research and policy work in trade, development, services.
+She is known for her work on trade policy, regional integration in ASEAN and Asia-Pacific, and the development of the creative economy as a policy area. She is respected for combining academic research and ministerial experience.
 
-## Impact and relevance
+## Policy and research context
 
-The work shapes policy debate and teaching. Follow the primary publications and official statements for the precise positions.
+Her period as trade minister saw the commodity boom, ASEAN community building and the global trade slowdown of 2008 to 2009. In this period debates about protection for local industry, food import restrictions and the role of free trade agreements were strong. The creative economy portfolio responded to the rise of digital content and tourism.
 
-## Balance
+## Core ideas and approach
 
-The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+Her approach emphasises openness to trade and investment, reform of domestic regulation, the growth of services and the value of regional integration. She argues that trade policy works best when combined with improvements in logistics, skills and the business climate.
+
+## Significant contributions
+
+Contributions include Indonesia's positions in the WTO and ASEAN negotiations, the conclusion of several free trade agreements, the promotion of the creative economy as a sector with its own agency, and research on Indonesian trade and industrial policy, including work on non-tariff barriers and services.
+
+## Terms to know
+
+Terms to know: non-tariff measure, most favoured nation, rules of origin, ASEAN Economic Community, regional value chain, services liberalisation, creative economy and trade facilitation. Non-tariff measures, including licensing and standards, often matter more than tariffs for actual trade costs.
+
+## Why the work matters today
+
+Current questions on global value chains, digital trade, the green transition and supply chain shifts relate to her areas. Indonesia's participation in regional agreements, such as RCEP and the digital economy frameworks, build on earlier work.
+
+## Applying the approach in economic analysis
+
+Her work suggests a checklist for trade analysis. Look at tariffs and non-tariff measures, estimate trade costs, examine logistics and customs performance, and trace the position of domestic firms in value chains. The goal is to link trade policy with productivity.
+
+## A worked case
+
+Choose a product group such as processed food or apparel. Collect tariff and non-tariff measure data, import and export flows, and logistics cost estimates. Quantify how measures raise the domestic price and affect downstream users. The result shows who bears the cost of protection.
+
+## Data sources and indicators
+
+Data sources include the UN Comtrade database, the ASEAN trade database, the UNCTAD TRAINS non-tariff measures database, the World Bank logistics performance index and Statistics Indonesia trade statistics. Useful indicators are effective protection, trade to GDP, the share of value added exported and the number of non-tariff measures.
+
+## A project you could run on Indonesian data
+
+A project could measure the effect of non-tariff measures on imports of intermediate goods and on downstream exports, using product-level data and firm surveys, to see whether protection of inputs harms export performance.
+
+## A critical assessment
+
+Critics argue that trade openness led to import competition that hurt some industries, and that the gains from agreements were uneven. Others note that commodity dependence persisted despite openness. Supporters reply that protection has its own costs and that reform of domestic barriers is needed too.
+
+## Where to start reading
+
+Read her papers on Indonesian trade policy and regional integration, work by the CSIS on ASEAN, and World Bank trade reports. The joint work with Hal Hill and others on East Asian economies gives context.
+
+## Questions to carry away
+
+1. Which non-tariff measures do the most harm to downstream firms?
+2. How can services trade be liberalised in a way that supports productivity?
+3. What does the creative economy add beyond standard sector statistics?
+
+## Verdict
+
+A trade economist and policymaker whose work links openness with domestic reform.
 
 
 

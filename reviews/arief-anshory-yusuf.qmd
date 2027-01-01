@@ -3,34 +3,80 @@ title: "Arief Anshory Yusuf"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ec07.webp" alt="Arief Anshory Yusuf"></div><div><span class="rv-kick">Profile. Living economist</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ec07.webp" alt="Arief Anshory Yusuf"></div><div><span class="rv-kick">Featured profile. Living economist</span></div></div>
 ```
 
 | | |
 |---|---|
 | **Name** | Arief Anshory Yusuf |
-| **Role** | Professor of Economics, Universitas Padjadjaran |
+| **Role (check current)** | Professor of Economics, Universitas Padjadjaran |
 | **Focus** | Economy-wide modelling, climate, inequality |
 
-## Angle of this review
+## Angle of this profile
 
-Inspirational and thematic. The review looks at the research focus and what practitioners can learn from it.
+Inspirational and thematic, with a critical reading. It looks at the research focus and public work, and shows what practitioners can learn from it. Roles change, so verify current positions before citing.
 
-## Background
+## Background and career
 
-Arief Anshory Yusuf: Professor of Economics, Universitas Padjadjaran. Roles change, so check current appointments before citing them.
+Arief Anshory Yusuf is a professor of economics at Padjadjaran University in Bandung. He earned his doctorate at the Australian National University. He has directed research centres at Padjadjaran on economics and development and on sustainable development, and he is a frequent contributor to public debate on poverty, inequality and climate policy.
 
-## Main contribution
+## Why this economist is well known
 
-Research and policy work in economy-wide modelling, climate, inequality.
+He is known for quantitative work on the economic effects of climate and energy policy, using economy-wide models, and for research on poverty, inequality and the distribution of subsidies.
 
-## Impact and relevance
+## Policy and research context
 
-The work shapes policy debate and teaching. Follow the primary publications and official statements for the precise positions.
+Indonesia's energy transition faces a heavy reliance on coal, large fuel and electricity subsidies and commitments under the Paris Agreement. Designing policy requires numbers on costs, emissions and who wins and loses, which is the niche for economy-wide modelling.
 
-## Balance
+## Core ideas and approach
 
-The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+His research uses computable general equilibrium models and microsimulation to estimate the effects of policies on growth, emissions and household welfare. He argues that energy and carbon policy should be designed so that the poor are protected and the transition is affordable.
+
+## Significant contributions
+
+Contributions include studies of carbon pricing and fuel subsidy reform, analyses of the distributional impact of energy policy, papers on poverty dynamics and inequality in Indonesia, and the training of graduate students in quantitative methods.
+
+## Terms to know
+
+Terms to know: computable general equilibrium model, microsimulation, carbon tax, emissions trading, social accounting matrix, incidence analysis and just transition. A social accounting matrix records flows among sectors and institutions, and is the database for a general equilibrium model.
+
+## Why the work matters today
+
+The design of carbon pricing, the phase-out of coal, subsidy reform and social protection for the transition are live topics. Economy-wide models are used by ministries and development partners to appraise these options.
+
+## Applying the approach in economic analysis
+
+His approach offers a method for policy appraisal. Build or use a model to estimate the effect of a policy on output, prices and emissions, then link the results to household data to see who gains and who loses. Report the range of results under different assumptions.
+
+## A worked case
+
+Simulate a carbon tax on electricity and fuel with three options for revenue use, namely general budget, cash transfers to poor households and a cut in other taxes. Compare the effect on GDP, emissions and the poverty rate. The results usually show that the recycling choice largely determines the distributional outcome.
+
+## Data sources and indicators
+
+Data sources include the social accounting matrix from the statistics agency, the national socioeconomic survey, energy balance tables from the energy ministry and emissions inventories. Useful indicators are the poverty rate under each scenario, the energy share in household spending, emissions per unit of GDP and the tax incidence by decile.
+
+## A project you could run on Indonesian data
+
+A project could compile a new social accounting matrix for a chosen year and run scenarios for the coal phase-out, including employment effects in coal regions, in the spirit of the just transition debate.
+
+## A critical assessment
+
+Model results depend on assumptions about elasticities, closure rules and technology, so critics warn against treating them as forecasts. Others note that models may miss informal sector responses and political economy constraints. Good practice reports sensitivity analysis and validates against data.
+
+## Where to start reading
+
+Read his papers on carbon pricing and poverty in Indonesia, the GTAP and CGE modelling literature, and the World Bank's reports on Indonesian energy and climate policy. QuantEcon materials offer tools for dynamic and general equilibrium modelling.
+
+## Questions to carry away
+
+1. How should carbon tax revenue be recycled to protect the poor?
+2. Which model assumptions matter most for the result?
+3. How can coal regions be supported in the transition?
+
+## Verdict
+
+A quantitative policy economist whose models link climate, energy and household welfare.
 
 
 

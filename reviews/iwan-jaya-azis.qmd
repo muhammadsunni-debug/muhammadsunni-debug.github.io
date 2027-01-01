@@ -3,34 +3,80 @@ title: "Iwan Jaya Azis"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ec09.webp" alt="Iwan Jaya Azis"></div><div><span class="rv-kick">Profile. Living economist</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ec09.webp" alt="Iwan Jaya Azis"></div><div><span class="rv-kick">Featured profile. Living economist</span></div></div>
 ```
 
 | | |
 |---|---|
 | **Name** | Iwan Jaya Azis |
-| **Role** | Cornell and Universitas Indonesia economics scholar |
+| **Role (check current)** | Cornell and Universitas Indonesia economics scholar |
 | **Focus** | Macro-financial economics, regional modelling |
 
-## Angle of this review
+## Angle of this profile
 
-Inspirational and thematic. The review looks at the research focus and what practitioners can learn from it.
+Inspirational and thematic, with a critical reading. It looks at the research focus and public work, and shows what practitioners can learn from it. Roles change, so verify current positions before citing.
 
-## Background
+## Background and career
 
-Iwan Jaya Azis: Cornell and Universitas Indonesia economics scholar. Roles change, so check current appointments before citing them.
+Iwan Jaya Azis is an Indonesian economist who has been a professor at Cornell University and has also taught at the University of Indonesia. He has worked with the Asian Development Bank on regional economic integration and has written on macro-financial issues, spillovers, regional economics and modelling. Check his current affiliations before citing them.
 
-## Main contribution
+## Why this economist is well known
 
-Research and policy work in macro-financial economics, regional modelling.
+He is known for academic work that bridges macroeconomics and regional analysis, including models of financial contagion and spillovers, the role of social accounting matrices and research on how shocks propagate across regions and countries.
 
-## Impact and relevance
+## Policy and research context
 
-The work shapes policy debate and teaching. Follow the primary publications and official statements for the precise positions.
+The Asian financial crisis of 1997 and 1998 demonstrated how quickly financial trouble spreads across borders. Later episodes, including 2008 and 2013, renewed interest in contagion, and in Indonesia the uneven development across islands made regional modelling relevant.
 
-## Balance
+## Core ideas and approach
 
-The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+His research emphasises interdependence. Financial shocks spread across countries and regions through trade and finance, and the structure of an economy determines how a shock is transmitted. He uses systems models to capture these linkages.
+
+## Significant contributions
+
+Contributions include academic papers and books on Asian financial crises and spillovers, regional science and interregional modelling for Indonesia, and the training of students at Cornell and Indonesian universities.
+
+## Terms to know
+
+Terms to know: contagion, spillover, social accounting matrix, multiplier analysis, interregional input-output model, regional science and structural analysis. An interregional input-output model traces how demand in one region generates output in others.
+
+## Why the work matters today
+
+Global shocks such as interest rate changes in advanced economies, pandemics and commodity cycles continue to spill over, and regional development in Indonesia depends on understanding the links between islands and with the world.
+
+## Applying the approach in economic analysis
+
+His approach suggests mapping the channels through which a shock travels. List trade links, financial links and policy links, measure their strength, and use a multiplier model to estimate second-round effects on regional output and employment.
+
+## A worked case
+
+Use an interregional input-output table to simulate a fall in coal or palm oil prices and trace the effect on Kalimantan or Sumatra and on other islands through trade links. Compare the results with actual regional GDP responses. The result shows the reach of commodity shocks.
+
+## Data sources and indicators
+
+Data sources include national and regional input-output tables, social accounting matrices, regional GDP by province, interregional trade flows where available and BIS banking statistics for financial linkages. Useful indicators are sector multipliers, regional dependence on commodities and cross-border bank exposure.
+
+## A project you could run on Indonesian data
+
+A project could estimate spillovers from Java to other regions using provincial data and spatial econometrics, and test whether infrastructure investment changed the strength of these links.
+
+## A critical assessment
+
+Large models rest on assumptions that are hard to verify, for example fixed coefficients in input-output analysis. Data for interregional flows are limited. Results should be seen as scenario tools, and not as precise predictions.
+
+## Where to start reading
+
+Read his books and papers on financial crises in Asia, the Isard tradition in regional science, and the Asian Development Bank's regional economic integration reports. Tools for input-output work are available in open source packages, and QuantEcon lectures cover related numerical methods.
+
+## Questions to carry away
+
+1. Which channels carry shocks between regions in Indonesia?
+2. How reliable are input-output multipliers?
+3. What indicators give early warning of contagion?
+
+## Verdict
+
+A scholar of linkages whose methods help to see how shocks travel. Please verify his affiliations and publication list before citing.
 
 
 

@@ -3,34 +3,80 @@ title: "Boediono"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ec04.webp" alt="Boediono"></div><div><span class="rv-kick">Profile. Living economist</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ec04.webp" alt="Boediono"></div><div><span class="rv-kick">Featured profile. Living economist</span></div></div>
 ```
 
 | | |
 |---|---|
 | **Name** | Boediono |
-| **Role** | Former Vice President, former Governor of Bank Indonesia |
+| **Role (check current)** | Former Vice President, former Governor of Bank Indonesia |
 | **Focus** | Monetary policy, stability |
 
-## Angle of this review
+## Angle of this profile
 
-Inspirational and thematic. The review looks at the research focus and what practitioners can learn from it.
+Inspirational and thematic, with a critical reading. It looks at the research focus and public work, and shows what practitioners can learn from it. Roles change, so verify current positions before citing.
 
-## Background
+## Background and career
 
-Boediono: Former Vice President, former Governor of Bank Indonesia. Roles change, so check current appointments before citing them.
+Boediono studied economics in Australia and the United States, and earned his doctorate at the Wharton School of the University of Pennsylvania. He was a professor of economics at Gadjah Mada University and held several official posts, including Minister of National Development Planning in the late 1990s, Minister of Finance from 2001 to 2004, Coordinating Minister for the Economy from 2005 to 2008, Governor of Bank Indonesia from 2008 to 2009 and Vice President from 2009 to 2014. He has since returned to academic and public roles.
 
-## Main contribution
+## Why this economist is well known
 
-Research and policy work in monetary policy, stability.
+He is known as a technocrat who held the top positions in economic policy across several governments, as a central banker during the global financial crisis of 2008, and as the author of textbooks widely used in Indonesian universities.
 
-## Impact and relevance
+## Policy and research context
 
-The work shapes policy debate and teaching. Follow the primary publications and official statements for the precise positions.
+He worked through the Asian financial crisis and recovery, the return to inflation stability in the 2000s and the global crisis of 2008. The Bank Century rescue of 2008 became a major political controversy, and the debate over the decision to rescue the bank continued for years, touching on questions of systemic risk and accountability.
 
-## Balance
+## Core ideas and approach
 
-The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+His approach emphasises macroeconomic stability, prudence in money and fiscal policy, institutional strength and gradual reform. He is associated with a cautious style of management and with the importance of the rule of law in the economy.
+
+## Significant contributions
+
+His contributions include the 1998 to 2004 crisis recovery measures, the continuation of fiscal consolidation, policy during the 2008 crisis, textbooks on microeconomics and macroeconomics, and work on institutional economics and public policy.
+
+## Terms to know
+
+Terms to know: systemic risk, lender of last resort, bank resolution, deposit insurance, inflation targeting framework and central bank independence. The Bank Century case is commonly cited in studies of bank resolution design in Indonesia.
+
+## Why the work matters today
+
+Questions of financial stability, bank resolution, central bank independence and the coordination of monetary and fiscal policy remain central. The financial system safety net laws passed after 2008 reflect the lessons of the period.
+
+## Applying the approach in economic analysis
+
+His experience suggests analysing monetary policy as an institutional problem as well as a technical one. Ask how decisions are made under time pressure, what the legal powers are, how information flows between the central bank, the finance ministry and the deposit insurer, and how accountability works.
+
+## A worked case
+
+Study the events of November 2008 using bank balance sheets, deposit flows, money market rates and the timeline of decisions. Construct a counterfactual of contagion risk, and review the findings of audits and inquiries. This shows how crisis decisions must be evaluated with the information available at the time as well as with hindsight.
+
+## Data sources and indicators
+
+Data sources include Bank Indonesia monetary statistics, bank-level financial reports, deposit insurance statistics, the financial authority's data and BIS reports. Useful indicators are interbank rates, deposit growth, capital adequacy, non-performing loans and the policy rate.
+
+## A project you could run on Indonesian data
+
+A project could examine the transmission of the policy rate to lending and deposit rates in Indonesia and how it changed after the 2008 crisis, or compare the bank resolution framework before and after 2008 with international standards.
+
+## A critical assessment
+
+Critics raised questions about the handling of the Bank Century case and its accountability, while others argued that the decision prevented wider contagion. His stabilisation approach has been described as cautious, and some think structural reforms were too slow. Evaluations should rely on the audit reports and academic studies.
+
+## Where to start reading
+
+Read his textbooks on economics, his lectures on institutions and development, Bank Indonesia reports from 2008 to 2009, and studies of the global financial crisis in emerging markets.
+
+## Questions to carry away
+
+1. How should crisis decisions be judged with incomplete information?
+2. What legal design best supports bank resolution?
+3. How independent should a central bank be from fiscal authorities?
+
+## Verdict
+
+A senior technocrat whose career spans the main macro episodes of the reform era, and whose record is best read through primary documents.
 
 
 

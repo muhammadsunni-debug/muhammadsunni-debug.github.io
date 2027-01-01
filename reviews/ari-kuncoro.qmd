@@ -3,34 +3,80 @@ title: "Ari Kuncoro"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ec10.webp" alt="Ari Kuncoro"></div><div><span class="rv-kick">Profile. Living economist</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ec10.webp" alt="Ari Kuncoro"></div><div><span class="rv-kick">Featured profile. Living economist</span></div></div>
 ```
 
 | | |
 |---|---|
 | **Name** | Ari Kuncoro |
-| **Role** | Universitas Indonesia economist, former rector |
+| **Role (check current)** | Universitas Indonesia economist, former rector |
 | **Focus** | Industrial organisation, institutions |
 
-## Angle of this review
+## Angle of this profile
 
-Inspirational and thematic. The review looks at the research focus and what practitioners can learn from it.
+Inspirational and thematic, with a critical reading. It looks at the research focus and public work, and shows what practitioners can learn from it. Roles change, so verify current positions before citing.
 
-## Background
+## Background and career
 
-Ari Kuncoro: Universitas Indonesia economist, former rector. Roles change, so check current appointments before citing them.
+Ari Kuncoro is an economist at the University of Indonesia, where he served as rector from 2019 to 2024. He has taught in the Faculty of Economics and Business, and has held positions on boards of financial institutions. He studied economics in Indonesia and abroad. Check his present roles before citing them.
 
-## Main contribution
+## Why this economist is well known
 
-Research and policy work in industrial organisation, institutions.
+He is known for empirical research on industrial organisation, firm behaviour and institutions in Indonesia, and as a university leader who also contributes to policy discussion on banking, industry and the economy.
 
-## Impact and relevance
+## Policy and research context
 
-The work shapes policy debate and teaching. Follow the primary publications and official statements for the precise positions.
+Indonesian manufacturing has gone through boom, crisis and restructuring, and decentralisation changed the relationship between firms and local governments. Understanding productivity and investment therefore requires firm-level data and attention to local institutions.
 
-## Balance
+## Core ideas and approach
 
-The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+His work focuses on how firms respond to institutions, regulation and the business environment. He examines questions such as the effect of decentralisation and local governance on firms, the structure of industry, bank lending and the role of the state.
+
+## Significant contributions
+
+Contributions include papers on manufacturing firms and corruption, industrial concentration and productivity, and banking, as well as leadership in building research capacity at his university.
+
+## Terms to know
+
+Terms to know: industrial organisation, firm-level productivity, market concentration, institutions, corruption as a tax on firms, decentralisation and bank credit. Firm-level data from annual manufacturing surveys is the standard source for this field.
+
+## Why the work matters today
+
+Competition policy, state-owned enterprise roles, investment climate, regional autonomy and the structure of manufacturing remain current. The relationship between institutions and firm performance is central to the reform agenda.
+
+## Applying the approach in economic analysis
+
+His field offers a practical workflow. Build a firm panel, measure productivity, relate it to institutional variables such as local governance quality or licensing time, and control for size and sector.
+
+## A worked case
+
+Use the annual manufacturing survey for 2010 to 2020 to estimate total factor productivity by firm and relate it to the province's business climate index. Test whether firms in better governed regions are more productive and invest more. The finding would give evidence on the value of local reform.
+
+## Data sources and indicators
+
+Data sources include the annual large and medium manufacturing survey, the economic census, provincial business climate indices, the competition authority's case records and bank-level data. Useful indicators are firm productivity, market share concentration, investment rate and lending spreads.
+
+## A project you could run on Indonesian data
+
+A project could assess the effect of the online licensing system on firm entry across districts using difference-in-differences with staggered adoption, or the concentration trend in key manufacturing industries.
+
+## A critical assessment
+
+Firm survey data have limitations, including coverage of small firms and measurement error in capital. Causal claims about institutions require careful identification. Commentary on topical policy may reflect a mix of academic and institutional perspectives.
+
+## Where to start reading
+
+Read his academic papers on Indonesian manufacturing and institutions, the work of Hal Hill on industrial development, and the literature on corruption and firms by Shleifer and Vishny.
+
+## Questions to carry away
+
+1. How much does local governance affect firm productivity?
+2. Which industries are the most concentrated and why?
+3. What does evidence say about the effect of licensing reform?
+
+## Verdict
+
+An academic economist of firms and institutions. Please verify current roles and the publication list before citing.
 
 
 

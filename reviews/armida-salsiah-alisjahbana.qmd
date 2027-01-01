@@ -3,34 +3,80 @@ title: "Armida Salsiah Alisjahbana"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ec06.webp" alt="Armida Salsiah Alisjahbana"></div><div><span class="rv-kick">Profile. Living economist</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ec06.webp" alt="Armida Salsiah Alisjahbana"></div><div><span class="rv-kick">Featured profile. Living economist</span></div></div>
 ```
 
 | | |
 |---|---|
 | **Name** | Armida Salsiah Alisjahbana |
-| **Role** | Former National Development Planning Minister, UN ESCAP leadership |
+| **Role (check current)** | Former National Development Planning Minister, UN ESCAP leadership |
 | **Focus** | Development planning, regional cooperation |
 
-## Angle of this review
+## Angle of this profile
 
-Inspirational and thematic. The review looks at the research focus and what practitioners can learn from it.
+Inspirational and thematic, with a critical reading. It looks at the research focus and public work, and shows what practitioners can learn from it. Roles change, so verify current positions before citing.
 
-## Background
+## Background and career
 
-Armida Salsiah Alisjahbana: Former National Development Planning Minister, UN ESCAP leadership. Roles change, so check current appointments before citing them.
+Armida Alisjahbana studied economics at the University of Indonesia and earned her doctorate at Washington State University. She taught at Padjadjaran University and directed research at its Institute of Economic and Social Research. She served as Minister of National Development Planning and head of Bappenas from 2009 to 2014, and from 2018 to 2023 as Executive Secretary of the United Nations Economic and Social Commission for Asia and the Pacific (ESCAP). Check the current position before citing it.
 
-## Main contribution
+## Why this economist is well known
 
-Research and policy work in development planning, regional cooperation.
+She is known for leading national planning in the period of the medium-term plan 2010 to 2014 and the master plan for acceleration of economic development, and for leading a major UN regional commission with a focus on sustainable development and regional cooperation.
 
-## Impact and relevance
+## Policy and research context
 
-The work shapes policy debate and teaching. Follow the primary publications and official statements for the precise positions.
+Indonesia's planning in the early 2010s sought to turn a commodity boom into lasting capacity through infrastructure and regional economic corridors. Internationally, the Millennium Development Goals were giving way to the Sustainable Development Goals. At ESCAP the pandemic and the green transition shaped the agenda.
 
-## Balance
+## Core ideas and approach
 
-The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+Her approach combines development planning with regional economic research. She stresses inclusive growth, the Sustainable Development Goals, connectivity, the role of the digital economy and the need for cooperation among Asia-Pacific countries on trade, transport and climate.
+
+## Significant contributions
+
+Contributions include the national medium-term development plan, the master plan for the acceleration and expansion of Indonesia's economic development, work on the Millennium Development Goals, and at ESCAP, the regional roadmaps for sustainable development and the reports on the Asia-Pacific economy.
+
+## Terms to know
+
+Terms to know: medium-term development plan, economic corridor, Millennium Development Goals, Sustainable Development Goals, regional connectivity, inclusive growth and development planning. Economic corridors, which link production clusters through transport, were a core idea of the planning in that period.
+
+## Why the work matters today
+
+Regional connectivity, the SDGs, the digital transformation and climate adaptation remain priorities. Indonesia's planning institutions continue to balance long-term visions with short-term budgets.
+
+## Applying the approach in economic analysis
+
+Her work suggests using planning documents as testable commitments. Compare the targets in the plan with outcomes for growth, poverty, infrastructure and social indicators, and identify the reasons for deviations. This gives a way to learn from the planning cycle.
+
+## A worked case
+
+Assemble the targets of the 2010 to 2014 medium-term plan for growth, poverty, unemployment and infrastructure, and compare with outcomes from national statistics. Explain the gaps by external conditions, budget limits and implementation issues. The exercise gives a structured review of planning performance.
+
+## Data sources and indicators
+
+Data sources include Bappenas plan documents, Statistics Indonesia indicators, the SDG tracking data from the national statistics agency and the United Nations, and the Asia-Pacific SDG progress reports from ESCAP. Useful indicators are the poverty rate, the share of infrastructure investment in GDP and composite SDG progress scores.
+
+## A project you could run on Indonesian data
+
+A project could measure regional convergence in Indonesia using provincial GDP data, and test whether corridor-based investments were followed by faster growth in the connected regions.
+
+## A critical assessment
+
+Critics argue that the master plan's targets were optimistic, that implementation of infrastructure lagged, and that commodity dependence persisted. Others think planning documents are too broad to guide allocation. Supporters say that planning provides a coordination framework that would otherwise be missing.
+
+## Where to start reading
+
+Read the plan documents, the ESCAP Economic and Social Survey of Asia and the Pacific, and her papers on regional development. Compare with the World Bank's analyses of Indonesian regional inequality.
+
+## Questions to carry away
+
+1. How should plan targets be tied to budgets?
+2. What makes regional corridors succeed?
+3. How can regional cooperation on climate be made effective?
+
+## Verdict
+
+A planning economist whose career links national development planning with regional diplomacy.
 
 
 

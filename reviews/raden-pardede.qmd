@@ -3,34 +3,80 @@ title: "Raden Pardede"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ec08.webp" alt="Raden Pardede"></div><div><span class="rv-kick">Profile. Living economist</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ec08.webp" alt="Raden Pardede"></div><div><span class="rv-kick">Featured profile. Living economist</span></div></div>
 ```
 
 | | |
 |---|---|
 | **Name** | Raden Pardede |
-| **Role** | Economist, former senior adviser and financial-sector official |
+| **Role (check current)** | Economist, former senior adviser and financial-sector official |
 | **Focus** | Financial stability, macro-finance |
 
-## Angle of this review
+## Angle of this profile
 
-Inspirational and thematic. The review looks at the research focus and what practitioners can learn from it.
+Inspirational and thematic, with a critical reading. It looks at the research focus and public work, and shows what practitioners can learn from it. Roles change, so verify current positions before citing.
 
-## Background
+## Background and career
 
-Raden Pardede: Economist, former senior adviser and financial-sector official. Roles change, so check current appointments before citing them.
+Raden Pardede is an Indonesian economist who has worked in the financial sector, in advisory roles for government and in public commentary on macroeconomic and financial policy. His roles have included positions in economic policy committees and boards of financial institutions. Because titles change, check his current position and the exact dates of earlier roles in a primary source before citing them.
 
-## Main contribution
+## Why this economist is well known
 
-Research and policy work in financial stability, macro-finance.
+He is known in policy circles as a macro-financial analyst who comments on growth, financial stability, capital markets and the banking sector, and who has been involved in the design of economic recovery efforts.
 
-## Impact and relevance
+## Policy and research context
 
-The work shapes policy debate and teaching. Follow the primary publications and official statements for the precise positions.
+The Indonesian financial system is dominated by banks, with a shallow capital market, limited long-term finance and heavy dependence on foreign portfolio flows for government bonds. Financial deepening and stability therefore go together, and the policy agenda includes the development of bond and equity markets and the supervision of banks and non-bank institutions.
 
-## Balance
+## Core ideas and approach
 
-The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+His commentary emphasises the links between the financial sector and the real economy, the importance of credit and capital market deepening, and the need for coordination among the fiscal, monetary and financial authorities. He stresses financial stability as a condition for growth.
+
+## Significant contributions
+
+His contributions lie in advisory work on economic policy and financial reform, in public education on macro-financial issues, and in commentary that connects market developments with policy choices.
+
+## Terms to know
+
+Terms to know: financial deepening, financial stability, macroprudential policy, shadow banking, financial inclusion, capital market development and systemic risk. Financial deepening refers to the growth of financial assets relative to GDP.
+
+## Why the work matters today
+
+Topics such as credit growth, liquidity conditions, the development of the bond market, the role of state banks and the oversight of fintech lending are relevant to his field and active in current debate.
+
+## Applying the approach in economic analysis
+
+A macro-financial lens combines balance sheet indicators with real economy data. Track credit growth against nominal GDP, the loan to deposit ratio, bank capital and liquidity, and the investor base of the bond market to see where risk may build.
+
+## A worked case
+
+Assemble quarterly data on credit growth, bank liquidity, the policy rate and government bond yields for 2019 to 2024. Show how liquidity conditions and yields responded to monetary and fiscal measures, and examine the link with growth in investment. The case illustrates financial transmission.
+
+## Data sources and indicators
+
+Data sources include the financial authority's banking statistics, Bank Indonesia's monetary and financial statistics, the stock exchange and bond market data, and the IMF's financial soundness indicators. Useful indicators are credit to GDP, capital adequacy, the share of foreign holdings of bonds and the yield curve slope.
+
+## A project you could run on Indonesian data
+
+A project could estimate the effect of bond market development on corporate financing, or examine the concentration of bank lending and its relationship with productivity across sectors.
+
+## A critical assessment
+
+Commentary, as distinct from published research, can be hard to test because the arguments are not always tied to specific data. Readers should look for the underlying evidence. Advisory roles may also involve perspectives from institutions where the person has worked.
+
+## Where to start reading
+
+Read his public talks and interviews alongside primary data from the financial authority and Bank Indonesia, and academic work on financial development such as studies by Ross Levine and the IMF's reports on Indonesia.
+
+## Questions to carry away
+
+1. What signals show a credit boom turning into a risk?
+2. How can long-term finance be developed in a bank-based system?
+3. What are the right roles for state banks?
+
+## Verdict
+
+A macro-financial voice whose views are best read alongside primary financial data. This profile is shorter on detail because public records of his formal publications are limited, so please verify roles and dates.
 
 
 
