@@ -453,10 +453,10 @@ main.content table { display:block; max-width:100%; overflow-x:auto; }
 .ie-no { font-size:.75rem; font-weight:700; letter-spacing:.18em; color:var(--accent-ink); }
 @media (max-width: 640px) { .ie-item { flex-direction:column; } .ie-img { flex:none; width:170px; } }
 /* REVIEWS */
-.lc-foot { margin-top:auto; display:flex; align-items:center; justify-content:space-between; gap:.6rem; flex-wrap:wrap; padding-top:.5rem; }
+.lc-foot { margin-top:auto; display:flex; flex-direction:column; align-items:flex-start; gap:.7rem; padding-top:.6rem; padding-right:4.6rem; }
 .lc-more, .ie-more a { font-size:.82rem; font-weight:700; letter-spacing:.06em; color:var(--accent-ink); text-decoration:none; border-bottom:1.5px solid currentColor; padding-bottom:1px; transition:letter-spacing .3s var(--ease), color .2s; }
 .lc-more:hover, .ie-more a:hover { letter-spacing:.11em; color:var(--gold); }
-.lc-foot .lc-tag { margin-top:0; }
+.lc-foot .lc-tag { margin-top:0; max-width:100%; }
 .ie-more { margin-top:.8rem !important; }
 .rv-head { display:flex; gap:1.6rem; align-items:flex-end; margin:0 0 1.6rem; }
 .rv-hero-img { position:relative; flex:0 0 150px; height:210px; border-radius:16px; overflow:hidden; background:#E9D3AA; box-shadow:0 14px 28px rgba(61,43,31,.18); }
