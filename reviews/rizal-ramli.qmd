@@ -1,0 +1,38 @@
+---
+title: "Rizal Ramli"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi09.webp" alt="Rizal Ramli"></div><div><span class="rv-kick">Profile. Pioneer of Indonesian economics</span></div></div>
+```
+
+| | |
+|---|---|
+| **Name** | Rizal Ramli |
+| **Years** | 1954 to 2024 |
+| **Role** | Former coordinating economic minister |
+| **Focus** | Economic restructuring, political economy |
+
+## Angle of this review
+
+Historical and biographical. The review places the figure in Indonesia's economic history.
+
+## Life and context
+
+Rizal Ramli (1954 to 2024) was former coordinating economic minister
+
+## Main contribution
+
+Work centred on economic restructuring, political economy.
+
+## Legacy
+
+The institutions and debates that followed still shape Indonesian economic policy. Compare this figure with the others on the list to see how ideas changed across decades.
+
+## Balance
+
+The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+
+
+
+[Back to the Library](../library.qmd)

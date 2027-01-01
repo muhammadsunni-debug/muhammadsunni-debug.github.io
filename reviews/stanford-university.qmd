@@ -1,0 +1,38 @@
+---
+title: "Stanford University"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/s03.webp" alt="Stanford University"></div><div><span class="rv-kick">Institution review. Stanford, USA</span></div></div>
+```
+
+| | |
+|---|---|
+| **Institution** | Stanford University |
+| **Programme** | Economics PhD |
+| **Location** | Stanford, USA |
+| **Focus** | Innovation, applied micro, macro |
+
+## Angle of this review
+
+Practical. The review asks who the programme suits.
+
+## Profile
+
+Stanford University offers Economics PhD in Stanford, USA. Its strengths include innovation, applied micro, macro.
+
+## Strengths
+
+It offers a strong research community and a clear academic profile.
+
+## Cautions
+
+Admission, funding and fit change by cycle. Confirm current requirements on the official page.
+
+## Recommendation
+
+Compare curriculum, funding, research fit and entry requirements on the official page for each admission cycle.
+
+
+
+[Back to the Library](../library.qmd)

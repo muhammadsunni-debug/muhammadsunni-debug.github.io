@@ -1,0 +1,38 @@
+---
+title: "Mohammad Hatta"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi01.webp" alt="Mohammad Hatta"></div><div><span class="rv-kick">Profile. Pioneer of Indonesian economics</span></div></div>
+```
+
+| | |
+|---|---|
+| **Name** | Mohammad Hatta |
+| **Years** | 1902 to 1980 |
+| **Role** | Founding Vice President, economic thinker |
+| **Focus** | Cooperatives, economic democracy |
+
+## Angle of this review
+
+Historical and biographical. The review places the figure in Indonesia's economic history.
+
+## Life and context
+
+Mohammad Hatta (1902 to 1980) was founding Vice President, economic thinker
+
+## Main contribution
+
+Work centred on cooperatives, economic democracy.
+
+## Legacy
+
+The institutions and debates that followed still shape Indonesian economic policy. Compare this figure with the others on the list to see how ideas changed across decades.
+
+## Balance
+
+The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+
+
+
+[Back to the Library](../library.qmd)

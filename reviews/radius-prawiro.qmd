@@ -1,0 +1,38 @@
+---
+title: "Radius Prawiro"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi07.webp" alt="Radius Prawiro"></div><div><span class="rv-kick">Profile. Pioneer of Indonesian economics</span></div></div>
+```
+
+| | |
+|---|---|
+| **Name** | Radius Prawiro |
+| **Years** | 1928 to 2005 |
+| **Role** | Former Minister of Finance, former Bank Indonesia Governor |
+| **Focus** | Monetary policy, financial reform |
+
+## Angle of this review
+
+Historical and biographical. The review places the figure in Indonesia's economic history.
+
+## Life and context
+
+Radius Prawiro (1928 to 2005) was former Minister of Finance, former Bank Indonesia Governor
+
+## Main contribution
+
+Work centred on monetary policy, financial reform.
+
+## Legacy
+
+The institutions and debates that followed still shape Indonesian economic policy. Compare this figure with the others on the list to see how ideas changed across decades.
+
+## Balance
+
+The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+
+
+
+[Back to the Library](../library.qmd)

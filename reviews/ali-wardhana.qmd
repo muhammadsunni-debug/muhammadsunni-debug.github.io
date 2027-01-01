@@ -1,0 +1,38 @@
+---
+title: "Ali Wardhana"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi06.webp" alt="Ali Wardhana"></div><div><span class="rv-kick">Profile. Pioneer of Indonesian economics</span></div></div>
+```
+
+| | |
+|---|---|
+| **Name** | Ali Wardhana |
+| **Years** | 1928 to 2015 |
+| **Role** | Former Minister of Finance, coordinating economic minister |
+| **Focus** | Fiscal discipline, macro management |
+
+## Angle of this review
+
+Historical and biographical. The review places the figure in Indonesia's economic history.
+
+## Life and context
+
+Ali Wardhana (1928 to 2015) was former Minister of Finance, coordinating economic minister
+
+## Main contribution
+
+Work centred on fiscal discipline, macro management.
+
+## Legacy
+
+The institutions and debates that followed still shape Indonesian economic policy. Compare this figure with the others on the list to see how ideas changed across decades.
+
+## Balance
+
+The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+
+
+
+[Back to the Library](../library.qmd)

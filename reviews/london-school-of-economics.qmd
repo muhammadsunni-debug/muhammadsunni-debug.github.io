@@ -1,0 +1,38 @@
+---
+title: "London School of Economics"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/s05.webp" alt="London School of Economics"></div><div><span class="rv-kick">Institution review. London, UK</span></div></div>
+```
+
+| | |
+|---|---|
+| **Institution** | London School of Economics |
+| **Programme** | Economics MSc and research degrees |
+| **Location** | London, UK |
+| **Focus** | International economics, political economy |
+
+## Angle of this review
+
+Practical. The review asks who the programme suits.
+
+## Profile
+
+London School of Economics offers Economics MSc and research degrees in London, UK. Its strengths include international economics, political economy.
+
+## Strengths
+
+It offers a strong research community and a clear academic profile.
+
+## Cautions
+
+Admission, funding and fit change by cycle. Confirm current requirements on the official page.
+
+## Recommendation
+
+Compare curriculum, funding, research fit and entry requirements on the official page for each admission cycle.
+
+
+
+[Back to the Library](../library.qmd)

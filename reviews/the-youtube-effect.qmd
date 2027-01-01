@@ -1,0 +1,48 @@
+---
+title: "The YouTube Effect"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f08.webp" alt="The YouTube Effect"></div><div><span class="rv-kick">Film review. Directed by Alex Winter, 2022</span></div></div>
+```
+
+| | |
+|---|---|
+| **Title** | The YouTube Effect |
+| **Director** | Alex Winter |
+| **Year** | 2022 |
+| **Economic theme** | Digital platforms |
+
+## Angle of this review
+
+Thematic and social. The review looks at the economic idea behind the story, not at film craft alone.
+
+## Synopsis
+
+How a platform reshaped information, creator incentives and market concentration.
+
+## Theme and message
+
+The central theme is digital platforms. How a platform reshaped information, creator incentives and market concentration.
+
+## Characters and performance
+
+The characters carry the economic argument. Watch how their incentives and constraints explain what they do.
+
+## Craft
+
+Notice how the cinematography, editing and music set the pace of the story. Good craft makes the economics easier to follow, but it can also hide simplifications.
+
+## Strengths and weaknesses
+
+**Strength.** It turns an economic idea into a story that people remember and discuss.
+
+**Limitation.** Dramatisation simplifies and compresses events. Check the facts and the data before drawing conclusions.
+
+## Recommendation
+
+Worth watching for its take on digital platforms. Afterwards, look up the real data and the critics of the film's account.
+
+
+
+[Back to the Library](../library.qmd)

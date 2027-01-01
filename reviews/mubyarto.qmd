@@ -1,0 +1,38 @@
+---
+title: "Mubyarto"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi08.webp" alt="Mubyarto"></div><div><span class="rv-kick">Profile. Pioneer of Indonesian economics</span></div></div>
+```
+
+| | |
+|---|---|
+| **Name** | Mubyarto |
+| **Years** | 1938 to 2005 |
+| **Role** | Professor of Economics, Universitas Gadjah Mada |
+| **Focus** | Pancasila economics, rural development |
+
+## Angle of this review
+
+Historical and biographical. The review places the figure in Indonesia's economic history.
+
+## Life and context
+
+Mubyarto (1938 to 2005) was professor of Economics, Universitas Gadjah Mada
+
+## Main contribution
+
+Work centred on pancasila economics, rural development.
+
+## Legacy
+
+The institutions and debates that followed still shape Indonesian economic policy. Compare this figure with the others on the list to see how ideas changed across decades.
+
+## Balance
+
+The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+
+
+
+[Back to the Library](../library.qmd)

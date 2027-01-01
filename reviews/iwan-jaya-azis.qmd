@@ -1,0 +1,37 @@
+---
+title: "Iwan Jaya Azis"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ec09.webp" alt="Iwan Jaya Azis"></div><div><span class="rv-kick">Profile. Living economist</span></div></div>
+```
+
+| | |
+|---|---|
+| **Name** | Iwan Jaya Azis |
+| **Role** | Cornell and Universitas Indonesia economics scholar |
+| **Focus** | Macro-financial economics, regional modelling |
+
+## Angle of this review
+
+Inspirational and thematic. The review looks at the research focus and what practitioners can learn from it.
+
+## Background
+
+Iwan Jaya Azis: Cornell and Universitas Indonesia economics scholar. Roles change, so check current appointments before citing them.
+
+## Main contribution
+
+Research and policy work in macro-financial economics, regional modelling.
+
+## Impact and relevance
+
+The work shapes policy debate and teaching. Follow the primary publications and official statements for the precise positions.
+
+## Balance
+
+The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+
+
+
+[Back to the Library](../library.qmd)

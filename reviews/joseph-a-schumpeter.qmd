@@ -1,0 +1,46 @@
+---
+title: "Joseph A. Schumpeter"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t06.webp" alt="Joseph A. Schumpeter"></div><div><span class="rv-kick">Profile. Evolutionary economics</span></div></div>
+```
+
+| | |
+|---|---|
+| **Name** | Joseph A. Schumpeter |
+| **Lived** | 1883 to 1950 |
+| **Tradition** | Evolutionary economics |
+| **Signature work** | Capitalism, Socialism and Democracy, 1942 |
+
+## Angle of this review
+
+Historical. The review places the thinker in their era and asks what still matters today.
+
+## Life and context
+
+Joseph A. Schumpeter belongs to the evolutionary economics tradition. Creative destruction, entrepreneurship and innovation-driven growth.
+
+## Main contribution
+
+The signature work is Capitalism, Socialism and Democracy, 1942. Creative destruction, entrepreneurship and innovation-driven growth.
+
+## Values and ideas defended
+
+The work reflects the concerns of its time and the questions that the evolutionary economics tradition put at the centre.
+
+## Challenges and criticism
+
+Every major thinker has critics. Some assumptions have been revised or rejected by later research, which is part of how the field progresses.
+
+## Legacy and relevance
+
+The body of work is influential and easy to trace through primary sources. Read the original work where you can, then a modern critical introduction.
+
+## Balance
+
+Influence does not mean agreement. Read critics and the historical context next to the ideas.
+
+
+
+[Back to the Library](../library.qmd)

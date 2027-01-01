@@ -1,0 +1,44 @@
+---
+title: "IELTS Advantage: Writing Skills"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ie-w02.webp" alt="IELTS Advantage: Writing Skills"></div><div><span class="rv-kick">Book review. Richard Brown and Lewis Richards, 2011, DELTA Publishing</span></div></div>
+```
+
+| | |
+|---|---|
+| **Title** | IELTS Advantage: Writing Skills |
+| **By** | Richard Brown and Lewis Richards, 2011, DELTA Publishing |
+| **Level or focus** | Intermediate to advanced, Academic |
+| **Part of** | IELTS Writing: Five Recommended Resources |
+
+## Angle of this review
+
+Practical. The review asks how to use it inside a real study routine.
+
+## What it covers
+
+Explains how to develop a coherent argument and select relevant evidence for both tasks. The sample responses encourage attention to reasoning, structure and accuracy.
+
+## Who it suits
+
+Learners working on writing at the level described above (intermediate to advanced, academic).
+
+## How to use it
+
+Work through a section, check every answer and review each mistake by type. Then repeat under timed conditions.
+
+## Strengths and weaknesses
+
+**Strength.** It supports structured, repeatable practice.
+
+**Limitation.** Materials age and editions change. Check that the edition you buy matches your test version.
+
+## Recommendation
+
+Use it as one part of a balanced plan. See the [eight-week study sequence](../resources/ielts-eight-week-plan.qmd) and always confirm test details on the official IELTS pages.
+
+
+
+[Back to the Library](../library.qmd)

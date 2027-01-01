@@ -1,0 +1,38 @@
+---
+title: "MIT"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/s01.webp" alt="MIT"></div><div><span class="rv-kick">Institution review. Cambridge, USA</span></div></div>
+```
+
+| | |
+|---|---|
+| **Institution** | MIT |
+| **Programme** | Economics PhD |
+| **Location** | Cambridge, USA |
+| **Focus** | Development, labour, econometrics |
+
+## Angle of this review
+
+Practical. The review asks who the programme suits.
+
+## Profile
+
+MIT offers Economics PhD in Cambridge, USA. Its strengths include development, labour, econometrics.
+
+## Strengths
+
+It offers a strong research community and a clear academic profile.
+
+## Cautions
+
+Admission, funding and fit change by cycle. Confirm current requirements on the official page.
+
+## Recommendation
+
+Compare curriculum, funding, research fit and entry requirements on the official page for each admission cycle.
+
+
+
+[Back to the Library](../library.qmd)

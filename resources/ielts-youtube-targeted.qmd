@@ -5,23 +5,23 @@ title: "IELTS on YouTube: Targeted Improvement and Official Channels"
 Use these channels to refine specific weaknesses and confirm official expectations. The selection below comes from my January 2027 reading and learning guide. Band ranges are suggested learning levels and not guaranteed outcomes.
 
 ```{=html}
-<div class="ie-item"><div class="ie-img"><img src="../images/lib/ie-z01.webp" alt="IELTS with Fiona" loading="lazy"></div><div class="ie-txt"><span class="ie-no">01</span><h2>IELTS with Fiona</h2><p class="ie-by"><em>Fiona Wattam</em>. Vocabulary, Writing, Reading strategies.</p><p>Research-informed, practical explanations of common linguistic errors and exam technique. Useful for learners who want precision instead of shortcuts.</p></div></div>
+<div class="ie-item"><div class="ie-img"><img src="../images/lib/ie-z01.webp" alt="IELTS with Fiona" loading="lazy"></div><div class="ie-txt"><span class="ie-no">01</span><h2>IELTS with Fiona</h2><p class="ie-by"><em>Fiona Wattam</em>. Vocabulary, Writing, Reading strategies.</p><p>Research-informed, practical explanations of common linguistic errors and exam technique. Useful for learners who want precision instead of shortcuts.</p><p class="ie-more"><a href="../reviews/ielts-with-fiona.html">Read review &rarr;</a></p></div></div>
 ```
 
 ```{=html}
-<div class="ie-item"><div class="ie-img"><img src="../images/lib/ie-z02.webp" alt="IELTS Jacky" loading="lazy"></div><div class="ie-txt"><span class="ie-no">02</span><h2>IELTS Jacky</h2><p class="ie-by"><em>Jacky</em>. Step-by-step Writing and test strategies.</p><p>Accessible, structured guidance on task types and how to organise responses. Suitable for independent learners who want lessons broken into manageable actions.</p></div></div>
+<div class="ie-item"><div class="ie-img"><img src="../images/lib/ie-z02.webp" alt="IELTS Jacky" loading="lazy"></div><div class="ie-txt"><span class="ie-no">02</span><h2>IELTS Jacky</h2><p class="ie-by"><em>Jacky</em>. Step-by-step Writing and test strategies.</p><p>Accessible, structured guidance on task types and how to organise responses. Suitable for independent learners who want lessons broken into manageable actions.</p><p class="ie-more"><a href="../reviews/ielts-jacky.html">Read review &rarr;</a></p></div></div>
 ```
 
 ```{=html}
-<div class="ie-item"><div class="ie-img contain"><img src="../images/lib/ie-z03.webp" alt="TakeIELTS Official" loading="lazy"></div><div class="ie-txt"><span class="ie-no">03</span><h2>TakeIELTS Official</h2><p class="ie-by"><em>British Council, official channel</em>. Test format, practice, official preparation.</p><p>An authoritative starting point for understanding the test and its expectations. Especially useful for checking advice from independent teachers.</p></div></div>
+<div class="ie-item"><div class="ie-img contain"><img src="../images/lib/ie-z03.webp" alt="TakeIELTS Official" loading="lazy"></div><div class="ie-txt"><span class="ie-no">03</span><h2>TakeIELTS Official</h2><p class="ie-by"><em>British Council, official channel</em>. Test format, practice, official preparation.</p><p>An authoritative starting point for understanding the test and its expectations. Especially useful for checking advice from independent teachers.</p><p class="ie-more"><a href="../reviews/takeielts-official.html">Read review &rarr;</a></p></div></div>
 ```
 
 ```{=html}
-<div class="ie-item"><div class="ie-img"><img src="../images/lib/ie-z04.webp" alt="IELTS by IDP" loading="lazy"></div><div class="ie-txt"><span class="ie-no">04</span><h2>IELTS by IDP</h2><p class="ie-by"><em>IDP Education, official channel</em>. Test preparation, Speaking samples, FAQs.</p><p>Official test-taking information and preparation videos that help avoid myths about the exam and clarify what is actually assessed.</p></div></div>
+<div class="ie-item"><div class="ie-img"><img src="../images/lib/ie-z04.webp" alt="IELTS by IDP" loading="lazy"></div><div class="ie-txt"><span class="ie-no">04</span><h2>IELTS by IDP</h2><p class="ie-by"><em>IDP Education, official channel</em>. Test preparation, Speaking samples, FAQs.</p><p>Official test-taking information and preparation videos that help avoid myths about the exam and clarify what is actually assessed.</p><p class="ie-more"><a href="../reviews/ielts-by-idp.html">Read review &rarr;</a></p></div></div>
 ```
 
 ```{=html}
-<div class="ie-item"><div class="ie-img contain"><img src="../images/lib/ie-z05.webp" alt="English with Cambridge" loading="lazy"></div><div class="ie-txt"><span class="ie-no">05</span><h2>English with Cambridge</h2><p class="ie-by"><em>Cambridge University Press and Assessment, official channel</em>. Supporting English language skills.</p><p>Not exclusively an IELTS channel, but useful for grammar, pronunciation, language-learning skills and broader assessment literacy.</p></div></div>
+<div class="ie-item"><div class="ie-img contain"><img src="../images/lib/ie-z05.webp" alt="English with Cambridge" loading="lazy"></div><div class="ie-txt"><span class="ie-no">05</span><h2>English with Cambridge</h2><p class="ie-by"><em>Cambridge University Press and Assessment, official channel</em>. Supporting English language skills.</p><p>Not exclusively an IELTS channel, but useful for grammar, pronunciation, language-learning skills and broader assessment literacy.</p><p class="ie-more"><a href="../reviews/english-with-cambridge.html">Read review &rarr;</a></p></div></div>
 ```
 
 ## Practical note

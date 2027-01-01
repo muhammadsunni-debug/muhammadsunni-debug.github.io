@@ -1,0 +1,44 @@
+---
+title: "Get Ready for IELTS Listening"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ie-l01.webp" alt="Get Ready for IELTS Listening"></div><div><span class="rv-kick">Book review. Jane Short, 2012, Collins</span></div></div>
+```
+
+| | |
+|---|---|
+| **Title** | Get Ready for IELTS Listening |
+| **By** | Jane Short, 2012, Collins |
+| **Level or focus** | Foundation, approx. Band 4 to 5 |
+| **Part of** | IELTS Listening: Five Recommended Resources |
+
+## Angle of this review
+
+Practical. The review asks how to use it inside a real study routine.
+
+## What it covers
+
+A gentle route into forms, maps, numbers and everyday conversations. The graded audio exercises build confidence before full-length tests.
+
+## Who it suits
+
+Learners working on listening at the level described above (foundation, approx. band 4 to 5).
+
+## How to use it
+
+Work through a section, check every answer and review each mistake by type. Then repeat under timed conditions.
+
+## Strengths and weaknesses
+
+**Strength.** It supports structured, repeatable practice.
+
+**Limitation.** Materials age and editions change. Check that the edition you buy matches your test version.
+
+## Recommendation
+
+Use it as one part of a balanced plan. See the [eight-week study sequence](../resources/ielts-eight-week-plan.qmd) and always confirm test details on the official IELTS pages.
+
+
+
+[Back to the Library](../library.qmd)

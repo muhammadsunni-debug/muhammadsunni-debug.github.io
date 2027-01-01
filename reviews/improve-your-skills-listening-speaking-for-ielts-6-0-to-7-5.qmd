@@ -1,0 +1,44 @@
+---
+title: "Improve Your Skills: Listening & Speaking for IELTS 6.0 to 7.5"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ie-l03.webp" alt="Improve Your Skills: Listening &amp; Speaking for IELTS 6.0 to 7.5"></div><div><span class="rv-kick">Book review. Joanna Preshous, 2014, Macmillan Education</span></div></div>
+```
+
+| | |
+|---|---|
+| **Title** | Improve Your Skills: Listening & Speaking for IELTS 6.0 to 7.5 |
+| **By** | Joanna Preshous, 2014, Macmillan Education |
+| **Level or focus** | Intermediate to advanced |
+| **Part of** | IELTS Listening: Five Recommended Resources |
+
+## Angle of this review
+
+Practical. The review asks how to use it inside a real study routine.
+
+## What it covers
+
+Bridges general listening ability and exam technique by combining focused listening tasks with vocabulary and pronunciation practice. Useful for learners aiming beyond Band 6.
+
+## Who it suits
+
+Learners working on listening at the level described above (intermediate to advanced).
+
+## How to use it
+
+Work through a section, check every answer and review each mistake by type. Then repeat under timed conditions.
+
+## Strengths and weaknesses
+
+**Strength.** It supports structured, repeatable practice.
+
+**Limitation.** Materials age and editions change. Check that the edition you buy matches your test version.
+
+## Recommendation
+
+Use it as one part of a balanced plan. See the [eight-week study sequence](../resources/ielts-eight-week-plan.qmd) and always confirm test details on the official IELTS pages.
+
+
+
+[Back to the Library](../library.qmd)

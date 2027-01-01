@@ -5,23 +5,23 @@ title: "IELTS on YouTube: Exam Preparation Channels"
 Five high-value channels for structured lessons and exam-specific guidance. The selection below comes from my January 2027 reading and learning guide. Band ranges are suggested learning levels and not guaranteed outcomes.
 
 ```{=html}
-<div class="ie-item"><div class="ie-img contain"><img src="../images/lib/ie-y01.webp" alt="IELTS Advantage" loading="lazy"></div><div class="ie-txt"><span class="ie-no">01</span><h2>IELTS Advantage</h2><p class="ie-by"><em>Christopher Pell and team</em>. Writing, Reading, Speaking, exam strategy.</p><p>Clear explanations of band criteria, authentic-looking sample responses and common mistakes. A strong starting point for candidates who need a coherent preparation system.</p></div></div>
+<div class="ie-item"><div class="ie-img contain"><img src="../images/lib/ie-y01.webp" alt="IELTS Advantage" loading="lazy"></div><div class="ie-txt"><span class="ie-no">01</span><h2>IELTS Advantage</h2><p class="ie-by"><em>Christopher Pell and team</em>. Writing, Reading, Speaking, exam strategy.</p><p>Clear explanations of band criteria, authentic-looking sample responses and common mistakes. A strong starting point for candidates who need a coherent preparation system.</p><p class="ie-more"><a href="../reviews/ielts-advantage.html">Read review &rarr;</a></p></div></div>
 ```
 
 ```{=html}
-<div class="ie-item"><div class="ie-img"><img src="../images/lib/ie-y02.webp" alt="IELTS Liz" loading="lazy"></div><div class="ie-txt"><span class="ie-no">02</span><h2>IELTS Liz</h2><p class="ie-by"><em>Liz, IELTS teacher</em>. All four skills, especially Writing.</p><p>Concise, practical lessons covering question types, vocabulary, timing and marking criteria. Well suited to reviewing a topic before independent practice.</p></div></div>
+<div class="ie-item"><div class="ie-img"><img src="../images/lib/ie-y02.webp" alt="IELTS Liz" loading="lazy"></div><div class="ie-txt"><span class="ie-no">02</span><h2>IELTS Liz</h2><p class="ie-by"><em>Liz, IELTS teacher</em>. All four skills, especially Writing.</p><p>Concise, practical lessons covering question types, vocabulary, timing and marking criteria. Well suited to reviewing a topic before independent practice.</p><p class="ie-more"><a href="../reviews/ielts-liz.html">Read review &rarr;</a></p></div></div>
 ```
 
 ```{=html}
-<div class="ie-item"><div class="ie-img contain"><img src="../images/lib/ie-y03.webp" alt="E2 IELTS" loading="lazy"></div><div class="ie-txt"><span class="ie-no">03</span><h2>E2 IELTS</h2><p class="ie-by"><em>E2Language teaching team</em>. All four skills, walkthroughs, mock practice.</p><p>Long-form lessons and method-based demonstrations that show how to approach a whole question set. Excellent as a companion to timed tests.</p></div></div>
+<div class="ie-item"><div class="ie-img contain"><img src="../images/lib/ie-y03.webp" alt="E2 IELTS" loading="lazy"></div><div class="ie-txt"><span class="ie-no">03</span><h2>E2 IELTS</h2><p class="ie-by"><em>E2Language teaching team</em>. All four skills, walkthroughs, mock practice.</p><p>Long-form lessons and method-based demonstrations that show how to approach a whole question set. Excellent as a companion to timed tests.</p><p class="ie-more"><a href="../reviews/e2-ielts.html">Read review &rarr;</a></p></div></div>
 ```
 
 ```{=html}
-<div class="ie-item"><div class="ie-img"><img src="../images/lib/ie-y04.webp" alt="Fastrack IELTS" loading="lazy"></div><div class="ie-txt"><span class="ie-no">04</span><h2>Fastrack IELTS</h2><p class="ie-by"><em>Asiya</em>. Academic and General Training strategies.</p><p>Approachable walkthroughs, especially for writing and reading, with practical advice on preparation routines and common exam pitfalls.</p></div></div>
+<div class="ie-item"><div class="ie-img"><img src="../images/lib/ie-y04.webp" alt="Fastrack IELTS" loading="lazy"></div><div class="ie-txt"><span class="ie-no">04</span><h2>Fastrack IELTS</h2><p class="ie-by"><em>Asiya</em>. Academic and General Training strategies.</p><p>Approachable walkthroughs, especially for writing and reading, with practical advice on preparation routines and common exam pitfalls.</p><p class="ie-more"><a href="../reviews/fastrack-ielts.html">Read review &rarr;</a></p></div></div>
 ```
 
 ```{=html}
-<div class="ie-item"><div class="ie-img"><img src="../images/lib/ie-y05.webp" alt="English Speaking Success" loading="lazy"></div><div class="ie-txt"><span class="ie-no">05</span><h2>English Speaking Success</h2><p class="ie-by"><em>Keith O'Hare, Keith Speaking Academy</em>. Speaking fluency and lexical resource.</p><p>Useful for learning natural chunks, developing answers on unfamiliar topics and practising conversational fluency. Apply each lesson in your own spontaneous response.</p></div></div>
+<div class="ie-item"><div class="ie-img"><img src="../images/lib/ie-y05.webp" alt="English Speaking Success" loading="lazy"></div><div class="ie-txt"><span class="ie-no">05</span><h2>English Speaking Success</h2><p class="ie-by"><em>Keith O'Hare, Keith Speaking Academy</em>. Speaking fluency and lexical resource.</p><p>Useful for learning natural chunks, developing answers on unfamiliar topics and practising conversational fluency. Apply each lesson in your own spontaneous response.</p><p class="ie-more"><a href="../reviews/english-speaking-success.html">Read review &rarr;</a></p></div></div>
 ```
 
 ## Practical note

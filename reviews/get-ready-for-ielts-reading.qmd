@@ -1,0 +1,44 @@
+---
+title: "Get Ready for IELTS Reading"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ie-r01.webp" alt="Get Ready for IELTS Reading"></div><div><span class="rv-kick">Book review. Els Van Geyte, 2012, Collins</span></div></div>
+```
+
+| | |
+|---|---|
+| **Title** | Get Ready for IELTS Reading |
+| **By** | Els Van Geyte, 2012, Collins |
+| **Level or focus** | Foundation, approx. Band 4 to 5 |
+| **Part of** | IELTS Reading: Five Recommended Resources |
+
+## Angle of this review
+
+Practical. The review asks how to use it inside a real study routine.
+
+## What it covers
+
+Short, progressively challenging texts develop vocabulary and basic reading strategies without overwhelming learners who are not yet ready for full Academic passages.
+
+## Who it suits
+
+Learners working on reading at the level described above (foundation, approx. band 4 to 5).
+
+## How to use it
+
+Work through a section, check every answer and review each mistake by type. Then repeat under timed conditions.
+
+## Strengths and weaknesses
+
+**Strength.** It supports structured, repeatable practice.
+
+**Limitation.** Materials age and editions change. Check that the edition you buy matches your test version.
+
+## Recommendation
+
+Use it as one part of a balanced plan. See the [eight-week study sequence](../resources/ielts-eight-week-plan.qmd) and always confirm test details on the official IELTS pages.
+
+
+
+[Back to the Library](../library.qmd)

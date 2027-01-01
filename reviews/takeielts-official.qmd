@@ -1,0 +1,44 @@
+---
+title: "TakeIELTS Official"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img contain"><img src="../images/lib/ie-z03.webp" alt="TakeIELTS Official"></div><div><span class="rv-kick">Channel review. British Council, official channel</span></div></div>
+```
+
+| | |
+|---|---|
+| **Channel** | TakeIELTS Official |
+| **Creator** | British Council, official channel |
+| **Level or focus** | Test format, practice, official preparation |
+| **Part of** | IELTS on YouTube: Targeted Improvement and Official Channels |
+
+## Angle of this review
+
+Practical. The review asks how to use it inside a real study routine.
+
+## What it covers
+
+An authoritative starting point for understanding the test and its expectations. Especially useful for checking advice from independent teachers.
+
+## Who it suits
+
+Learners working on targeted improvement and official channels at the level described above (test format, practice, official preparation).
+
+## How to use it
+
+Watch with a notebook and pause to try each technique on your own answer.
+
+## Strengths and weaknesses
+
+**Strength.** It supports structured, repeatable practice.
+
+**Limitation.** Materials age and editions change. Check that the edition you buy matches your test version.
+
+## Recommendation
+
+Use it as one part of a balanced plan. See the [eight-week study sequence](../resources/ielts-eight-week-plan.qmd) and always confirm test details on the official IELTS pages.
+
+
+
+[Back to the Library](../library.qmd)

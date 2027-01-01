@@ -1,0 +1,38 @@
+---
+title: "Mohammad Sadli"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi03.webp" alt="Mohammad Sadli"></div><div><span class="rv-kick">Profile. Pioneer of Indonesian economics</span></div></div>
+```
+
+| | |
+|---|---|
+| **Name** | Mohammad Sadli |
+| **Years** | 1922 to 2008 |
+| **Role** | Former investment board chairman and Mining Minister |
+| **Focus** | Investment, industrial policy, deregulation |
+
+## Angle of this review
+
+Historical and biographical. The review places the figure in Indonesia's economic history.
+
+## Life and context
+
+Mohammad Sadli (1922 to 2008) was former investment board chairman and Mining Minister
+
+## Main contribution
+
+Work centred on investment, industrial policy, deregulation.
+
+## Legacy
+
+The institutions and debates that followed still shape Indonesian economic policy. Compare this figure with the others on the list to see how ideas changed across decades.
+
+## Balance
+
+The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+
+
+
+[Back to the Library](../library.qmd)

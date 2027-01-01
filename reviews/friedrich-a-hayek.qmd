@@ -1,0 +1,46 @@
+---
+title: "Friedrich A. Hayek"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t07.webp" alt="Friedrich A. Hayek"></div><div><span class="rv-kick">Profile. Austrian economics</span></div></div>
+```
+
+| | |
+|---|---|
+| **Name** | Friedrich A. Hayek |
+| **Lived** | 1899 to 1992 |
+| **Tradition** | Austrian economics |
+| **Signature work** | The Use of Knowledge in Society, 1945 |
+
+## Angle of this review
+
+Historical. The review places the thinker in their era and asks what still matters today.
+
+## Life and context
+
+Friedrich A. Hayek belongs to the austrian economics tradition. Dispersed knowledge, price signals and the limits of central planning.
+
+## Main contribution
+
+The signature work is The Use of Knowledge in Society, 1945. Dispersed knowledge, price signals and the limits of central planning.
+
+## Values and ideas defended
+
+The work reflects the concerns of its time and the questions that the austrian economics tradition put at the centre.
+
+## Challenges and criticism
+
+Every major thinker has critics. Some assumptions have been revised or rejected by later research, which is part of how the field progresses.
+
+## Legacy and relevance
+
+The body of work is influential and easy to trace through primary sources. Read the original work where you can, then a modern critical introduction.
+
+## Balance
+
+Influence does not mean agreement. Read critics and the historical context next to the ideas.
+
+
+
+[Back to the Library](../library.qmd)

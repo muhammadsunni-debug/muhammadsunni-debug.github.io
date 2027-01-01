@@ -1,0 +1,38 @@
+---
+title: "LSE School of Public Policy"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/s10.webp" alt="LSE School of Public Policy"></div><div><span class="rv-kick">Institution review. London, UK</span></div></div>
+```
+
+| | |
+|---|---|
+| **Institution** | LSE School of Public Policy |
+| **Programme** | Master of Public Policy, 9 months |
+| **Location** | London, UK |
+| **Focus** | Policy economics, public management |
+
+## Angle of this review
+
+Practical. The review asks who the programme suits.
+
+## Profile
+
+LSE School of Public Policy offers Master of Public Policy, 9 months in London, UK. Its strengths include policy economics, public management.
+
+## Strengths
+
+It offers a strong research community and a clear academic profile.
+
+## Cautions
+
+Admission, funding and fit change by cycle. Confirm current requirements on the official page.
+
+## Recommendation
+
+Compare curriculum, funding, research fit and entry requirements on the official page for each admission cycle.
+
+
+
+[Back to the Library](../library.qmd)

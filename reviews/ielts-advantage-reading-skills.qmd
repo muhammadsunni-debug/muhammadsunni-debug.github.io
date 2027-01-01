@@ -1,0 +1,44 @@
+---
+title: "IELTS Advantage: Reading Skills"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ie-r04.webp" alt="IELTS Advantage: Reading Skills"></div><div><span class="rv-kick">Book review. Jeremy Taylor and Jon Wright, 2017, DELTA</span></div></div>
+```
+
+| | |
+|---|---|
+| **Title** | IELTS Advantage: Reading Skills |
+| **By** | Jeremy Taylor and Jon Wright, 2017, DELTA |
+| **Level or focus** | Advanced strategy, Academic |
+| **Part of** | IELTS Reading: Five Recommended Resources |
+
+## Angle of this review
+
+Practical. The review asks how to use it inside a real study routine.
+
+## What it covers
+
+A guide to time management, synonyms and question-specific techniques, especially for candidates whose scores plateau around Band 6 to 6.5.
+
+## Who it suits
+
+Learners working on reading at the level described above (advanced strategy, academic).
+
+## How to use it
+
+Work through a section, check every answer and review each mistake by type. Then repeat under timed conditions.
+
+## Strengths and weaknesses
+
+**Strength.** It supports structured, repeatable practice.
+
+**Limitation.** Materials age and editions change. Check that the edition you buy matches your test version.
+
+## Recommendation
+
+Use it as one part of a balanced plan. See the [eight-week study sequence](../resources/ielts-eight-week-plan.qmd) and always confirm test details on the official IELTS pages.
+
+
+
+[Back to the Library](../library.qmd)

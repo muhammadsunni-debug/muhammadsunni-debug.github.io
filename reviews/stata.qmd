@@ -1,0 +1,40 @@
+---
+title: "Stata"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img contain"><img src="../images/lib/sw01.webp" alt="Stata"></div><div><span class="rv-kick">Method review. Software</span></div></div>
+```
+
+| | |
+|---|---|
+| **Name** | Stata |
+| **Category** | Applied econometrics and policy evaluation |
+
+## Angle of this review
+
+Practical. The review asks when the tool fits a research question and what can go wrong.
+
+## Scope and audience
+
+Regression, survey data, panel models and treatment effects, with reproducible do-files.
+
+## What it does well
+
+It answers a defined class of research questions with a transparent procedure.
+
+## Cautions
+
+Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+
+## Ease of use
+
+Learn it through a small project with real data. Keep scripts so that every result can be reproduced.
+
+## Recommendation
+
+Choose the method for the question first and the software second. State assumptions and report uncertainty.
+
+
+
+[Back to the Library](../library.qmd)

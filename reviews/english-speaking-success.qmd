@@ -1,0 +1,44 @@
+---
+title: "English Speaking Success"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ie-y05.webp" alt="English Speaking Success"></div><div><span class="rv-kick">Channel review. Keith O&#x27;Hare, Keith Speaking Academy</span></div></div>
+```
+
+| | |
+|---|---|
+| **Channel** | English Speaking Success |
+| **Creator** | Keith O'Hare, Keith Speaking Academy |
+| **Level or focus** | Speaking fluency and lexical resource |
+| **Part of** | IELTS on YouTube: Exam Preparation Channels |
+
+## Angle of this review
+
+Practical. The review asks how to use it inside a real study routine.
+
+## What it covers
+
+Useful for learning natural chunks, developing answers on unfamiliar topics and practising conversational fluency. Apply each lesson in your own spontaneous response.
+
+## Who it suits
+
+Learners working on exam preparation channels at the level described above (speaking fluency and lexical resource).
+
+## How to use it
+
+Watch with a notebook and pause to try each technique on your own answer.
+
+## Strengths and weaknesses
+
+**Strength.** It supports structured, repeatable practice.
+
+**Limitation.** Materials age and editions change. Check that the edition you buy matches your test version.
+
+## Recommendation
+
+Use it as one part of a balanced plan. See the [eight-week study sequence](../resources/ielts-eight-week-plan.qmd) and always confirm test details on the official IELTS pages.
+
+
+
+[Back to the Library](../library.qmd)

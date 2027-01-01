@@ -1,0 +1,40 @@
+---
+title: "Difference-in-Differences"
+---
+
+```{=html}
+<div class="rv-head"><div><span class="rv-kick">Method review. Research design</span></div></div>
+```
+
+| | |
+|---|---|
+| **Name** | Difference-in-Differences |
+| **Category** | Causal |
+
+## Angle of this review
+
+Practical. The review asks when the tool fits a research question and what can go wrong.
+
+## Scope and audience
+
+Compares treated and comparison units before and after a reform, for example a tariff change.
+
+## What it does well
+
+It answers a defined class of research questions with a transparent procedure.
+
+## Cautions
+
+Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+
+## Evidence and examples
+
+Look for published applications in your own field and read how the authors defend their assumptions.
+
+## Recommendation
+
+Choose the method for the question first and the software second. State assumptions and report uncertainty.
+
+
+
+[Back to the Library](../library.qmd)

@@ -1,0 +1,46 @@
+---
+title: "Alfred Marshall"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t04.webp" alt="Alfred Marshall"></div><div><span class="rv-kick">Profile. Neoclassical economics</span></div></div>
+```
+
+| | |
+|---|---|
+| **Name** | Alfred Marshall |
+| **Lived** | 1842 to 1924 |
+| **Tradition** | Neoclassical economics |
+| **Signature work** | Principles of Economics, 1890 |
+
+## Angle of this review
+
+Historical. The review places the thinker in their era and asks what still matters today.
+
+## Life and context
+
+Alfred Marshall belongs to the neoclassical economics tradition. Supply and demand, elasticity and partial equilibrium, the base of modern microeconomics.
+
+## Main contribution
+
+The signature work is Principles of Economics, 1890. Supply and demand, elasticity and partial equilibrium, the base of modern microeconomics.
+
+## Values and ideas defended
+
+The work reflects the concerns of its time and the questions that the neoclassical economics tradition put at the centre.
+
+## Challenges and criticism
+
+Every major thinker has critics. Some assumptions have been revised or rejected by later research, which is part of how the field progresses.
+
+## Legacy and relevance
+
+The body of work is influential and easy to trace through primary sources. Read the original work where you can, then a modern critical introduction.
+
+## Balance
+
+Influence does not mean agreement. Read critics and the historical context next to the ideas.
+
+
+
+[Back to the Library](../library.qmd)

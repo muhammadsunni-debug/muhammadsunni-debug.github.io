@@ -1,0 +1,44 @@
+---
+title: "IELTS with Fiona"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ie-z01.webp" alt="IELTS with Fiona"></div><div><span class="rv-kick">Channel review. Fiona Wattam</span></div></div>
+```
+
+| | |
+|---|---|
+| **Channel** | IELTS with Fiona |
+| **Creator** | Fiona Wattam |
+| **Level or focus** | Vocabulary, Writing, Reading strategies |
+| **Part of** | IELTS on YouTube: Targeted Improvement and Official Channels |
+
+## Angle of this review
+
+Practical. The review asks how to use it inside a real study routine.
+
+## What it covers
+
+Research-informed, practical explanations of common linguistic errors and exam technique. Useful for learners who want precision instead of shortcuts.
+
+## Who it suits
+
+Learners working on targeted improvement and official channels at the level described above (vocabulary, writing, reading strategies).
+
+## How to use it
+
+Watch with a notebook and pause to try each technique on your own answer.
+
+## Strengths and weaknesses
+
+**Strength.** It supports structured, repeatable practice.
+
+**Limitation.** Materials age and editions change. Check that the edition you buy matches your test version.
+
+## Recommendation
+
+Use it as one part of a balanced plan. See the [eight-week study sequence](../resources/ielts-eight-week-plan.qmd) and always confirm test details on the official IELTS pages.
+
+
+
+[Back to the Library](../library.qmd)

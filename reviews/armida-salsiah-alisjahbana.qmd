@@ -1,0 +1,37 @@
+---
+title: "Armida Salsiah Alisjahbana"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ec06.webp" alt="Armida Salsiah Alisjahbana"></div><div><span class="rv-kick">Profile. Living economist</span></div></div>
+```
+
+| | |
+|---|---|
+| **Name** | Armida Salsiah Alisjahbana |
+| **Role** | Former National Development Planning Minister, UN ESCAP leadership |
+| **Focus** | Development planning, regional cooperation |
+
+## Angle of this review
+
+Inspirational and thematic. The review looks at the research focus and what practitioners can learn from it.
+
+## Background
+
+Armida Salsiah Alisjahbana: Former National Development Planning Minister, UN ESCAP leadership. Roles change, so check current appointments before citing them.
+
+## Main contribution
+
+Research and policy work in development planning, regional cooperation.
+
+## Impact and relevance
+
+The work shapes policy debate and teaching. Follow the primary publications and official statements for the precise positions.
+
+## Balance
+
+The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+
+
+
+[Back to the Library](../library.qmd)

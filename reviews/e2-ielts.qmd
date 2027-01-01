@@ -1,0 +1,44 @@
+---
+title: "E2 IELTS"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img contain"><img src="../images/lib/ie-y03.webp" alt="E2 IELTS"></div><div><span class="rv-kick">Channel review. E2Language teaching team</span></div></div>
+```
+
+| | |
+|---|---|
+| **Channel** | E2 IELTS |
+| **Creator** | E2Language teaching team |
+| **Level or focus** | All four skills, walkthroughs, mock practice |
+| **Part of** | IELTS on YouTube: Exam Preparation Channels |
+
+## Angle of this review
+
+Practical. The review asks how to use it inside a real study routine.
+
+## What it covers
+
+Long-form lessons and method-based demonstrations that show how to approach a whole question set. Excellent as a companion to timed tests.
+
+## Who it suits
+
+Learners working on exam preparation channels at the level described above (all four skills, walkthroughs, mock practice).
+
+## How to use it
+
+Watch with a notebook and pause to try each technique on your own answer.
+
+## Strengths and weaknesses
+
+**Strength.** It supports structured, repeatable practice.
+
+**Limitation.** Materials age and editions change. Check that the edition you buy matches your test version.
+
+## Recommendation
+
+Use it as one part of a balanced plan. See the [eight-week study sequence](../resources/ielts-eight-week-plan.qmd) and always confirm test details on the official IELTS pages.
+
+
+
+[Back to the Library](../library.qmd)

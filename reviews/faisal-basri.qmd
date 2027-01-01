@@ -1,0 +1,38 @@
+---
+title: "Faisal Basri"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi10.webp" alt="Faisal Basri"></div><div><span class="rv-kick">Profile. Pioneer of Indonesian economics</span></div></div>
+```
+
+| | |
+|---|---|
+| **Name** | Faisal Basri |
+| **Years** | 1959 to 2024 |
+| **Role** | Universitas Indonesia economist, public policy commentator |
+| **Focus** | Political economy, competition |
+
+## Angle of this review
+
+Historical and biographical. The review places the figure in Indonesia's economic history.
+
+## Life and context
+
+Faisal Basri (1959 to 2024) was universitas Indonesia economist, public policy commentator
+
+## Main contribution
+
+Work centred on political economy, competition.
+
+## Legacy
+
+The institutions and debates that followed still shape Indonesian economic policy. Compare this figure with the others on the list to see how ideas changed across decades.
+
+## Balance
+
+The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+
+
+
+[Back to the Library](../library.qmd)

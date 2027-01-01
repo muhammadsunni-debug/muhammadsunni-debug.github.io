@@ -1,0 +1,44 @@
+---
+title: "English Pronunciation in Use Intermediate"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ie-s04.webp" alt="English Pronunciation in Use Intermediate"></div><div><span class="rv-kick">Book review. Mark Hancock, 2017, Cambridge, 2nd ed.</span></div></div>
+```
+
+| | |
+|---|---|
+| **Title** | English Pronunciation in Use Intermediate |
+| **By** | Mark Hancock, 2017, Cambridge, 2nd ed. |
+| **Level or focus** | Pronunciation support, B1 to B2 |
+| **Part of** | IELTS Speaking: Five Recommended Resources |
+
+## Angle of this review
+
+Practical. The review asks how to use it inside a real study routine.
+
+## What it covers
+
+Strengthens sound distinction, connected speech, rhythm and intonation. Focus on being understood, not on imitating a particular accent.
+
+## Who it suits
+
+Learners working on speaking at the level described above (pronunciation support, b1 to b2).
+
+## How to use it
+
+Work through a section, check every answer and review each mistake by type. Then repeat under timed conditions.
+
+## Strengths and weaknesses
+
+**Strength.** It supports structured, repeatable practice.
+
+**Limitation.** Materials age and editions change. Check that the edition you buy matches your test version.
+
+## Recommendation
+
+Use it as one part of a balanced plan. See the [eight-week study sequence](../resources/ielts-eight-week-plan.qmd) and always confirm test details on the official IELTS pages.
+
+
+
+[Back to the Library](../library.qmd)

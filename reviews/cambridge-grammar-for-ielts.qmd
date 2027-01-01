@@ -1,0 +1,44 @@
+---
+title: "Cambridge Grammar for IELTS"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ie-w05.webp" alt="Cambridge Grammar for IELTS"></div><div><span class="rv-kick">Book review. Diana Hopkins and Pauline Cullen, 2007, Cambridge University Press</span></div></div>
+```
+
+| | |
+|---|---|
+| **Title** | Cambridge Grammar for IELTS |
+| **By** | Diana Hopkins and Pauline Cullen, 2007, Cambridge University Press |
+| **Level or focus** | Language support, all skills |
+| **Part of** | IELTS Writing: Five Recommended Resources |
+
+## Angle of this review
+
+Practical. The review asks how to use it inside a real study routine.
+
+## What it covers
+
+A dedicated grammar reference for accuracy and sentence control. Use it to fix recurring errors in articles, agreement, tense and clause structure rather than forcing complexity.
+
+## Who it suits
+
+Learners working on writing at the level described above (language support, all skills).
+
+## How to use it
+
+Work through a section, check every answer and review each mistake by type. Then repeat under timed conditions.
+
+## Strengths and weaknesses
+
+**Strength.** It supports structured, repeatable practice.
+
+**Limitation.** Materials age and editions change. Check that the edition you buy matches your test version.
+
+## Recommendation
+
+Use it as one part of a balanced plan. See the [eight-week study sequence](../resources/ielts-eight-week-plan.qmd) and always confirm test details on the official IELTS pages.
+
+
+
+[Back to the Library](../library.qmd)

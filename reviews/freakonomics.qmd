@@ -1,0 +1,53 @@
+---
+title: "Freakonomics"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/b16.webp" alt="Freakonomics"></div><div><span class="rv-kick">Book review. Steven D. Levitt and Stephen J. Dubner, 2005</span></div></div>
+```
+
+| | |
+|---|---|
+| **Title** | Freakonomics |
+| **Author** | Steven D. Levitt and Stephen J. Dubner |
+| **Year** | 2005 |
+| **Field** | Beyond textbooks |
+| **Publisher, edition and ISBN** | Vary by edition. Check the edition you own |
+
+## Angle of this review
+
+Practical. This note reads the book through economics.
+
+## Theme and main topic
+
+Builds the habit of looking for incentives and testing explanations.
+
+## Synopsis
+
+Steven D. Levitt and Stephen J. Dubner builds the case in Freakonomics around one question. Builds the habit of looking for incentives and testing explanations. The discussion moves from the core argument to the evidence that supports it, and the conclusions are meant to be argued with, not simply accepted.
+
+## The author
+
+Steven D. Levitt and Stephen J. Dubner. Credibility rests on the author's published research and on how openly the book shows its sources. Read the notes and references before trusting a headline claim.
+
+## Structure and style
+
+The chapters build on one another, so reading in order helps. Expect an argument-led style. Use the contents page to jump to the parts that match your research question.
+
+## Strengths and weaknesses
+
+**Strength.** It gives a clear argument that a reader can test against evidence and other authors.
+
+**Limitation.** Every book selects its evidence. Read it alongside a contrasting source before relying on a single claim.
+
+## Who should read it
+
+Students and practitioners in the field of beyond textbooks who want a serious starting point. Pair it with an opposing view to keep your own judgement independent.
+
+## Verdict
+
+Recommended as part of a balanced reading list. Read Freakonomics critically, take notes on the argument and check the key claims against data.
+
+
+
+[Back to the Library](../library.qmd)

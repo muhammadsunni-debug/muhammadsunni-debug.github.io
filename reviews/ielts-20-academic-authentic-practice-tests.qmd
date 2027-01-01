@@ -1,0 +1,44 @@
+---
+title: "IELTS 20 Academic: Authentic Practice Tests"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ie-l05.webp" alt="IELTS 20 Academic: Authentic Practice Tests"></div><div><span class="rv-kick">Book review. Cambridge University Press and Assessment, 2025, Cambridge</span></div></div>
+```
+
+| | |
+|---|---|
+| **Title** | IELTS 20 Academic: Authentic Practice Tests |
+| **By** | Cambridge University Press and Assessment, 2025, Cambridge |
+| **Level or focus** | Authentic exam practice, all skills |
+| **Part of** | IELTS Listening: Five Recommended Resources |
+
+## Angle of this review
+
+Practical. The review asks how to use it inside a real study routine.
+
+## What it covers
+
+A dependable benchmark for test readiness. Use the four official practice papers under time limits, then classify errors by question type, attention, vocabulary or spelling.
+
+## Who it suits
+
+Learners working on listening at the level described above (authentic exam practice, all skills).
+
+## How to use it
+
+Work through a section, check every answer and review each mistake by type. Then repeat under timed conditions.
+
+## Strengths and weaknesses
+
+**Strength.** It supports structured, repeatable practice.
+
+**Limitation.** Materials age and editions change. Check that the edition you buy matches your test version.
+
+## Recommendation
+
+Use it as one part of a balanced plan. See the [eight-week study sequence](../resources/ielts-eight-week-plan.qmd) and always confirm test details on the official IELTS pages.
+
+
+
+[Back to the Library](../library.qmd)

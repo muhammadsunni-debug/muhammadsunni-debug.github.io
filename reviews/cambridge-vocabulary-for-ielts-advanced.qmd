@@ -1,0 +1,44 @@
+---
+title: "Cambridge Vocabulary for IELTS Advanced"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/ie-s05.webp" alt="Cambridge Vocabulary for IELTS Advanced"></div><div><span class="rv-kick">Book review. Pauline Cullen, 2012, Cambridge University Press</span></div></div>
+```
+
+| | |
+|---|---|
+| **Title** | Cambridge Vocabulary for IELTS Advanced |
+| **By** | Pauline Cullen, 2012, Cambridge University Press |
+| **Level or focus** | Vocabulary support, Band 6.5+ |
+| **Part of** | IELTS Speaking: Five Recommended Resources |
+
+## Angle of this review
+
+Practical. The review asks how to use it inside a real study routine.
+
+## What it covers
+
+Context-based vocabulary practice for precise expression. Useful for building collocations and paraphrasing instead of inserting unnatural memorised idioms.
+
+## Who it suits
+
+Learners working on speaking at the level described above (vocabulary support, band 6.5+).
+
+## How to use it
+
+Work through a section, check every answer and review each mistake by type. Then repeat under timed conditions.
+
+## Strengths and weaknesses
+
+**Strength.** It supports structured, repeatable practice.
+
+**Limitation.** Materials age and editions change. Check that the edition you buy matches your test version.
+
+## Recommendation
+
+Use it as one part of a balanced plan. See the [eight-week study sequence](../resources/ielts-eight-week-plan.qmd) and always confirm test details on the official IELTS pages.
+
+
+
+[Back to the Library](../library.qmd)

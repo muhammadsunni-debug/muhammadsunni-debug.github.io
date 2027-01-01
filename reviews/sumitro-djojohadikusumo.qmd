@@ -1,0 +1,38 @@
+---
+title: "Sumitro Djojohadikusumo"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi02.webp" alt="Sumitro Djojohadikusumo"></div><div><span class="rv-kick">Profile. Pioneer of Indonesian economics</span></div></div>
+```
+
+| | |
+|---|---|
+| **Name** | Sumitro Djojohadikusumo |
+| **Years** | 1917 to 2001 |
+| **Role** | Economist, minister and educator |
+| **Focus** | Industrialisation, development planning |
+
+## Angle of this review
+
+Historical and biographical. The review places the figure in Indonesia's economic history.
+
+## Life and context
+
+Sumitro Djojohadikusumo (1917 to 2001) was economist, minister and educator
+
+## Main contribution
+
+Work centred on industrialisation, development planning.
+
+## Legacy
+
+The institutions and debates that followed still shape Indonesian economic policy. Compare this figure with the others on the list to see how ideas changed across decades.
+
+## Balance
+
+The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+
+
+
+[Back to the Library](../library.qmd)

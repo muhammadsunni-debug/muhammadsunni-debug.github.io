@@ -1,0 +1,38 @@
+---
+title: "Harvard University"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/s02.webp" alt="Harvard University"></div><div><span class="rv-kick">Institution review. Cambridge, USA</span></div></div>
+```
+
+| | |
+|---|---|
+| **Institution** | Harvard University |
+| **Programme** | Economics PhD |
+| **Location** | Cambridge, USA |
+| **Focus** | Macro, development, public economics |
+
+## Angle of this review
+
+Practical. The review asks who the programme suits.
+
+## Profile
+
+Harvard University offers Economics PhD in Cambridge, USA. Its strengths include macro, development, public economics.
+
+## Strengths
+
+It offers a strong research community and a clear academic profile.
+
+## Cautions
+
+Admission, funding and fit change by cycle. Confirm current requirements on the official page.
+
+## Recommendation
+
+Compare curriculum, funding, research fit and entry requirements on the official page for each admission cycle.
+
+
+
+[Back to the Library](../library.qmd)

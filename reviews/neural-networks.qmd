@@ -1,0 +1,40 @@
+---
+title: "Neural networks"
+---
+
+```{=html}
+<div class="rv-head"><div><span class="rv-kick">Method review. Machine learning</span></div></div>
+```
+
+| | |
+|---|---|
+| **Name** | Neural networks |
+| **Category** | Representation learning |
+
+## Angle of this review
+
+Practical. The review asks when the tool fits a research question and what can go wrong.
+
+## Scope and audience
+
+Learn complex patterns in large datasets. Often unnecessary for small macro samples.
+
+## What it does well
+
+It answers a defined class of research questions with a transparent procedure.
+
+## Cautions
+
+Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+
+## Evaluation
+
+Check out-of-sample performance and explain what the model adds to the economic question.
+
+## Recommendation
+
+Choose the method for the question first and the software second. State assumptions and report uncertainty.
+
+
+
+[Back to the Library](../library.qmd)

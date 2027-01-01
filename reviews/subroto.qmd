@@ -1,0 +1,38 @@
+---
+title: "Subroto"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi04.webp" alt="Subroto"></div><div><span class="rv-kick">Profile. Pioneer of Indonesian economics</span></div></div>
+```
+
+| | |
+|---|---|
+| **Name** | Subroto |
+| **Years** | 1923 to 2022 |
+| **Role** | Former Minister of Mining and Energy, former OPEC Secretary General |
+| **Focus** | Energy economics, natural resources |
+
+## Angle of this review
+
+Historical and biographical. The review places the figure in Indonesia's economic history.
+
+## Life and context
+
+Subroto (1923 to 2022) was former Minister of Mining and Energy, former OPEC Secretary General
+
+## Main contribution
+
+Work centred on energy economics, natural resources.
+
+## Legacy
+
+The institutions and debates that followed still shape Indonesian economic policy. Compare this figure with the others on the list to see how ideas changed across decades.
+
+## Balance
+
+The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+
+
+
+[Back to the Library](../library.qmd)

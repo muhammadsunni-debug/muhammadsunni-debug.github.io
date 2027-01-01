@@ -1,0 +1,46 @@
+---
+title: "Elinor Ostrom"
+---
+
+```{=html}
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t10.webp" alt="Elinor Ostrom"></div><div><span class="rv-kick">Profile. Institutional economics</span></div></div>
+```
+
+| | |
+|---|---|
+| **Name** | Elinor Ostrom |
+| **Lived** | 1933 to 2012 |
+| **Tradition** | Institutional economics |
+| **Signature work** | Governing the Commons, 1990 |
+
+## Angle of this review
+
+Historical. The review places the thinker in their era and asks what still matters today.
+
+## Life and context
+
+Elinor Ostrom belongs to the institutional economics tradition. How communities govern shared resources through effective institutions.
+
+## Main contribution
+
+The signature work is Governing the Commons, 1990. How communities govern shared resources through effective institutions.
+
+## Values and ideas defended
+
+The work reflects the concerns of its time and the questions that the institutional economics tradition put at the centre.
+
+## Challenges and criticism
+
+Every major thinker has critics. Some assumptions have been revised or rejected by later research, which is part of how the field progresses.
+
+## Legacy and relevance
+
+The body of work is influential and easy to trace through primary sources. Read the original work where you can, then a modern critical introduction.
+
+## Balance
+
+Influence does not mean agreement. Read critics and the historical context next to the ideas.
+
+
+
+[Back to the Library](../library.qmd)
