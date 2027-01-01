@@ -11,29 +11,99 @@ title: "Panel data, FE and RE"
 | **Name** | Panel data, FE and RE |
 | **Category** | Regression |
 
+## Why it deserves your attention
+
+Panel data follow the same units over time, which lets you control for unobserved differences that do not change. This is valuable for studies of firms, regions and countries.
+
 ## Angle of this review
 
 Practical. The review asks when the tool fits a research question and what can go wrong.
 
-## Scope and audience
+## What it is
 
-Uses within-unit change to remove time-invariant confounders, for example trade exposure and provincial employment.
+Fixed effects remove unit specific constants by demeaning or by including dummies. Random effects treat unit effects as random and uncorrelated with regressors, which is a stronger assumption but yields more efficient estimates. The Hausman test compares the two.
+
+## How it works in practice
+
+Organise data in long format, choose unit and time identifiers, estimate fixed effects with clustered standard errors and compare with random effects. Add time effects to absorb common shocks.
+
+## Key ideas to know
+
+Within variation is what fixed effects use. Time invariant variables are absorbed. Clustering handles correlation within units. Dynamic panels with lagged outcomes need special estimators because of bias. Two way fixed effects have known issues in staggered treatment designs.
 
 ## What it does well
 
-It answers a defined class of research questions with a transparent procedure.
+Controls for stable unobserved heterogeneity. Uses variation over time. Works with many units and is available in all major packages.
 
-## Cautions
+## Limits and cautions
 
-Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+Cannot control for time varying confounders. Measurement error is magnified in the within dimension. Slow moving regressors have little within variation. Dynamic models require care.
 
-## Evidence and examples
+## A sensible workflow
 
-Look for published applications in your own field and read how the authors defend their assumptions.
+Check balance and gaps in the panel, plot within variation, estimate pooled, fixed and random models and compare. Cluster at the level of treatment assignment and report the number of clusters.
+
+## A worked example
+
+Suppose a regional panel of 34 provinces over 15 years links infrastructure spending to growth. A pooled regression shows a coefficient of 0.30, while with province fixed effects it falls to 0.12 because richer provinces spend more. The figures are illustrative and show how fixed effects can change the conclusion.
+
+## A project you could run on Indonesian data
+
+Use provincial data to study how electricity access affects employment and output, with province and year effects. Test sensitivity to dropping Java, to different clustering and to adding lagged outcomes.
+
+## How to check your work
+
+Compare within variation across variables. Test for serial correlation. Use alternative clustering. Check that results do not rely on a few provinces or years.
+
+## Debates and recent developments
+
+Recent work shows that two way fixed effects can mislead when treatment timing varies and effects differ over time. New estimators address this, and applied work increasingly reports them.
+
+## How to learn it
+
+Read Wooldridge on panel data and the Cameron and Trivedi chapters, then recent papers on staggered adoption. Practise with fixest in R or reghdfe in Stata.
+
+## Common mistakes
+
+Clustering at the wrong level. Assuming fixed effects remove all confounding. Running dynamic panels with naive estimators.
+
+## A teaching exercise
+
+Ask students to compare pooled, fixed and random effects on a regional dataset and explain each difference in coefficients.
+
+## Background and history
+
+Panel methods developed as economists gained repeated observations on the same units, such as firms, households and countries. The fixed-effects estimator removes unit-specific constants by demeaning or differencing, and the random-effects estimator treats them as draws from a distribution. The Hausman test, proposed in 1978, compares the two. Later work emphasised clustered standard errors, dynamic panels and the problems of two-way fixed effects under staggered treatment, which changed practice in the last decade.
+
+## A second worked case
+
+A second case is a provincial panel. Suppose you study whether infrastructure spending is associated with growth across provinces and years. A fixed-effects regression with province and year effects controls for stable provincial characteristics and common shocks, and standard errors are clustered by province. You would ask what variation remains after the effects are removed and whether it is plausibly exogenous. The numbers are illustrative. The lesson is that fixed effects answer some concerns while leaving time-varying confounders.
+
+## A critical assessment
+
+Fixed effects cannot estimate effects of time-invariant variables and can magnify measurement error because less variation remains. Random effects needs the unit effects to be uncorrelated with regressors, which is often implausible. A failed Hausman test is a prompt to think, not a finish line. With few clusters, cluster-robust standard errors can be unreliable. Report the design in words, not just the estimator name.
+
+## Reading and next steps
+
+Read the panel chapters in Wooldridge's Econometric Analysis of Cross Section and Panel Data and Cameron and Trivedi's Microeconometrics. Practise with fixest in R, xtreg in Stata or linearmodels in Python, and compare fixed, random and pooled estimates on the same data while explaining every difference.
+
+## How to report it
+
+A panel report should state the unit and time dimensions, whether the panel is balanced, the effects included, the clustering level and the number of clusters. Explain the variation used for identification and check that regressors vary within units. Show the fixed and random effects estimates side by side and explain the Hausman result. For dynamic models, discuss Nickell bias and instruments. With staggered treatment, use methods robust to heterogeneity and explain why.
+
+## A short glossary
+
+Within variation: changes inside a unit over time. Between variation: differences across units. Fixed effect: a unit-specific constant. Random effect: a unit-specific draw assumed uncorrelated with regressors. Clustered standard errors: errors allowing correlation within groups. Nickell bias: bias in short dynamic panels with fixed effects.
+
+## Questions to carry away
+
+1. What time varying confounders remain?
+2. Why did the coefficient change between pooled and fixed effects?
+3. How many clusters do you have?
 
 ## Recommendation
 
-Choose the method for the question first and the software second. State assumptions and report uncertainty.
+A reliable way to remove stable confounding. Use it with attention to within variation and to modern concerns about treatment timing.
 
 
 

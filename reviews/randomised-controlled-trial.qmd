@@ -11,29 +11,99 @@ title: "Randomised Controlled Trial"
 | **Name** | Randomised Controlled Trial |
 | **Category** | Causal |
 
+## Why it deserves your attention
+
+Randomised trials give the cleanest answer to causal questions because random assignment balances observed and unobserved characteristics on average. They have shaped development economics and policy evaluation.
+
 ## Angle of this review
 
 Practical. The review asks when the tool fits a research question and what can go wrong.
 
-## Scope and audience
+## What it is
 
-Random assignment makes groups comparable in expectation, for example a financial-literacy programme.
+Units are randomly assigned to treatment or control, and outcomes are compared. Design choices include the unit of randomisation, stratification, sample size and outcome measures.
+
+## How it works in practice
+
+Define the question and outcomes, run power calculations, register a pre analysis plan, randomise, collect baseline and follow up data and analyse with the planned specification. Account for attrition and noncompliance.
+
+## Key ideas to know
+
+Power determines the ability to detect effects. Intention to treat preserves randomisation, while local average treatment effects address noncompliance. Spillovers can violate independence. External validity asks whether results transfer elsewhere.
 
 ## What it does well
 
-It answers a defined class of research questions with a transparent procedure.
+Strong internal validity and simple analysis. Transparent to policymakers. Pre registration limits data mining.
 
-## Cautions
+## Limits and cautions
 
-Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+Costly and sometimes infeasible or unethical. Results may not generalise. Attrition and spillovers can bias estimates. Short term outcomes may not capture long term effects.
 
-## Evidence and examples
+## A sensible workflow
 
-Look for published applications in your own field and read how the authors defend their assumptions.
+Write a pre analysis plan, run a pilot, randomise with a documented procedure, monitor take up, analyse as planned and report all outcomes including null results.
+
+## A worked example
+
+Suppose 200 villages are randomly assigned to receive a cash transfer and 200 serve as controls. Average monthly consumption is 1.20 million rupiah in controls and 1.32 million in treated villages, a 10 percent gain. The numbers are illustrative. Confidence intervals and attrition matter for interpretation.
+
+## A project you could run on Indonesian data
+
+Design a trial of a financial literacy programme for small business owners with randomisation across districts. Compute the sample size for a chosen effect, plan outcomes and discuss spillovers within markets.
+
+## How to check your work
+
+Test covariate balance, attrition rates and compliance. Use randomisation inference where clusters are few. Report confidence intervals and multiple testing corrections.
+
+## Debates and recent developments
+
+Critics argue that trials answer narrow questions and that scaling up changes effects. Defenders stress that credible evidence improves decisions, and that replication across contexts builds generalisable knowledge.
+
+## How to learn it
+
+Read Duflo, Glennerster and Kremer on using randomisation and Banerjee and Duflo in Poor Economics. Try a design exercise with a power calculation.
+
+## Common mistakes
+
+Skipping power calculations. Ignoring spillovers. Changing outcomes after seeing the data.
+
+## A teaching exercise
+
+Ask students to write a one page pre analysis plan for a trial of a training programme, including sample size and outcomes.
+
+## Background and history
+
+Randomised trials were formalised by Ronald Fisher in agriculture in the 1920s and 1930s and became standard in medicine. In development economics they rose to prominence through the work of Banerjee, Duflo, Kremer and their colleagues, recognised by the 2019 economics prize. The approach brings credible identification by design, and it has also been criticised for limited external validity and ethical and practical constraints.
+
+## A second worked case
+
+A second case is testing a cash transfer in randomly selected villages. You would register a pre-analysis plan, randomise at the village level, collect baseline and follow-up data and estimate effects with regression adjusted for baseline covariates and clustered standard errors. The numbers are illustrative. The design choices, such as the level of randomisation and the sample size, determine power and must be fixed in advance.
+
+## A critical assessment
+
+Trials can suffer from attrition, noncompliance, spillovers and small samples. Effects may not generalise across settings. Many outcomes create multiple-testing risks, and subgroup analysis can produce false leads. Report a pre-analysis plan, power calculations and all outcomes.
+
+## Reading and next steps
+
+Read Duflo, Glennerster and Kremer on using randomisation in development economics research, and Deaton and Cartwright on its limits. Practise by running a power calculation and simulating a clustered trial to see how intracluster correlation affects the needed sample.
+
+## How to report it
+
+A trial report should state the registered protocol, the unit and level of randomisation, the stratification used, baseline balance, take-up and attrition by arm, the primary and secondary outcomes named in advance and the estimation equation. Follow the CONSORT flow diagram for participants. Correct for multiple outcomes or state that you did not. Report intention-to-treat effects first, then any treatment-on-the-treated estimates using assignment as an instrument. Describe the setting so that readers can judge whether results might travel.
+
+## A short glossary
+
+Intention to treat: the effect of being assigned to treatment regardless of take-up. Attrition: loss of participants between rounds. Intracluster correlation: similarity of outcomes within clusters. Power: the chance of detecting a true effect of a given size. Pre-analysis plan: a public record of hypotheses and specifications. Spillover: an effect of treatment on untreated units.
+
+## Questions to carry away
+
+1. What is the unit of randomisation and why?
+2. How will you handle attrition?
+3. Would results transfer to another region?
 
 ## Recommendation
 
-Choose the method for the question first and the software second. State assumptions and report uncertainty.
+The gold standard for internal validity. Plan carefully, report honestly and be modest about external validity.
 
 
 

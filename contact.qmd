@@ -1,39 +1,19 @@
 ---
-title: "CV & Contact"
+pagetitle: "CV and Contact"
 ---
 
-## Professional affiliations and experience
+```{=html}
+<nav class="dock pg" aria-label="Contact sections"><a href="#experience" data-t="Experience" aria-label="Experience"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/></svg></a><a href="#education" data-t="Education" aria-label="Education"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/></svg></a><a href="#skills" data-t="Skills" aria-label="Skills"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></a><a href="#cv" data-t="Curriculum vitae" aria-label="Curriculum vitae"><svg viewBox="0 0 24 24"><path d="M7 3h8l4 4v14H7zM14 3v5h5M10 13h6M10 17h6"/></svg></a><a href="#write" data-t="Correspondence" aria-label="Correspondence"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg></a></nav>
+```
 
-- **Economic Policy Analyst (Tenaga Terampil)** — Indonesia’s National Economic Council (Dewan Ekonomi Nasional, Dekonas), Jakarta. December 2024–present.
-- **Public Policy Analyst (contract)** — BRI Danareksa (BRIDS), Jakarta. November 2023–November 2024.
-- **Researcher (part-time)** — Lembaga Ketahanan Nasional Republik Indonesia (Lemhannas RI), Jakarta. November 2023–November 2024.
-- **Associate Editor (contract)** — Indonesia Business Council (IBC), Jakarta. May–November 2024.
-- **IELTS Tutor (part-time)** — Kobi Education, Jakarta. May 2023–January 2025.
-
-For details of my professional projects, see [Projects](projects.qmd).
-
-## Education
-
-- M.A. in Economics, Universitas Islam Internasional Indonesia (UIII), 2023.
-- Bachelor of Economics (Operations Management), Universitas Muhammadiyah Ponorogo, 2019.
-
-## Research and professional skills
-
-My analytical work involves EViews, Microsoft Excel, CEIC, quantitative economic analysis, time-series and panel-data methods, economic indicators, policy research and data visualisation. I have also completed training in Excel-based data analysis and Power BI dashboards.
-
-## Curriculum vitae
-
-My CV includes my educational background, work experience, publications, working papers, presentations, professional development and academic achievements.
-
-The website’s research and professional records can be browsed individually through [Research](research.qmd), [Projects](projects.qmd), [Presentations](presentations.qmd) and [Awards & Development](awards.qmd).
-
-## Research collaboration and correspondence
-
-I welcome correspondence about applied macroeconomics, international trade, public policy, development economics, labour markets, commodity policy and sustainable development, including potential research collaboration and academic exchange.
-
-- Location: Jakarta, Indonesia.
-- [LinkedIn](https://www.linkedin.com/in/ismailsunnimuhammad/)
-- [ORCID](https://orcid.org/0000-0002-1899-5144)
-- [UIII academic profile](https://profiles.uiii.ac.id/supervisees/muhammad-ismail-sunni)
-
-The information on this personal website is presented in my individual capacity; it does not represent official statements or positions of the institutions named on this site.
+```{=html}
+<section class="vx-top"><div class="vx-l"><span class="vx-eyebrow">CV &amp; contact</span><h1>Let us <em>talk</em> evidence.</h1><p>I welcome correspondence about applied macroeconomics, international trade, public policy, development economics, labour markets, commodity policy and sustainable development, including potential research collaboration and academic exchange.</p><div class="vx-ctas"><a class="vx-btn" href="https://www.linkedin.com/in/ismailsunnimuhammad/">LinkedIn <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="vx-btn ghost" href="https://orcid.org/0000-0002-1899-5144">ORCID</a><a class="vx-btn ghost" href="https://profiles.uiii.ac.id/supervisees/muhammad-ismail-sunni">UIII profile</a></div></div>
+<aside class="vx-card rv" aria-label="Contact details"><small>Based in</small><h3>Jakarta, Indonesia</h3><dl><dt>Role</dt><dd>Economic Policy Analyst, Dekonas</dd><dt>Education</dt><dd>M.A. Economics, UIII</dd><dt>Focus</dt><dd>Trade, macro, labour, energy</dd></dl><a class="vx-btn dk" href="mailto:muhammad.sunni@dewanekonomi.go.id">Email me <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></aside></section>
+<section class="vx-body"><div class="vx-main">
+<h2 id="experience">Professional affiliations and experience</h2><ol class="vx-tl rv"><li><b>Economic Policy Analyst (Tenaga Terampil)</b><span>Indonesia&rsquo;s National Economic Council (Dewan Ekonomi Nasional, Dekonas), Jakarta</span><em>December 2024 to present</em></li><li><b>Public Policy Analyst (contract)</b><span>BRI Danareksa (BRIDS), Jakarta</span><em>November 2023 to November 2024</em></li><li><b>Researcher (part-time)</b><span>Lembaga Ketahanan Nasional Republik Indonesia (Lemhannas RI), Jakarta</span><em>November 2023 to November 2024</em></li><li><b>Associate Editor (contract)</b><span>Indonesia Business Council (IBC), Jakarta</span><em>May to November 2024</em></li><li><b>IELTS Tutor (part-time)</b><span>Kobi Education, Jakarta</span><em>May 2023 to January 2025</em></li></ol><p>For details of my professional projects, see <a href="projects.html">Projects</a>.</p>
+<h2 id="education">Education</h2><ol class="vx-tl rv"><li><b>M.A. in Economics</b><span>Universitas Islam Internasional Indonesia (UIII)</span><em>2023</em></li><li><b>Bachelor of Economics (Operations Management)</b><span>Universitas Muhammadiyah Ponorogo</span><em>2019</em></li></ol>
+<h2 id="skills">Research and professional skills</h2><p>My analytical work involves EViews, Microsoft Excel, CEIC, quantitative economic analysis, time-series and panel-data methods, economic indicators, policy research and data visualisation. I have also completed training in Excel-based data analysis and Power BI dashboards.</p>
+<h2 id="cv">Curriculum vitae</h2><p>My CV includes my educational background, work experience, publications, working papers, presentations, professional development and academic achievements.</p><p>The website&rsquo;s research and professional records can be browsed individually through <a href="research.html">Research</a>, <a href="projects.html">Projects</a>, <a href="presentations.html">Presentations</a> and <a href="awards.html">Awards &amp; Development</a>.</p>
+<h2 id="write">Research collaboration and correspondence</h2><p>Location: Jakarta, Indonesia. Find me on <a href="https://www.linkedin.com/in/ismailsunnimuhammad/">LinkedIn</a>, <a href="https://orcid.org/0000-0002-1899-5144">ORCID</a> or the <a href="https://profiles.uiii.ac.id/supervisees/muhammad-ismail-sunni">UIII academic profile</a>.</p>
+<p class="vx-fine">The information on this personal website is presented in my individual capacity. It does not represent official statements or positions of the institutions named on this site.</p></div></section>
+```

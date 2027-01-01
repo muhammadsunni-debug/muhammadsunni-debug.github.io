@@ -11,29 +11,91 @@ title: "EViews"
 | **Name** | EViews |
 | **Category** | Macroeconomic time series and forecasting |
 
+## Why it deserves your attention
+
+EViews is a menu driven package built around time series. Many central banks and ministries use it for forecasting, unit root tests and cointegration analysis. Its workfile structure and visual interface let analysts move quickly from data to a policy brief.
+
 ## Angle of this review
 
 Practical. The review asks when the tool fits a research question and what can go wrong.
 
-## Scope and audience
+## What it is
 
-Menu-driven unit-root, cointegration, ARDL, ECM, VAR and VECM work with convenient workfiles.
+EViews is a commercial package for econometric analysis and forecasting. Data live in workfiles with dated series, and every object, including equations, graphs and tables, is stored and editable. It supports both point and click use and a programming language for automation.
+
+## How it works in practice
+
+You import a series, inspect a graph, test for unit roots and choose a specification such as an ARDL, a vector autoregression or an error correction model. Estimation output includes diagnostics, and forecasting tools generate scenarios with confidence bands. Programs automate repeated work.
+
+## Key ideas to know
+
+Unit roots and stationarity determine the correct specification. Cointegration implies a long run relationship that an error correction model separates from short run dynamics. Lag selection uses information criteria. Structural breaks can distort tests. Impulse response functions and variance decompositions summarise how shocks propagate in a VAR.
 
 ## What it does well
 
-It answers a defined class of research questions with a transparent procedure.
+The interface is approachable, time series tools are comprehensive and output is well organised. Seasonal adjustment, state space models and forecasting are integrated. Teaching materials are plentiful. For a quick macro diagnostic, it is among the fastest tools to use.
 
-## Cautions
+## Limits and cautions
 
-Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+The licence is paid and the package is less used outside macro and finance, so sharing code with colleagues may be harder. Graphics are less flexible than in R. Workflows that rely on clicking can become unreproducible unless programs are saved. Handling very large or unstructured data is not its purpose.
 
-## Ease of use
+## A sensible workflow
 
-Learn it through a small project with real data. Keep scripts so that every result can be reproduced.
+Import data into a workfile with correct frequency and dates. Plot the series and test for unit roots. Choose the model family, select lags, estimate and run residual checks. Save the commands as a program so the analysis can be rerun, and export graphs and tables to the report.
+
+## A worked example
+
+To estimate pass through from the exchange rate to consumer prices, test whether both series are integrated of order one, then run a bounds test in an ARDL framework. If the test supports a long run relation, estimate the error correction term and interpret its speed of adjustment, for example a coefficient of minus 0.25 implying that a quarter of the gap closes each period.
+
+## A project you could run on Indonesian data
+
+Use monthly data on the rupiah, import prices and consumer inflation to estimate pass through with an ARDL and compare it with a VAR impulse response. Repeat the analysis on two subperiods to see whether pass through changed after policy reforms. Present the results as a short brief with a chart and a table.
+
+## How to check your work
+
+Test residuals for autocorrelation and heteroskedasticity. Check parameter stability with recursive tests. Compare information criteria across lag choices and confirm that conclusions do not hinge on one lag length. Document sample period choices and treatment of breaks.
+
+## Debates and recent developments
+
+Critics argue that automated lag selection and pretesting can produce fragile results, and that unit root tests have low power. Good practice is to report robustness checks, present graphs and explain the economic reasoning before the tests. The package is a tool and does not replace judgement.
+
+## How to learn it
+
+Learn workfiles and basic equation estimation, then unit roots and ARDL. Practise with a textbook applied to macro data, and write programs for any analysis you might repeat. Compare results with another package at least once to understand the differences.
+
+## Common mistakes
+
+Choosing lags by clicking until the diagnostics pass. Ignoring breaks. Reporting a cointegration result without showing the data.
+
+## A teaching exercise
+
+Give students a quarterly macro series and ask them to justify each modelling choice in writing before they see the test output.
+
+## Background and history
+
+EViews grew from the Time Series Processor and MicroTSP software of the 1980s and has been developed for decades by Quantitative Micro Software, now part of S&P Global. It became a standard in central banks, ministries and forecasting units because it made time-series work point and click while still offering a command language. In Indonesia, as in many countries, analysts in policy institutions often learned it first because of its handling of dated series, unit root tests, cointegration and vector autoregressions. Understanding that lineage explains why its workfile structure is so tied to calendar frequencies.
+
+## A second worked case
+
+A second case is a quarterly forecasting exercise. Suppose you want to forecast household consumption growth from income growth, inflation and a policy rate. In EViews you would create a quarterly workfile, transform variables, test for stationarity, choose a lag length, estimate a vector autoregression and produce impulse responses and a forecast with confidence bands. The graphical interface lets a senior colleague follow the logic without reading code, and the program window can be saved as a record. The example is illustrative and shows why the tool suits briefing work that needs fast, auditable time-series output.
+
+## A critical assessment
+
+EViews is excellent for the tasks it was built for and less comfortable beyond them. It is a commercial licence, its data-handling and text-processing abilities are limited compared with R and Python, and work done only through menus can be hard to reproduce. The remedy is to write and save programs for every analysis. Another caution is that automatic output makes it easy to report a model that passed diagnostics by chance. Decide lag lengths and specifications with reasons, not only with information criteria, and test sensitivity to them.
+
+## Reading and next steps
+
+To go further, read the EViews user guides for your version and practise with the example workfiles that ship with the software. Learn to write programs that create workfiles, run a set of equations and export tables. Pair the software with a textbook such as Enders for applied time series, and compare the same model in another package to verify that you understand the estimator and not only the menu.
+
+## Questions to carry away
+
+1. How do you know that a long run relation is not spurious?
+2. What changes if you choose different lags or sample periods?
+3. How will a colleague rerun your analysis next quarter?
 
 ## Recommendation
 
-Choose the method for the question first and the software second. State assumptions and report uncertainty.
+A fast and comfortable package for time series and macro forecasting. It is less suited to large scale data work and shared open workflows. Recommended for applied macroeconomists, especially if paired with saved programs.
 
 
 

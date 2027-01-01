@@ -11,29 +11,99 @@ title: "ARIMA and SARIMA"
 | **Name** | ARIMA and SARIMA |
 | **Category** | Forecasting |
 
+## Why it deserves your attention
+
+ARIMA models are a reliable baseline for short term forecasting of a single series. They are used for inflation, retail sales and tax revenue, especially when seasonality matters.
+
 ## Angle of this review
 
 Practical. The review asks when the tool fits a research question and what can go wrong.
 
-## Scope and audience
+## What it is
 
-A disciplined, interpretable baseline for monthly series such as retail sales or inflation.
+ARIMA combines autoregressive terms, differencing to remove trends and moving average terms for shocks. SARIMA adds seasonal terms for regular patterns such as holidays and harvest cycles.
+
+## How it works in practice
+
+Plot the series, transform and difference to achieve stationarity, inspect autocorrelation plots, choose orders with information criteria, estimate, check residuals and forecast with intervals.
+
+## Key ideas to know
+
+Stationarity is needed for stable modelling. Autocorrelation functions guide order choice. Information criteria balance fit and complexity. Forecast intervals reflect uncertainty that widens with horizon. Calendar effects such as Ramadan may need regressors.
 
 ## What it does well
 
-It answers a defined class of research questions with a transparent procedure.
+Simple, transparent and often hard to beat at short horizons. Requires only the series itself. Good benchmark for more complex models.
 
-## Cautions
+## Limits and cautions
 
-Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+Ignores other information. Struggles with structural breaks and moving holidays unless adjusted. Long horizon forecasts revert to the mean or the trend.
 
-## Evidence and examples
+## A sensible workflow
 
-Look for published applications in your own field and read how the authors defend their assumptions.
+Split the sample, fit candidate models, compare out of sample errors in a rolling window, examine residuals and document the chosen specification. Update forecasts as data arrive.
+
+## A worked example
+
+A SARIMA model for monthly retail sales might show a seasonal peak every December and a trend of 0.4 percent per month. A twelve month forecast would include the seasonal peak with an interval that widens over time. These features are illustrative of what to expect from the output.
+
+## A project you could run on Indonesian data
+
+Forecast monthly inflation or retail sales with SARIMA, adding regressors for moving holidays such as Eid. Compare accuracy with a machine learning model using rolling origin evaluation.
+
+## How to check your work
+
+Check residual autocorrelation and normality. Compare with a naive seasonal forecast. Evaluate accuracy over several periods and assess intervals for coverage.
+
+## Debates and recent developments
+
+Complex models often fail to beat simple ones at short horizons, a result known from forecasting competitions. The lesson is to treat ARIMA as the benchmark that others must beat, a view echoed in the forecasting literature of Hyndman and Athanasopoulos.
+
+## How to learn it
+
+Read Forecasting: Principles and Practice, which is free online, and practise with the forecast package in R or statsmodels in Python.
+
+## Common mistakes
+
+Skipping a naive benchmark. Ignoring moving holidays. Judging fit instead of forecast accuracy.
+
+## A teaching exercise
+
+Ask students to forecast a seasonal series with SARIMA and a seasonal naive model and to compare errors over a rolling window.
+
+## Background and history
+
+ARIMA models were popularised by Box and Jenkins in their 1970 book, which gave a systematic procedure of identification, estimation and diagnostic checking. Seasonal extensions handle regular patterns in monthly and quarterly data. They remain a benchmark in forecasting competitions and in central bank toolkits because they are simple and often hard to beat at short horizons.
+
+## A second worked case
+
+A second case is forecasting monthly inflation. You would plot the series and its autocorrelations, choose differencing to achieve stationarity, select orders by information criteria, check residuals for leftover autocorrelation and forecast with intervals. The numbers are illustrative. A seasonal model would add seasonal differencing and seasonal terms for data with strong annual patterns.
+
+## A critical assessment
+
+ARIMA uses only a series' own past, so it cannot explain turning points caused by other variables. Structural breaks, such as a pandemic, can wreck estimates. Automatic order selection can overfit. Always compare against a naive benchmark and evaluate on rolling out-of-sample windows.
+
+## Reading and next steps
+
+Read Box, Jenkins and Reinsel and the online text Forecasting: Principles and Practice by Hyndman and Athanasopoulos. The quantecon.org lectures on covariance stationary processes give useful theory. Practise with forecast in R or statsmodels in Python.
+
+## How to report it
+
+A forecasting note should state the sample, the transformation and differencing, the selected orders with the selection rule, the residual diagnostics, the forecast horizon and the evaluation scheme. Show forecast intervals and explain what they assume. Report errors such as the root mean squared error against a naive benchmark on the same out-of-sample windows. If you used a seasonal model, show the seasonal pattern and check it is stable. Say when a structural break makes earlier data unreliable.
+
+## A short glossary
+
+Stationarity: stable mean and covariance over time. Differencing: subtracting earlier values to remove trends. Autocorrelation function: correlations between a series and its lags. Information criterion: a penalised fit measure such as AIC. Ljung-Box test: a test for leftover autocorrelation in residuals. Seasonal differencing: differencing at the seasonal lag.
+
+## Questions to carry away
+
+1. Does a naive seasonal forecast do almost as well?
+2. How do moving holidays affect your series?
+3. Are forecast intervals well calibrated?
 
 ## Recommendation
 
-Choose the method for the question first and the software second. State assumptions and report uncertainty.
+A dependable baseline for forecasting. Use it first, and ask whether a more complex model truly improves on it.
 
 
 

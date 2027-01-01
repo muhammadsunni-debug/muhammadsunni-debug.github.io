@@ -11,29 +11,99 @@ title: "VAR and VECM"
 | **Name** | VAR and VECM |
 | **Category** | Time series |
 
+## Why it deserves your attention
+
+Vector autoregressions let several variables influence each other over time. They are the standard tool for studying macro dynamics, monetary policy transmission and the effects of shocks.
+
 ## Angle of this review
 
 Practical. The review asks when the tool fits a research question and what can go wrong.
 
-## Scope and audience
+## What it is
 
-Models several macro variables together, for example oil prices, rupiah, inflation and policy rates.
+A VAR models each variable as a function of lags of all variables. If the variables are cointegrated, a VECM adds error correction terms. Structural identification assigns economic meaning to shocks using restrictions.
+
+## How it works in practice
+
+Choose variables and lags, test stationarity and cointegration, estimate the system, identify shocks with a scheme such as ordering or sign restrictions, and compute impulse responses and variance decompositions with confidence bands.
+
+## Key ideas to know
+
+Impulse responses trace the path of variables after a shock. Variance decompositions measure the importance of shocks. Identification is the central challenge. Stability requires roots inside the unit circle. Bayesian VARs shrink parameters for larger systems.
 
 ## What it does well
 
-It answers a defined class of research questions with a transparent procedure.
+Captures feedback between variables. Offers forecasts and shock analysis. Flexible in the number of variables and extensions.
 
-## Cautions
+## Limits and cautions
 
-Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+Results depend on identification assumptions. Many parameters consume degrees of freedom. Omitted variables and nonlinearity can distort responses. Short samples make inference uncertain.
 
-## Evidence and examples
+## A sensible workflow
 
-Look for published applications in your own field and read how the authors defend their assumptions.
+Define the question, choose a parsimonious set of variables, estimate, verify stability, apply an identification scheme, report impulse responses with bands and test robustness to ordering and lags.
+
+## A worked example
+
+Consider a policy rate shock of 25 basis points. An estimated VAR might show inflation falling by 0.15 percentage points after four quarters and output dipping slightly before recovering. These values are illustrative, and the shape and timing are what matter for policy discussions.
+
+## A project you could run on Indonesian data
+
+Estimate a small VAR on the policy rate, the exchange rate, inflation and output growth, and compare impulse responses across subperiods. Test sensitivity to identification and to including global variables.
+
+## How to check your work
+
+Check stability and residual autocorrelation. Compare alternative orderings and sign restrictions. Use bootstrap confidence bands. Examine whether results change when adding a relevant omitted variable.
+
+## Debates and recent developments
+
+Identification of monetary shocks remains contested, with external instruments and high frequency methods widely used. Structural models such as DSGE complement VARs, and QuantEcon offers lectures on linear models and dynamic programming that help connect the two.
+
+## How to learn it
+
+Read Lutkepohl for technical detail, Kilian and Lutkepohl for structural VARs and the QuantEcon time series lectures. Practise in R with the vars package or in MATLAB.
+
+## Common mistakes
+
+Adding variables without a question. Treating orderings as neutral. Omitting confidence bands.
+
+## A teaching exercise
+
+Ask students to estimate a small system and show how impulse responses change under two orderings.
+
+## Background and history
+
+Vector autoregressions were championed by Christopher Sims in 1980 as an alternative to large structural models with doubtful identifying restrictions. Cointegration and the vector error correction model, developed by Johansen in 1988 and 1991 and building on Engle and Granger, allowed systems of integrated variables to be analysed. Structural VARs with sign restrictions, proxies and external instruments have since become standard in monetary and fiscal analysis.
+
+## A second worked case
+
+A second case is the effect of a policy rate shock on inflation, output and the exchange rate. You would estimate a VAR with a chosen lag length, identify the shock with a recursive ordering or sign restrictions and plot impulse responses with confidence bands. The numbers are illustrative. The credibility of the result rests on the identification, not on the estimation.
+
+## A critical assessment
+
+VARs use many parameters relative to typical macro samples, so results can be imprecise. Identification choices are contestable, and impulse responses can be sensitive to ordering, lag length and sample. Johansen tests are sensitive to specification. Show robustness across identification schemes.
+
+## Reading and next steps
+
+Read Sims's 1980 paper, Kilian and Lutkepohl's text on structural VARs and Enders. The lectures at quantecon.org on linear models and time series are a useful complement. Practise with vars in R, VAR in Stata or statsmodels in Python.
+
+## How to report it
+
+A VAR report should state the variables and their transformations, the sample, the lag length and selection rule, stability checks, the identification scheme and the confidence band method. Show impulse responses with bands, not only point paths, and a forecast error variance decomposition if relevant. For a VECM, report unit root tests, the cointegration rank test and its deterministic specification, and interpret the long-run relations. Test sensitivity to lag length and ordering before drawing policy conclusions.
+
+## A short glossary
+
+Impulse response: the path of a variable after a shock. Recursive identification: ordering variables so shocks are triangular. Sign restrictions: identifying shocks by the signs of responses. Cointegration: a stationary combination of integrated series. Adjustment coefficient: the speed at which a variable returns to the long-run relation. Forecast error variance decomposition: the share of variance due to each shock.
+
+## Questions to carry away
+
+1. What economic argument supports your identification?
+2. Are the results robust to ordering?
+3. How wide are the confidence bands?
 
 ## Recommendation
 
-Choose the method for the question first and the software second. State assumptions and report uncertainty.
+The standard tool for studying macro dynamics. Be open about identification and report uncertainty.
 
 
 

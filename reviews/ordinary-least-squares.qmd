@@ -11,29 +11,99 @@ title: "Ordinary Least Squares"
 | **Name** | Ordinary Least Squares |
 | **Category** | Regression |
 
+## Why it deserves your attention
+
+Ordinary least squares is the foundation of applied economics. Almost every other method builds on it or is explained by comparison with it. Understanding what it does and when it fails is the best investment a young economist can make.
+
 ## Angle of this review
 
 Practical. The review asks when the tool fits a research question and what can go wrong.
 
-## Scope and audience
+## What it is
 
-The transparent baseline for associations, for example provincial income and household consumption.
+OLS chooses coefficients that minimise the sum of squared residuals. Under classical assumptions it is the best linear unbiased estimator. With modern robust standard errors it remains useful even when some assumptions fail, as long as the model is correctly specified for the question asked.
+
+## How it works in practice
+
+Write the model, estimate it, examine residuals and report coefficients with standard errors that fit the data structure, for example heteroskedasticity robust or clustered errors. Then interpret magnitudes in economic terms and test the sensitivity of results to specification.
+
+## Key ideas to know
+
+Exogeneity requires regressors to be uncorrelated with the error. Omitted variables cause bias. Multicollinearity inflates variance. Heteroskedasticity and serial correlation affect standard errors but not unbiasedness. Functional form choices such as logs change interpretation.
 
 ## What it does well
 
-It answers a defined class of research questions with a transparent procedure.
+Transparent, fast and easy to communicate. Good baseline for any study. Provides a clear view of conditional associations and a starting point for more advanced designs.
 
-## Cautions
+## Limits and cautions
 
-Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+Gives causal estimates only when exogeneity holds, which is rarely guaranteed in observational data. Sensitive to outliers and to misspecification. Reverse causality and measurement error bias estimates.
 
-## Evidence and examples
+## A sensible workflow
 
-Look for published applications in your own field and read how the authors defend their assumptions.
+Plot the data, specify the model from theory, estimate with robust errors, check residual patterns and influence, and then test alternatives. Present a table that adds controls step by step so readers see how estimates move.
+
+## A worked example
+
+Suppose log wages are regressed on years of schooling with a coefficient of 0.08. That suggests one more year is associated with about 8 percent higher wages. It need not be causal, since ability and family background may affect both schooling and wages. The number is illustrative, and the interpretation is what matters.
+
+## A project you could run on Indonesian data
+
+Use household survey data to estimate the relationship between education and earnings across provinces and between formal and informal workers. Compare OLS with results that address selection, and report how the estimate changes when controls are added.
+
+## How to check your work
+
+Look at residual plots and leverage. Compare robust and default errors. Test for omitted nonlinearities. Examine whether results survive dropping influential observations or changing the sample.
+
+## Debates and recent developments
+
+The credibility revolution shifted focus from estimation to identification. OLS remains central, but readers now ask what makes the regressor as good as random. Good papers discuss this openly.
+
+## How to learn it
+
+Read Wooldridge for foundations and Angrist and Pischke for the design based view. Reproduce a published regression from raw data and test its robustness.
+
+## Common mistakes
+
+Interpreting every coefficient as causal. Adding controls that are consequences of the treatment. Ignoring outliers and clustering.
+
+## A teaching exercise
+
+Ask students to regress wages on schooling, add controls one at a time and write a paragraph on why the estimate moves.
+
+## Background and history
+
+Least squares has a long history. Legendre published the method in 1805 and Gauss claimed earlier use, and the Gauss-Markov result later showed that under certain conditions it gives the best linear unbiased estimator. It became the workhorse of econometrics because it is simple, fast and transparent. Modern work has shifted emphasis from the algebra of estimation to the credibility of identification, yet almost every more advanced method can be understood as least squares applied to transformed variables.
+
+## A second worked case
+
+A second case is a wage equation. Suppose you regress log hourly wages on years of schooling, experience and its square, gender and region using survey data. The coefficient on schooling is an association and becomes a return to education only under strong assumptions. You would use robust standard errors, inspect residuals and compare specifications. The numbers in such an exercise are illustrative. The point is to read coefficients as conditional averages and to state plainly what is and is not identified.
+
+## A critical assessment
+
+OLS is blameless when its assumptions hold and misleading when they do not. Omitted variables, measurement error, reverse causality and selection all break the causal reading. Heteroskedasticity and clustering invalidate classical standard errors. Influential observations can drive results. A high R-squared says little about causality. Always show diagnostics, use appropriate standard errors and be explicit about the research design that justifies a causal claim.
+
+## Reading and next steps
+
+Read the regression chapters in Wooldridge or Stock and Watson, and Angrist and Pischke in Mostly Harmless Econometrics for the design-based view. The quantecon.org lectures include an introduction to linear regression in Python that is a gentle companion. Practise by replicating a published regression, then changing one assumption at a time to see what moves.
+
+## How to report it
+
+Report the sample, variable definitions and units, the specification with reasons, standard errors with the clustering level, and the number of observations. Show the main table with a sequence of specifications and explain what changes. Include residual diagnostics where relevant and robustness checks. Avoid language that suggests causality unless the design supports it. Put the magnitude in context, for example a one standard deviation change in the regressor and the implied change in the outcome.
+
+## A short glossary
+
+Residual: the difference between actual and fitted values. Heteroskedasticity: non-constant error variance. Multicollinearity: strong correlation among regressors. Robust standard errors: errors valid under heteroskedasticity. R-squared: the share of variance explained in sample. Omitted variable bias: bias from excluding a relevant correlated variable.
+
+## Questions to carry away
+
+1. Which omitted variable worries you most?
+2. What does the coefficient mean in economic terms?
+3. How would your standard errors change if you clustered?
 
 ## Recommendation
 
-Choose the method for the question first and the software second. State assumptions and report uncertainty.
+Essential and versatile. Treat it as a description of conditional patterns unless you can defend exogeneity.
 
 
 

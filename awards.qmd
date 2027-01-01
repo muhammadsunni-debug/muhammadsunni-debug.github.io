@@ -1,52 +1,43 @@
 ---
-title: "Awards, Fellowships & Professional Development"
+pagetitle: "Awards, Fellowships and Professional Development"
 ---
 
-## Honours and awards
+```{=html}
+<nav class="dock pg" aria-label="Awards sections"><a href="#honours" data-t="Honours" aria-label="Honours"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M9 13.5L7 21l5-3 5 3-2-7.5"/></svg></a><a href="#fellowships" data-t="Fellowships" aria-label="Fellowships"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/></svg></a><a href="#workshops" data-t="Workshops" aria-label="Workshops"><svg viewBox="0 0 24 24"><path d="M4 20V10l8-6 8 6v10M9 20v-6h6v6"/></svg></a><a href="#service" data-t="Leadership" aria-label="Leadership"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0M16 5a3 3 0 0 1 0 6M18 20a6 6 0 0 0-3-5"/></svg></a><a href="#language" data-t="Languages" aria-label="Languages"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></a></nav>
+```
 
-### 2026
+```{=html}
+<section class="vy-hero"><i class="vy-orb a" aria-hidden="true"></i><i class="vy-orb b" aria-hidden="true"></i>
+<div class="vy-in"><span class="vy-pill">Awards &amp; development</span><h1>Find what is <em>recognised.</em> See what is <em>learned.</em></h1><p>Prizes, scholarships, fellowships and the training behind the research, from 2017 to today.</p><div class="vy-ctas"><a class="vy-btn" href="#honours">See the honours <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="vy-btn ghost" href="#fellowships">Fellowships</a></div></div>
+<div class="vy-logos" aria-label="Institutions"><small>Worked and studied with</small><div><span>UIII</span><span>BREAD</span><span>LSE</span><span>IGC</span><span>CELIOS</span><span>AMRO</span><span>UNDRR</span><span>Durham</span><span>ACICIS</span></div></div></section>
+<section class="vy-sec" id="honours"><div class="vy-head rv"><div><span class="mono">Honours</span><h2>Recognition as much as <em>rigour.</em></h2></div><div class="vy-ctrl"><button type="button" data-go="-1" aria-label="Previous">&larr;</button><button type="button" data-go="1" aria-label="Next">&rarr;</button></div></div>
+<div class="vy-rail rv"><article class="vy-card"><span class="vy-yr">2026</span><h3>First Prize</h3><p class="vy-n">KORPRI Human Rights Day Article Competition</p><p class="vy-w">15 December 2026</p><p>Winning article: <em>Hak Yang Terputus: Kesenjangan Digital dan Pemenuhan Hak Asasi Manusia di Indonesia</em>.</p></article><article class="vy-card"><span class="vy-yr">2026</span><h3>First Prize</h3><p class="vy-n">Korea-Indonesia Forest Cooperation Center (KIFC) Article Contest</p><p class="vy-w">November 2026</p><p>Winning article: <em>Ketika Sawit Menua, Mengapa Hutan yang Terancam? Mengubah Arah Pemulihan Pascakebakaran</em>.</p></article><article class="vy-card"><span class="vy-yr">2022</span><h3>Best Paper Selection</h3><p class="vy-n">International Master in Management Applied Research Awards (IMMARA)</p><p class="vy-w">Universitas Paramadina</p><p>Paper: <em>Probing MSMEs&rsquo; Competency in Utilizing Financial Assistance from Islamic Banks in Indonesia: an ECM Approach</em>.</p></article><article class="vy-card"><span class="vy-yr">2021&ndash;2022</span><h3>Awardee</h3><p class="vy-n">UIII Scholarship for Indonesian and International Students</p><p class="vy-w">Universitas Islam Internasional Indonesia</p><p>Scholarship awarded for graduate study at UIII.</p></article><article class="vy-card"><span class="vy-yr">2020</span><h3>Awardee</h3><p class="vy-n">Muhammadiyah Scholarship Preparation Program (MSPP), Batch 3</p><p class="vy-w">Indonesia</p><p>Scholarship preparation programme, third batch.</p></article><article class="vy-card"><span class="vy-yr">2019</span><h3>Champion</h3><p class="vy-n">International Economic Debate, FEMFEST UNIDA</p><p class="vy-w">Indonesia</p><p>Champion of the international economic debate.</p></article></div></section>
+```
 
-- **First Prize — KORPRI Human Rights Day Article Competition, 15 December 2026.** Winning article: *Hak Yang Terputus: Kesenjangan Digital dan Pemenuhan Hak Asasi Manusia di Indonesia*.
-- **First Prize — Korea-Indonesia Forest Cooperation Center (KIFC) Article Contest, November 2026.** Winning article: *Ketika Sawit Menua, Mengapa Hutan yang Terancam? Mengubah Arah Pemulihan Pascakebakaran*.
+::: {.vy .vy-a}
 
-### 2022
+## Fellowships and specialised courses {#fellowships}
 
-- **Best Paper Selection — International Master in Management Applied Research Awards (IMMARA), Universitas Paramadina.** Paper: *Probing MSMEs’ Competency in Utilizing Financial Assistance from Islamic Banks in Indonesia: an ECM Approach*.
-
-### 2021–2022
-
-- **Awardee — UIII Scholarship for Indonesian and International Students**, Universitas Islam Internasional Indonesia.
-
-### 2020
-
-- **Awardee — Muhammadiyah Scholarship Preparation Program (MSPP), Batch 3**, Indonesia.
-
-### 2019
-
-- **Champion — International Economic Debate, FEMFEST UNIDA**, Indonesia.
-
-## Fellowships and specialised courses
-
-### 2026–2027
+### 2026&ndash;2027
 
 **Local Energy Action Fellowship (LEAF)**  
-Center of Economic and Law Studies (CELIOS) | 18 December 2026–16 January 2027.
+Center of Economic and Law Studies (CELIOS) | 18 December 2026 to 16 January 2027.
 
 Selected fellow. Programme in progress as of 28 December 2026. The fellowship is relevant to my interests in local energy action and sustainable economic development.
 
 ### 2026
 
-**BREAD–IGC–LSE Virtual PhD-Level Course on Political Economy**  
-BREAD, International Growth Centre (IGC) and London School of Economics (LSE) | 8 September–24 November 2026.
+**BREAD&ndash;IGC&ndash;LSE Virtual PhD-Level Course on Political Economy**  
+BREAD, International Growth Centre (IGC) and London School of Economics (LSE) | 8 September to 24 November 2026.
 
 Completed a doctoral-level virtual short course in political economy, complementing my interests in public policy, institutions and development.
 
 **Excel for Data Analyst Fast Track, Batch 2**  
-Talentiv Academy (PT Persona Analitika Asia) | 5 May–2 June 2026.
+Talentiv Academy (PT Persona Analitika Asia) | 5 May to 2 June 2026.
 
 Completed the virtual training and earned a Certificate of Competency. Topics included data preparation and consolidation, pivot tables, exploratory data analysis, Excel and Power BI dashboards, data visualisation and reporting.
 
-## Workshops, seminars and training
+## Workshops, seminars and training {#workshops}
 
 ### 2026
 
@@ -80,16 +71,21 @@ Durham University, United Kingdom | 2022.
 
 Role: participant.
 
-## Leadership and service
+## Leadership and service {#service}
 
-- **Liaison Officer, ACICIS Programme**, Australian Consortium for “In-Country” Indonesian Studies, Universitas Atma Jaya Jakarta, 2024.
+- **Liaison Officer, ACICIS Programme**, Australian Consortium for &ldquo;In-Country&rdquo; Indonesian Studies, Universitas Atma Jaya Jakarta, 2024.
 - **Liaison Officer and Proceedings Drafter, G20 Side Event**, International Seminar on Advanced Issues in Islamic Economics and Finance, Bank Indonesia Institute, INCEIF and UIII, 2022.
-- **Vice President, Economics and Business Student Association (ESA)**, Universitas Islam Internasional Indonesia, 2021–2022.
+- **Vice President, Economics and Business Student Association (ESA)**, Universitas Islam Internasional Indonesia, 2021 to 2022.
 - **Founder, OTA.co**, founded 2020.
 - **Junior Translator, Himpunan Penerjemah Indonesia (HPI)**, joined 2017.
 
-## Language proficiency
+## Language proficiency {#language}
 
-Indonesian (native language); English (IELTS Academic 7.0, CEFR C1, test taken 21 December 2025).
+Indonesian (native language). English (IELTS Academic 7.0, CEFR C1, test taken 21 December 2025).
 
 I have experience in academic writing, professional communication, translation and English-language teaching.
+:::
+
+```{=html}
+<script>(function(){var r=document.querySelector('.vy-rail'),b=document.querySelectorAll('.vy-ctrl button');if(!r)return;b.forEach(function(x){x.addEventListener('click',function(){r.scrollBy({left:(+x.dataset.go)*Math.min(r.clientWidth*.8,460),behavior:'smooth'});});});})();</script>
+```

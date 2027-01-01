@@ -11,29 +11,91 @@ title: "R"
 | **Name** | R |
 | **Category** | Research, econometrics and graphics |
 
+## Why it deserves your attention
+
+R is a free language built for statistics, and it has become a lingua franca of research. Its packages cover nearly every estimator published in the last decade, and its graphics system produces publication quality figures. For economists who want transparency, reproducibility and low cost, it is a natural home.
+
 ## Angle of this review
 
 Practical. The review asks when the tool fits a research question and what can go wrong.
 
-## Scope and audience
+## What it is
 
-A broad statistical ecosystem with packages such as fixest, did and forecast. Quarto documents the workflow.
+R is an open source programming language with a huge ecosystem on the CRAN repository and elsewhere. Data frames, vectors and functions form the core. The tidyverse collection offers a consistent grammar for data wrangling and plotting, while packages such as fixest, did, forecast and sandwich cover econometrics.
+
+## How it works in practice
+
+Scripts load data, transform it with a chain of verbs such as filter, mutate and summarise, fit models and produce tables and charts. Results are objects that can be inspected, extracted and reused, so one model can feed a table, a plot and a simulation. Quarto and R Markdown combine code, text and output in one document.
+
+## Key ideas to know
+
+Functions and packages are the building blocks. Data frames hold tabular data. Pipes connect steps into readable sequences. Formulas describe models. Environments and package versions affect reproducibility, so tools such as renv record them. Vectorised operations are faster than loops for most tasks.
 
 ## What it does well
 
-It answers a defined class of research questions with a transparent procedure.
+The cost is zero and the community is large. Modern packages implement recent methods, such as staggered difference-in-differences estimators, soon after papers appear. Graphics are flexible, and reporting through Quarto links analysis to the final document. It handles text, spatial data and simulation well.
 
-## Cautions
+## Limits and cautions
 
-Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+The learning curve is steeper for people who prefer menus. Different packages have different interfaces, and old tutorials may use outdated style. Memory use can be heavy for very large data unless you use tools designed for that. Unreviewed packages can contain errors, so important results deserve cross checks.
 
-## Ease of use
+## A sensible workflow
 
-Learn it through a small project with real data. Keep scripts so that every result can be reproduced.
+Organise a project folder with raw data, scripts and outputs. Write scripts that run from top to bottom and avoid hidden state. Use a project based setup so paths are relative. Record package versions, set seeds for simulations and render the final report with Quarto so tables and figures always match the code.
+
+## A worked example
+
+To forecast monthly retail sales, load the series, convert it to a time series object and fit seasonal models with the forecast package. Compare an automatically selected ARIMA with an exponential smoothing model over a rolling evaluation window. Plot forecasts with intervals, and report accuracy measures in a table produced by the same script.
+
+## A project you could run on Indonesian data
+
+Download quarterly regional output and labour data, merge them by province and estimate a panel model of employment on demand indicators using fixest. Produce a map of coefficients by province and render a policy note in Quarto. The whole pipeline can be rerun when new data are released.
+
+## How to check your work
+
+Print the structure of every dataset after import. Compare the number of rows before and after joins. Use unit tests for key functions when a pipeline is shared. Check that random seeds and package versions are recorded, and compare results with a second implementation for any headline estimate.
+
+## Debates and recent developments
+
+Debates about R often concern base functions versus the tidyverse, and speed versus readability. Many teams now combine R for analysis with Python for data engineering. The sensible view is to choose the tool that your collaborators can read, and to document versions so that others can reproduce the output.
+
+## How to learn it
+
+Start with R for Data Science for wrangling and plots. Then learn a modelling package for your field and write a short report in Quarto. Replicate one paper, and read package documentation and vignettes regularly, since they are often the best tutorials.
+
+## Common mistakes
+
+Relying on package defaults without reading the documentation. Leaving results scattered across scripts. Ignoring warnings that point to data problems.
+
+## A teaching exercise
+
+Ask students to turn a messy spreadsheet into a tidy dataset, plot it and render a one page Quarto note that a classmate can rerun.
+
+## Background and history
+
+R began in the early 1990s as a free implementation of the S language, created by Ross Ihaka and Robert Gentleman, and has been maintained since by a worldwide community under the R Foundation. Its package system, centred on the Comprehensive R Archive Network, turned a statistics language into an ecosystem that includes the tidyverse for data work, fixest and plm for econometrics, and ggplot2 for graphics. The open licence matters for public institutions because analysis can be shared, audited and reproduced without paying for seats. That history explains the culture of R, which favours packages that do one thing well and documentation written as vignettes.
+
+## A second worked case
+
+A second case is a reproducible macro dashboard. Imagine pulling quarterly national accounts and inflation series from public sources, reshaping them into tidy long format, estimating a simple Phillips curve with rolling windows and drawing the results in a consistent house style. In R you can place the data download, the estimation and the charts in one Quarto document that rebuilds on demand. If a series is revised, rerunning the document updates every figure and table. The same structure suits a policy briefing that must be refreshed each quarter, and it reduces the risk of a stale number surviving in a slide.
+
+## A critical assessment
+
+R rewards those who invest in learning its idioms, but it can frustrate newcomers. Base R, the tidyverse and data.table offer three different styles, and examples found online may mix them. Package quality varies, and a package that is popular today may be archived later, so pin versions with renv for anything that must run years from now. Memory use can also be a constraint for very large data because objects are held in memory by default. None of this is disqualifying, but it argues for a lean set of trusted packages and for writing small functions with tests rather than long pasted scripts.
+
+## Reading and next steps
+
+Good next steps are R for Data Science by Wickham, Cetinkaya-Rundel and Grolemund for data work, and the documentation for fixest for fast fixed-effects estimation. For economic modelling and numerical methods, the lectures at quantecon.org are written mainly in Python and Julia, but the concepts carry over directly and are worth reading beside any R implementation. Practise by reproducing one table from a published paper using its replication files, and note every place where your numbers differ and why.
+
+## Questions to carry away
+
+1. Can your analysis be rerun with a single command?
+2. Which packages does your result depend on and how are versions recorded?
+3. When would you cross check an estimate in another language?
 
 ## Recommendation
 
-Choose the method for the question first and the software second. State assumptions and report uncertainty.
+A flexible, free and research friendly environment with a strong community. It asks for patience at the start and pays back in reproducibility. Recommended for anyone who wants transparent analysis and good graphics.
 
 
 

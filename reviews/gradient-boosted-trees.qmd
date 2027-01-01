@@ -11,29 +11,99 @@ title: "Gradient-boosted trees"
 | **Name** | Gradient-boosted trees |
 | **Category** | Sequential ensemble |
 
+## Why it deserves your attention
+
+Gradient boosting often wins prediction contests on tabular data, and policy teams use it for forecasting and risk scoring. It builds accuracy step by step by correcting earlier errors.
+
 ## Angle of this review
 
 Practical. The review asks when the tool fits a research question and what can go wrong.
 
-## Scope and audience
+## What it is
 
-Corrects earlier errors step by step. Guard against leakage and compare with simple baselines.
+Boosting fits trees sequentially. Each new tree predicts the residual errors of the current ensemble, and a learning rate controls how much it contributes. Implementations such as XGBoost, LightGBM and CatBoost add speed, regularisation and handling of categorical data.
+
+## How it works in practice
+
+Choose tree depth, learning rate, number of rounds and regularisation. Use early stopping on a validation set to prevent overfitting. Evaluate on a held out period and examine feature importance and Shapley values to understand predictions.
+
+## Key ideas to know
+
+Additive modelling builds a function as a sum of simple ones. Shrinkage through a small learning rate improves generalisation. Early stopping chooses the number of trees. Shapley values attribute a prediction to features in a consistent way.
 
 ## What it does well
 
-It answers a defined class of research questions with a transparent procedure.
+Very high accuracy on structured data. Flexible loss functions allow quantile or count outcomes. Handles missing values and interactions. Fast implementations scale to large data.
 
-## Cautions
+## Limits and cautions
 
-Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+Sensitive to tuning and prone to overfitting if validation is careless. Less transparent than simpler models. Like other trees, it cannot extrapolate well. Accuracy gains over a simple model can be small and not worth the complexity.
 
-## Evaluation
+## A sensible workflow
 
-Check out-of-sample performance and explain what the model adds to the economic question.
+Set a strong simple baseline first. Use time respecting validation, tune a few key parameters and stop early. Explain results with Shapley values, and test stability by refitting on different windows.
+
+## A worked example
+
+In a forecast of monthly tax revenue using calendar, activity and price features, a boosted model may lower the mean absolute percentage error from 6 percent to 4.5 percent relative to a seasonal autoregression. The figures are illustrative. A simple model that is nearly as accurate may still be preferable for transparency.
+
+## A project you could run on Indonesian data
+
+Forecast monthly regional tax or retail sales using calendar effects, holidays, prices and mobility indicators. Compare boosted trees with seasonal ARIMA and report errors by region and around holidays such as Ramadan.
+
+## How to check your work
+
+Use rolling origin evaluation. Verify there is no look ahead in the features. Compare with a seasonal benchmark and inspect errors in unusual periods. Check the stability of Shapley rankings.
+
+## Debates and recent developments
+
+Researchers debate whether machine learning forecasts beat traditional models in macro settings where data are short. Evidence is mixed, and gains are larger for high frequency and cross sectional data than for quarterly aggregates.
+
+## How to learn it
+
+Read the XGBoost paper and documentation, then the Shapley value guides for interpretation. Practise on a public dataset, then reproduce a forecast from your own work and compare with a benchmark.
+
+## Common mistakes
+
+Tuning on the test set. Skipping a simple benchmark. Over explaining noisy importance values.
+
+## A teaching exercise
+
+Ask students to forecast a seasonal series with boosting and a seasonal naive model and to report where each fails.
+
+## Background and history
+
+Gradient boosting was formalised by Jerome Friedman around 2001 as a way to build a strong predictor by adding small trees that each correct the errors of the current model. Modern implementations such as XGBoost, LightGBM and CatBoost added speed, regularisation and handling of missing values, and they became dominant on tabular data in prediction competitions. In economics and finance they are used for credit scoring, nowcasting and demand prediction, often as a benchmark against which simpler models are judged.
+
+## A second worked case
+
+A second case is nowcasting quarterly growth from a mixed set of high-frequency indicators such as electricity use, vehicle sales, card transactions and trade flows. A boosted model with shallow trees and a small learning rate can pick up nonlinear responses that a linear bridge equation misses. You would use rolling-origin evaluation, re-fit as each new release arrives and compare errors with a dynamic factor model. The numbers are illustrative. The lesson is that flexible models need strict out-of-sample discipline.
+
+## A critical assessment
+
+Boosted trees overfit if tuned carelessly, especially on small samples typical of macroeconomic data. They are sensitive to data leakage, where information from the future sneaks into features. Feature importance is easy to over-interpret. They also offer no natural extrapolation and can behave badly at regime changes. Keep trees shallow, use early stopping, tune on time-ordered folds and always compare with a simple benchmark.
+
+## Reading and next steps
+
+Read Friedman's paper on gradient boosting and the XGBoost paper by Chen and Guestrin. For interpretation, study SHAP values, introduced by Lundberg and Lee, and remember their limits. Practise by building a nowcast with LightGBM, then check whether it beats an autoregressive benchmark out of sample across several periods, including a stress episode.
+
+## How to report it
+
+A credible report states the target and features, the train, validation and test split by time, the tuning grid and the final hyperparameters, the metric and a benchmark. Show learning curves, calibration for probability models and stability of performance across periods. Explain how features were built and confirm that none used future information. Use SHAP or permutation importance with caution and report uncertainty across random seeds. Describe the monitoring plan for drift if the model is used operationally.
+
+## A short glossary
+
+Learning rate: the weight given to each new tree. Early stopping: halting training when validation error stops improving. Shrinkage: reducing each tree's contribution. Data leakage: using information unavailable at prediction time. Calibration: agreement between predicted probabilities and outcomes. SHAP value: an attribution of a prediction to features.
+
+## Questions to carry away
+
+1. Would a simpler model be almost as good and easier to defend?
+2. How do you prevent look ahead bias?
+3. What do Shapley values tell you and what not?
 
 ## Recommendation
 
-Choose the method for the question first and the software second. State assumptions and report uncertainty.
+A leading tool for tabular prediction. Its value depends on careful validation and honest comparison with simpler baselines.
 
 
 

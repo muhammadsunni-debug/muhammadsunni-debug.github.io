@@ -11,29 +11,99 @@ title: "Neural networks"
 | **Name** | Neural networks |
 | **Category** | Representation learning |
 
+## Why it deserves your attention
+
+Neural networks learn flexible functions from data and power much of modern artificial intelligence. For economists they matter for text, images and very large datasets, and increasingly for solving models.
+
 ## Angle of this review
 
 Practical. The review asks when the tool fits a research question and what can go wrong.
 
-## Scope and audience
+## What it is
 
-Learn complex patterns in large datasets. Often unnecessary for small macro samples.
+A neural network stacks layers of simple units. Each layer transforms its inputs through weights and a nonlinear function. Training adjusts weights by gradient descent on a loss. Architectures include feedforward networks, recurrent networks and transformers.
+
+## How it works in practice
+
+Define the architecture, choose a loss, split the data and train with a optimiser while monitoring validation loss. Regularisation, dropout and early stopping reduce overfitting. Pretrained models can be adapted to new tasks with modest data.
+
+## Key ideas to know
+
+Backpropagation computes gradients efficiently. Overfitting appears when a model memorises training data. Embeddings represent words or items as vectors. Transfer learning reuses knowledge from large pretrained models. Uncertainty estimates need special methods.
 
 ## What it does well
 
-It answers a defined class of research questions with a transparent procedure.
+Can learn complex patterns from text, images and sequences. Scales with data. Useful in measurement, such as turning news or satellite images into economic indicators, and in solving high dimensional dynamic models.
 
-## Cautions
+## Limits and cautions
 
-Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+Needs large data and careful tuning. Hard to interpret, and results can be fragile. On small tabular data, simpler methods often do as well. Training is compute intensive and not always reproducible.
 
-## Evaluation
+## A sensible workflow
 
-Check out-of-sample performance and explain what the model adds to the economic question.
+Begin with a simple baseline. Prepare data carefully and hold out a test set untouched until the end. Train with validation monitoring, fix random seeds and log settings. Compare against simpler models before trusting the result.
+
+## A worked example
+
+A classifier that labels news headlines as positive or negative for the economy can be trained on a few thousand labelled headlines. Starting from a pretrained language model typically beats a model trained from scratch, and the labelled sample can check accuracy, for instance 85 percent agreement with human coders. Figures are illustrative.
+
+## A project you could run on Indonesian data
+
+Construct an economic sentiment index from Indonesian language news headlines, validate it against human labels and test whether it helps nowcast consumer confidence or inflation expectations. Report agreement and forecasting gains relative to a simple benchmark.
+
+## How to check your work
+
+Measure performance on untouched test data and across subgroups. Check label quality. Compare to a simple baseline. Test sensitivity to random seeds and document data sources and licences.
+
+## Debates and recent developments
+
+Economists ask whether black box models can inform policy. Current practice uses them for measurement and prediction, with transparent models for causal claims. Research on interpretability and on deep learning for solving models is active.
+
+## How to learn it
+
+Learn the basics from a practical course, then follow a tutorial on text classification with a pretrained model. Read applications of text as data in economics and keep a reproducible notebook.
+
+## Common mistakes
+
+Evaluating on training data. Ignoring label quality. Assuming a larger network is always better.
+
+## A teaching exercise
+
+Ask students to label a small set of headlines by hand, train a classifier and report agreement with their own labels.
+
+## Background and history
+
+Artificial neural networks date to the perceptron of the 1950s, went through periods of fashion and neglect, and returned with force after backpropagation became practical and large data sets and graphics processors arrived. Deep learning achieved breakthroughs in vision and language in the 2010s. Economists use networks for text analysis, satellite imagery, forecasting and as approximators inside structural models, and a growing literature uses them to solve high-dimensional dynamic models. The field moves fast, so older claims about what networks can do should be checked against recent work.
+
+## A second worked case
+
+A second case is turning text into an indicator. Suppose you want a monthly index of policy uncertainty from news headlines. A pretrained language model can be fine-tuned on a hand-labelled sample to classify headlines, and the share of uncertain headlines per month becomes a series you can use in a regression. The steps are labelling, validation against held-out labels, aggregation and a check that the index moves sensibly around known events. The example is illustrative and shows why networks are useful for unstructured data.
+
+## A critical assessment
+
+Networks are data hungry and sensitive to design choices. With small macroeconomic samples they overfit easily and rarely beat simpler models. Results can vary with random seeds, and explanations of why a network made a prediction are approximate. Training needs computing resources and careful records of versions. Use networks where the data are rich and unstructured, and prefer transparent models for small structured problems.
+
+## Reading and next steps
+
+Read the chapter on neural networks in The Elements of Statistical Learning and the open textbook Deep Learning by Goodfellow, Bengio and Courville. For economic applications, look at work on deep learning for solving dynamic models and at the quantecon.org lectures that introduce numerical methods. Practise with a small network in PyTorch or Keras, fix seeds, report the spread of results over several runs and compare with a linear baseline.
+
+## How to report it
+
+A credible report states the architecture, the loss, the optimiser, the regularisation, the training and validation scheme and the random seeds. Show performance over several runs, not only the best. Compare with a simple baseline on the same splits and provide learning curves. Document data sources and any labelling, and report how text or image preprocessing was done. Explain limits honestly, including the risk of hidden bias in the training data.
+
+## A short glossary
+
+Epoch: one pass through the training data. Batch: the subset of data used in one update. Overfitting: fitting noise rather than signal. Dropout: randomly disabling units during training. Embedding: a learned numeric representation of an item such as a word. Fine-tuning: adapting a pretrained model to a new task.
+
+## Questions to carry away
+
+1. What simple baseline must the network beat?
+2. How was the labelled data created and is it representative?
+3. Where would interpretability matter for a policy use?
 
 ## Recommendation
 
-Choose the method for the question first and the software second. State assumptions and report uncertainty.
+A powerful tool for unstructured data and very large problems. For small tabular questions, simpler models are usually better. Use it where its strengths clearly apply.
 
 
 

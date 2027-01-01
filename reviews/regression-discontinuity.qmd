@@ -11,29 +11,99 @@ title: "Regression Discontinuity"
 | **Name** | Regression Discontinuity |
 | **Category** | Causal |
 
+## Why it deserves your attention
+
+Regression discontinuity exploits rules that assign treatment at a threshold, such as an income cut off or an exam score. Near the threshold, units are similar, so the comparison is credible.
+
 ## Angle of this review
 
 Practical. The review asks when the tool fits a research question and what can go wrong.
 
-## Scope and audience
+## What it is
 
-Compares units just above and below an eligibility cutoff to identify a local effect.
+The design compares outcomes just above and below a cutoff in a running variable. If units cannot precisely manipulate their position, the jump in outcomes at the cutoff estimates a local treatment effect.
+
+## How it works in practice
+
+Plot the outcome against the running variable, choose a bandwidth with data driven methods, estimate local linear regressions on each side and report the jump. Test for manipulation and covariate balance.
+
+## Key ideas to know
+
+Sharp designs have full compliance at the cutoff, fuzzy designs use an instrument. Bandwidth choice trades bias and variance. The estimate is local to the cutoff. Manipulation of the running variable invalidates the design.
 
 ## What it does well
 
-It answers a defined class of research questions with a transparent procedure.
+Transparent and visual. Credible when assignment rules are strict. Requires weak assumptions near the cutoff.
 
-## Cautions
+## Limits and cautions
 
-Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+Effect is local and may not generalise. Needs many observations near the threshold. Sensitive to bandwidth and functional form. Heaping and manipulation can occur.
 
-## Evidence and examples
+## A sensible workflow
 
-Look for published applications in your own field and read how the authors defend their assumptions.
+Plot binned means, test density continuity, estimate with several bandwidths and polynomial orders, check balance of covariates and run placebo cutoffs.
+
+## A worked example
+
+Suppose households just below a poverty score receive a cash transfer. Food spending jumps by 120 thousand rupiah at the cutoff, with a bandwidth of five points. The figure is illustrative. The result applies to households near the cutoff, not to everyone.
+
+## A project you could run on Indonesian data
+
+Use an eligibility threshold for a social programme, such as a welfare score, to estimate its effect on schooling or consumption. Test manipulation and compare bandwidths.
+
+## How to check your work
+
+Plot the running variable density. Vary bandwidth and polynomial order. Use placebo cutoffs and examine covariates. Report donut specifications that drop observations closest to the cutoff.
+
+## Debates and recent developments
+
+Researchers caution against high order polynomials and recommend local linear methods with robust bias corrected inference. Extrapolation beyond the cutoff remains an open problem.
+
+## How to learn it
+
+Read Cattaneo, Idrobo and Titiunik on practical regression discontinuity and the Mixtape chapter. Practise with rdrobust.
+
+## Common mistakes
+
+Fitting high order polynomials. Ignoring manipulation around the cutoff. Generalising beyond the cutoff.
+
+## A teaching exercise
+
+Ask students to plot a running variable with a hidden cutoff and to estimate the jump with two bandwidths.
+
+## Background and history
+
+Regression discontinuity was introduced by Thistlethwaite and Campbell in 1960 in education research and became a central design in economics after work by Hahn, Todd and Van der Klaauw in 2001 and Lee in 2008. It exploits a cutoff in an assignment variable, such as a test score or an age, to compare units just above and below. The Cattaneo, Idrobo and Titiunik monographs and the rdrobust software provided practical tools for bandwidth choice and robust inference.
+
+## A second worked case
+
+A second case is evaluating a scholarship awarded to applicants above a score threshold. You would plot outcomes against the score, fit local linear regressions on both sides of the cutoff and estimate the jump. You would then test for manipulation of the score with a density test and check robustness to bandwidths. The numbers are illustrative. The estimate applies near the cutoff, not to everyone.
+
+## A critical assessment
+
+Manipulation of the running variable undermines the design. Results depend on bandwidth and functional form, so show sensitivity. Effects are local, which limits external validity. Fuzzy designs need an instrumental variables interpretation. Report plots, not just coefficients.
+
+## Reading and next steps
+
+Read Lee and Lemieux's survey in the Journal of Economic Literature and the Cattaneo, Idrobo and Titiunik primer. Practise with rdrobust in R, Stata or Python, and simulate data with a known jump to see how bandwidth choices change estimates.
+
+## How to report it
+
+Report a plot of the outcome against the running variable with binned means, the bandwidth selection rule, the polynomial order, the kernel and the estimate with robust bias-corrected inference. Show a density test for manipulation and covariate balance at the cutoff. Provide results for several bandwidths and for a placebo cutoff. State whether the design is sharp or fuzzy and, if fuzzy, report the first stage. Explain for whom the estimate holds, namely units near the cutoff.
+
+## A short glossary
+
+Running variable: the score that determines assignment. Cutoff: the threshold at which treatment changes. Bandwidth: the window around the cutoff used for estimation. Sharp design: treatment changes deterministically at the cutoff. Fuzzy design: the probability of treatment jumps but not from zero to one. Manipulation: units sorting across the cutoff.
+
+## Questions to carry away
+
+1. Could anyone manipulate the running variable?
+2. How sensitive is the jump to bandwidth?
+3. To whom does the estimate apply?
 
 ## Recommendation
 
-Choose the method for the question first and the software second. State assumptions and report uncertainty.
+One of the most credible observational designs, within its narrow scope. Good for programme evaluation with rule based eligibility.
 
 
 

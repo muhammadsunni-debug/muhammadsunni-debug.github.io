@@ -11,29 +11,99 @@ title: "ECM and ARDL"
 | **Name** | ECM and ARDL |
 | **Category** | Time series |
 
+## Why it deserves your attention
+
+Error correction and autoregressive distributed lag models separate long run relationships from short run dynamics. They are popular in macroeconomic analysis of consumption, investment, exchange rates and inflation.
+
 ## Angle of this review
 
 Practical. The review asks when the tool fits a research question and what can go wrong.
 
-## Scope and audience
+## What it is
 
-Separates short-run dynamics from a long-run relationship, for example exchange-rate pass-through.
+If variables are cointegrated, an error correction model links short run changes to the deviation from the long run equilibrium. The ARDL bounds approach tests for a long run relationship when variables are a mix of stationary and first difference stationary series.
+
+## How it works in practice
+
+Test orders of integration, choose lags with information criteria, run the bounds test, estimate the long run coefficients and the error correction term, and check residual diagnostics and stability.
+
+## Key ideas to know
+
+Cointegration means a stable combination of nonstationary series. The error correction coefficient measures the speed of adjustment. Spurious regression arises when nonstationary series are regressed without care. Structural breaks can invalidate tests.
 
 ## What it does well
 
-It answers a defined class of research questions with a transparent procedure.
+Flexible with mixed integration orders and small samples. Clear economic interpretation of adjustment. Widely supported in software.
 
-## Cautions
+## Limits and cautions
 
-Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+Sensitive to lag choice and breaks. Bounds tests assume no variables integrated of order two. Long run coefficients can be imprecise. Theory must guide which variables belong.
 
-## Evidence and examples
+## A sensible workflow
 
-Look for published applications in your own field and read how the authors defend their assumptions.
+Plot the series, run unit root tests with breaks, select lags, test for cointegration, estimate and interpret, and stress test the result by changing the sample period.
+
+## A worked example
+
+Suppose investment and output are cointegrated with a long run elasticity of 1.2, and the error correction term is minus 0.30. Then 30 percent of any deviation from the long run relation is corrected each quarter, so about half is closed within two quarters. The numbers are illustrative.
+
+## A project you could run on Indonesian data
+
+Estimate a long run relation between investment, output and financing conditions using quarterly national accounts data. Compare the ARDL bounds results with a VECM and test stability across the period around the pandemic.
+
+## How to check your work
+
+Run residual tests for autocorrelation and heteroskedasticity. Use recursive stability tests. Compare different lag choices and subsamples. Check that the sign and size of the error correction term make sense.
+
+## Debates and recent developments
+
+Pretesting for unit roots has low power and the results can depend on specification. Many applied researchers present several approaches and emphasise economic reasoning over mechanical testing. QuantEcon lectures on time series and linear state space models give a helpful theoretical grounding.
+
+## How to learn it
+
+Read Pesaran, Shin and Smith on bounds testing, a standard time series text such as Enders, and the QuantEcon time series lectures. Practise in EViews or R with the ARDL package.
+
+## Common mistakes
+
+Pretesting until a result appears. Ignoring breaks. Interpreting a cointegrating vector without theory.
+
+## A teaching exercise
+
+Ask students to estimate a consumption relation on two subsamples and discuss why the adjustment speed differs.
+
+## Background and history
+
+Error correction models trace to Sargan in the 1960s and Davidson, Hendry, Srba and Yeo in 1978, and the Engle and Granger two-step procedure of 1987 linked them to cointegration. The autoregressive distributed lag approach and the bounds test of Pesaran, Shin and Smith in 2001 allowed testing for a long-run relationship when regressors are a mix of stationary and integrated series. These tools are common in applied macro work in emerging economies.
+
+## A second worked case
+
+A second case is an investment equation. Suppose you relate real gross fixed capital formation to output, the real interest rate and the exchange rate. You test orders of integration, estimate an ARDL model with a lag length chosen by information criteria, apply the bounds test and then derive the error correction form to read the long-run effects and the speed of adjustment. The numbers are illustrative. The quantecon.org lectures on time series help with background.
+
+## A critical assessment
+
+The bounds test rests on the absence of series integrated of order two, and results depend on lag choice and sample size. Structural breaks can mimic or hide cointegration. Short samples make long-run estimates fragile. Report diagnostics for serial correlation and stability and avoid overstating a long-run coefficient.
+
+## Reading and next steps
+
+Read Pesaran, Shin and Smith on bounds testing and Enders on applied time series. For background on stochastic processes, see the lectures at quantecon.org. Practise by estimating an ARDL in R with the ARDL package or in Stata with ardl, and test stability with recursive residuals.
+
+## How to report it
+
+A report should include unit root tests for each series, confirmation that none is integrated of order two, the lag selection rule, the bounds test statistics with critical values, the long-run coefficients with standard errors and the error correction term with its expected negative sign. Show diagnostic tests for serial correlation, heteroskedasticity and functional form, plus stability plots. Give economic interpretations such as the half-life of adjustment. Be clear that a long-run coefficient is an estimate from a short sample.
+
+## A short glossary
+
+Order of integration: the number of times a series must be differenced to be stationary. Bounds test: a test of a long-run relation allowing mixed orders. Error correction term: the lagged deviation from the long-run relation. Speed of adjustment: the fraction of disequilibrium corrected each period. CUSUM: a recursive test of parameter stability. Half-life: the time to close half the gap.
+
+## Questions to carry away
+
+1. Is the long run relation supported by theory?
+2. How fast does the system adjust?
+3. How sensitive are the results to breaks?
 
 ## Recommendation
 
-Choose the method for the question first and the software second. State assumptions and report uncertainty.
+A practical framework for macro relationships with clear interpretation. Use it with theory, diagnostics and caution about pretests.
 
 
 

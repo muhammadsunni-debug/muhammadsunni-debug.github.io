@@ -5,7 +5,11 @@ toc: false
 ---
 
 ```{=html}
-<section class="hero">
+<nav class="dock pg" aria-label="Home sections"><a href="#top" data-t="Top" aria-label="Top"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></a><a href="#themes" data-t="Research themes" aria-label="Research themes"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg></a><a href="#stages" data-t="Browse by stage" aria-label="Browse by stage"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg></a><a href="#wins" data-t="Recent wins" aria-label="Recent wins"><svg viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8"/></svg></a><a href="#pipeline" data-t="Research pipeline" aria-label="Research pipeline"><svg viewBox="0 0 24 24"><path d="M4 6h10M4 12h16M4 18h7"/><circle cx="17" cy="6" r="2"/><circle cx="14" cy="18" r="2"/></svg></a><a href="#faq" data-t="Working with me" aria-label="Working with me"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7M12 17h.01"/></svg></a><a href="#contact" data-t="Contact" aria-label="Contact"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a></nav>
+```
+
+```{=html}
+<section class="hero" id="top">
   <div class="copy">
     <div class="kicker">Economic policy analyst &middot; Jakarta</div>
     <h1><span class="w" style="--i:0"><span>Macroeconomics,</span></span><br class="lb"> <span class="w" style="--i:1"><span>trade</span></span> <span class="w" style="--i:2"><span>and</span></span> <span class="w" style="--i:3"><span>the</span></span><br class="lb"> <span class="w" style="--i:4"><span><em>policy</em></span></span> <span class="w" style="--i:5"><span>that</span></span> <span class="w" style="--i:6"><span>follows.</span></span></h1>
@@ -43,7 +47,7 @@ toc: false
   </div>
 </div>
 
-<div class="sec">
+<div class="sec" id="themes">
   <span class="mono rv">Research themes</span>
   <h2>Six questions I keep <em>coming back to.</em></h2>
   <div class="stack">
@@ -74,7 +78,7 @@ toc: false
   </div>
 </div>
 
-<div class="sec">
+<div class="sec" id="stages">
   <span class="mono rv">Everything in one place</span>
   <h2>Browse the work <em>by stage.</em></h2>
   <div class="stages">
@@ -89,7 +93,7 @@ toc: false
   </div>
 </div>
 
-<div class="sec rec-wrap">
+<div class="sec rec-wrap" id="wins">
   <span class="mono rv">Recognition</span>
   <h2>Recent wins <em>and milestones.</em></h2>
   <div class="rec-ctrl"><button type="button" data-dir="-1" aria-label="Previous">&larr;</button><button type="button" data-dir="1" aria-label="Next">&rarr;</button></div>
@@ -101,7 +105,7 @@ toc: false
   </div>
 </div>
 
-<div class="sec">
+<div class="sec" id="pipeline">
   <span class="mono rv">Pipeline</span>
   <h2>Where my research <em>stands.</em></h2>
   <div class="pipe">
@@ -113,7 +117,7 @@ toc: false
   <p class="rv" style="font-size:.95rem;color:var(--muted);margin-top:1.6rem">Details and statuses live on the <a href="projects.html">Projects</a> page.</p>
 </div>
 
-<div class="sec faq">
+<div class="sec faq" id="faq">
   <span class="mono rv">Questions</span>
   <h2>Working <em>with me.</em></h2>
   <details class="rv"><summary>What topics do you take on?</summary><p>Applied macroeconomics, international trade, public policy, development economics, labour markets, commodity policy and sustainable development.</p></details>
@@ -122,7 +126,7 @@ toc: false
   <details class="rv"><summary>Do the views here represent Dekonas?</summary><p>No. This site presents my individual views and does not represent official positions of any institution I am or have been affiliated with.</p></details>
 </div>
 
-<section class="closing rv">
+<section class="closing rv" id="contact">
   <h2>Let's talk <em>economics.</em></h2>
   <p>Research, policy analysis or an idea worth testing against the data.</p>
   <a class="btn-d" href="contact.html">Get in touch</a>

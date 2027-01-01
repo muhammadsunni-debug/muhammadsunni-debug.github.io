@@ -11,29 +11,91 @@ title: "LASSO and Elastic Net"
 | **Name** | LASSO and Elastic Net |
 | **Category** | Regularised regression |
 
+## Why it deserves your attention
+
+LASSO and Elastic Net bring prediction discipline into economics. When you have many candidate regressors and few observations, ordinary regression overfits. Penalised regression shrinks coefficients, sets some to zero and gives a model that predicts better out of sample.
+
 ## Angle of this review
 
 Practical. The review asks when the tool fits a research question and what can go wrong.
 
-## Scope and audience
+## What it is
 
-Shrinks coefficients to reduce overfitting. A good interpretable baseline for nowcasting with many indicators.
+LASSO adds a penalty on the sum of absolute coefficient values to the least squares objective. Ridge penalises squared values. Elastic Net mixes the two, which helps when regressors are correlated. A tuning parameter controls the strength of the penalty and is usually chosen by cross validation.
+
+## How it works in practice
+
+Standardise the regressors, fit the model over a grid of penalty values and pick the one with the lowest cross validated error. The fitted path shows which variables enter first. The selected set can then be used for prediction or as input to a second stage, as in the double selection approach for causal inference.
+
+## Key ideas to know
+
+The bias and variance trade-off explains why shrinkage can help. Sparsity assumes that only a few variables matter. Cross validation estimates out of sample error. Post selection inference is tricky, because the same data choose and test the variables. Double machine learning and post double selection address this for treatment effects.
 
 ## What it does well
 
-It answers a defined class of research questions with a transparent procedure.
+Works when regressors outnumber observations. Produces interpretable sparse models. Fast and available in every major language. Useful for nowcasting with many indicators and for choosing controls in observational studies.
 
-## Cautions
+## Limits and cautions
 
-Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+Selected variables are not necessarily causal, and selection can be unstable when regressors are highly correlated. Coefficients are biased by design. Standard errors after selection need special methods. Results depend on scaling and on the cross validation design, which must respect time order in time series.
 
-## Evaluation
+## A sensible workflow
 
-Check out-of-sample performance and explain what the model adds to the economic question.
+Clean and scale the data, split it into training and test periods, choose folds that respect dependence, fit the path and inspect the selected variables. Compare against a simple benchmark such as an autoregression. Report the test error and the stability of selection across resamples.
+
+## A worked example
+
+Suppose you have 120 monthly observations and 60 candidate indicators to nowcast consumption growth. A random choice of regressors overfits. LASSO with ten fold blocked cross validation may keep about eight indicators and reduce the test root mean squared error from 0.9 to 0.7 percentage points. These figures are illustrative, and the gain should be checked in real data.
+
+## A project you could run on Indonesian data
+
+Build a nowcast of quarterly household consumption growth using monthly indicators such as retail sales, vehicle sales, cement, card transactions and consumer confidence. Compare LASSO, Elastic Net and a factor model over a rolling window, and report which indicators are chosen in each period.
+
+## How to check your work
+
+Use time ordered validation. Check that the chosen penalty is not at the edge of the grid. Compare selection across bootstrap samples and against a simple benchmark. Inspect whether a few influential observations drive the result.
+
+## Debates and recent developments
+
+Economists debate whether prediction methods answer economic questions. The consensus is that they are powerful for prediction and for data driven control selection, but causal claims still require design. Combining penalised regression with orthogonalisation gives valid inference for many treatment effect settings.
+
+## How to learn it
+
+Read the introductory chapters of An Introduction to Statistical Learning, then the review of machine learning methods in economics by Mullainathan and Spiess. Practise with glmnet or scikit-learn, and for econometric uses try the hdm package.
+
+## Common mistakes
+
+Tuning on the same data used for testing. Interpreting selection as causation. Forgetting to standardise regressors.
+
+## A teaching exercise
+
+Ask students to nowcast a growth series with thirty candidate indicators and to compare LASSO with a simple autoregression on a held out period.
+
+## Background and history
+
+The lasso was proposed by Robert Tibshirani in 1996 as a way to shrink coefficients and select variables at once by penalising the sum of absolute values. The elastic net, introduced by Zou and Hastie in 2005, mixed that penalty with the ridge penalty to cope with groups of correlated predictors. Economists took these tools up for high-dimensional problems, and work by Belloni, Chernozhukov and Hansen on post-selection inference showed how to use the lasso for controls and instruments without invalidating standard errors. That line of research is why the method is now part of applied econometrics and not only of prediction.
+
+## A second worked case
+
+A second case is forecasting inflation with many indicators. Suppose you have two hundred monthly series, including prices, commodity indices, financial variables and survey measures, and only a few hundred observations. An ordinary regression cannot use them all. A lasso with a penalty chosen by time-series cross-validation would retain a small subset and return stable forecasts. You would compare it with a simple autoregressive benchmark on an expanding window and report forecast errors. The example is illustrative. The lesson is that the penalty trades a little bias for a large reduction in variance.
+
+## A critical assessment
+
+The lasso is not a causal tool by itself. Selected variables are not necessarily the true drivers, and among correlated predictors it may pick one arbitrarily, so the selected set can change from sample to sample. Coefficients are biased toward zero by construction. Penalty choice matters and must respect the time ordering of data. Standardise predictors before fitting, and be careful when reporting a selected model as if it were chosen in advance.
+
+## Reading and next steps
+
+Read the original papers by Tibshirani and by Zou and Hastie, then the chapter on linear model selection in An Introduction to Statistical Learning. For inference after selection, read the double-selection literature by Belloni, Chernozhukov and Hansen. Practise with glmnet in R or scikit-learn in Python, and compare stability of the selected variables across bootstrap samples.
+
+## Questions to carry away
+
+1. What would you lose by including all variables in a plain regression?
+2. How do you respect time order when tuning a penalty?
+3. When would a selected variable be a poor guide to causation?
 
 ## Recommendation
 
-Choose the method for the question first and the software second. State assumptions and report uncertainty.
+A first machine learning tool worth learning. It improves prediction in high dimensional settings and is easy to explain. Use it with humility about causation.
 
 
 

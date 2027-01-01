@@ -11,29 +11,91 @@ title: "Stata"
 | **Name** | Stata |
 | **Category** | Applied econometrics and policy evaluation |
 
+## Why it deserves your attention
+
+Stata is the workhorse of applied microeconometrics. Central banks, universities and development agencies use it because commands are short, output is standardised and the documentation is unusually good. If your work involves household surveys, panels or programme evaluation, you will meet it early and often.
+
 ## Angle of this review
 
 Practical. The review asks when the tool fits a research question and what can go wrong.
 
-## Scope and audience
+## What it is
 
-Regression, survey data, panel models and treatment effects, with reproducible do-files.
+Stata is a commercial statistical package with a command line, a scripting language called do-files and a large library of official and community commands. Data live in one dataset in memory at a time, which keeps the mental model simple. Many labour, trade and development papers ship replication packages as do-files.
+
+## How it works in practice
+
+A typical session loads data, cleans variables, runs estimators and exports tables. Commands such as regress, xtreg, ivregress and teffects share a consistent syntax, so moving from a baseline to a robustness check means changing a few words. Postestimation commands produce tests, margins and predictions without extra code.
+
+## Key ideas to know
+
+Do-files record every step so results can be reproduced. Labels and value labels make survey variables readable. Survey commands apply weights, strata and clusters through the svy prefix. Factor variable notation handles dummies and interactions. Community packages such as reghdfe, estout and csdid extend the official toolkit, but each should be cited and version-checked.
 
 ## What it does well
 
-It answers a defined class of research questions with a transparent procedure.
+Syntax is compact, defaults are sensible and official commands are carefully validated. Survey data support is excellent, and panel and treatment effect commands are mature. Output tables are easy to export. Support and teaching materials are abundant, which helps when supervising students or handing work to colleagues.
 
-## Cautions
+## Limits and cautions
 
-Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+The licence is paid, and holding one dataset in memory limits very large files. Graphics are functional but less flexible than in R. Workflows that require text mining, web scraping or machine learning are awkward. Because commands hide detail, users sometimes run estimators without understanding the assumptions.
 
-## Ease of use
+## A sensible workflow
 
-Learn it through a small project with real data. Keep scripts so that every result can be reproduced.
+Start a do-file with a header that sets the version, working directory and log. Import raw data once and save a cleaned copy. Write each analysis step in a separate section, use globals for control sets and export tables at the end. Rerun the whole file from the top before sharing, so that nobody depends on a command typed by hand.
+
+## A worked example
+
+Suppose a survey has 20,000 households and you want the effect of a cash transfer on food spending. A basic command regresses log food spending on a treatment dummy with controls and clustered standard errors. Adding province fixed effects, then a difference-in-differences specification with a post period, takes two more lines. Each version can be stored and compared in one table.
+
+## A project you could run on Indonesian data
+
+Use the national socioeconomic survey to estimate how household consumption responds to a fuel price change across expenditure deciles. Apply survey weights, cluster by district and report results by decile. Compare rural and urban households, and export the tables straight into the manuscript.
+
+## How to check your work
+
+Check for missing values before every regression and compare the number of observations across models. Inspect residuals, test for heteroskedasticity and compare robust and clustered errors. Confirm that weights are applied where the design requires them. Save a log file so the evidence trail survives.
+
+## Debates and recent developments
+
+Open source alternatives have narrowed the gap, and many journals now accept replication in R or Python. Stata remains strong where its commands are the reference implementation. The practical advice is to learn one package deeply, and to read code in the others well enough to replicate a paper.
+
+## How to learn it
+
+Begin with the official getting started manual and one applied textbook such as Cameron and Trivedi. Then replicate a published paper from its package. Add reghdfe for high dimensional fixed effects and estout for tables once the basics are secure.
+
+## Common mistakes
+
+Running code from a menu without saving it, so that nobody can repeat the result. Forgetting weights in survey data. Treating stars as evidence of importance.
+
+## A teaching exercise
+
+Give students a small survey file and ask them to reproduce a published table, then to change one control and explain what moved.
+
+## Background and history
+
+Stata was first released in 1985 by Stata Corporation, then based in California, and grew out of the needs of applied researchers who wanted regression and data management in one command-driven environment. Its long life explains why so many economics departments, statistical agencies and central banks still teach it. Generations of Indonesian economists learned panel and survey methods through its do-files, and a large body of published code, including user-written packages shared through the Statistical Software Components archive, reflects that heritage. Knowing this history helps you read older replication files and understand why some journals still expect Stata scripts in their data editors.
+
+## A second worked case
+
+A second case is a household survey task. Suppose you pool several waves of the national labour force survey and want to ask whether the share of informal work in a province responds to a minimum wage change. You would append the waves, label variables, construct an informal indicator from the employment status codes, collapse to province by year cells and then estimate a fixed-effects regression with standard errors clustered by province. The value of Stata here is the survey toolkit. The svyset commands let you declare sampling weights and strata once so that estimates and standard errors respect the design. The numbers in any such exercise should be treated as an illustration of the workflow and not as a finding.
+
+## A critical assessment
+
+Stata is strongest where the task is standard and the audience expects standard output. It is weaker where you need flexible data structures, modern text handling or heavy simulation, and its licence cost can exclude students and small institutions. The do-file habit is a real virtue because it forces a replayable record, but the interactive habit of typing commands and saving nothing is the common failure. Treat the log file and the do-file as the product. Another caution is that a polished regression table can hide a fragile specification, because the software makes it easy to run dozens of variants and report only a few.
+
+## Reading and next steps
+
+To go further, work through the official Stata documentation examples for your own estimator and read the replication packages of recent journal articles in your field to see how experienced authors organise do-files. Build a master script that calls cleaning, analysis and table scripts in order, and test it on a clean machine. Then translate one project into R or Python to see which parts are tool specific and which are simply good research practice. That exercise also prepares you for collaborations where co-authors use other software.
+
+## Questions to carry away
+
+1. Could a colleague rerun your do-file from raw data without help?
+2. Which commands are official and which are community packages in your workflow?
+3. How do you check that weights and clusters match the survey design?
 
 ## Recommendation
 
-Choose the method for the question first and the software second. State assumptions and report uncertainty.
+A dependable, efficient tool for applied microeconometrics and survey work. It is not the best choice for every task, yet it rewards a disciplined workflow. Recommended as a first or second package for policy researchers.
 
 
 

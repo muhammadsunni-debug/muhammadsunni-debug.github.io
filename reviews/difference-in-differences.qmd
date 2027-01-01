@@ -11,29 +11,99 @@ title: "Difference-in-Differences"
 | **Name** | Difference-in-Differences |
 | **Category** | Causal |
 
+## Why it deserves your attention
+
+Difference in differences is a workhorse for evaluating policies that affect some groups and not others. It compares changes over time, which removes stable differences between groups.
+
 ## Angle of this review
 
 Practical. The review asks when the tool fits a research question and what can go wrong.
 
-## Scope and audience
+## What it is
 
-Compares treated and comparison units before and after a reform, for example a tariff change.
+The estimator compares the change in outcomes for a treated group before and after a policy with the change for a comparison group. The key assumption is parallel trends, that the groups would have moved together without the policy.
+
+## How it works in practice
+
+Define treatment and timing, plot trends before the policy, estimate the basic model and an event study with leads and lags, and test for pre trends. Use clustered standard errors.
+
+## Key ideas to know
+
+Parallel trends is untestable in the post period but can be examined before. Event studies show dynamics. Staggered adoption requires estimators that avoid negative weights. Spillovers can contaminate the comparison group. Anticipation can bias estimates.
 
 ## What it does well
 
-It answers a defined class of research questions with a transparent procedure.
+Intuitive and transparent. Works with aggregate data. Event study plots give a visual check and show how effects evolve.
 
-## Cautions
+## Limits and cautions
 
-Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+Fails if groups follow different trends. Sensitive to the choice of comparison group and to the timing of treatment. Few treated units make inference difficult.
 
-## Evidence and examples
+## A sensible workflow
 
-Look for published applications in your own field and read how the authors defend their assumptions.
+Document the policy date and rules, plot raw trends, run the event study, try alternative control groups and placebo dates, and report results with robust inference.
+
+## A worked example
+
+Suppose a province raises its minimum wage while neighbours do not. Employment falls by 1.0 percent in the treated province and rises by 0.4 percent in the comparison group. The estimate is a 1.4 percent relative decline. The numbers are illustrative, and the event study should confirm that trends were parallel before the change.
+
+## A project you could run on Indonesian data
+
+Evaluate a regional policy, such as a subsidy change or a minimum wage adjustment, using provinces or districts that differ in exposure. Produce an event study, test placebo timing and report heterogeneous effects by sector.
+
+## How to check your work
+
+Plot pre trends and test them jointly. Vary the control group. Use placebo outcomes. Apply modern estimators when timing varies, and inspect the weights.
+
+## Debates and recent developments
+
+The literature on staggered adoption has reshaped practice, and authors now use estimators by Callaway and Sant'Anna, Sun and Abraham, or de Chaisemartin and D'Haultfoeuille. Pre trend tests also have limited power, so sensitivity analysis is encouraged.
+
+## How to learn it
+
+Read the chapter on differences in differences in Causal Inference: The Mixtape and the recent methods survey, then reproduce a published study with the did package.
+
+## Common mistakes
+
+Choosing controls after seeing the results. Skipping the event study. Using two way fixed effects with staggered timing.
+
+## A teaching exercise
+
+Give students a policy date and regional data and ask them to draw the event study and write the parallel trends argument.
+
+## Background and history
+
+Difference-in-differences has roots in natural experiment studies such as Snow's work on cholera and became standard in economics through papers such as Card and Krueger's study of minimum wages in New Jersey and Pennsylvania in 1994. The idea compares changes over time between a treated and a comparison group. In the last decade a wave of work, including Goodman-Bacon, Callaway and Sant'Anna and Sun and Abraham, showed that two-way fixed effects can mislead when treatment timing is staggered, and new estimators were developed.
+
+## A second worked case
+
+A second case is evaluating a regional policy introduced in some districts and not others. You would compare outcomes before and after in treated and untreated districts, plot event-study coefficients for periods before treatment and check that pre-trends are flat. If adoption is staggered, use an estimator that handles heterogeneous timing. The numbers in any such exercise are illustrative. The key assumption is parallel trends, which cannot be proved and must be argued.
+
+## A critical assessment
+
+The parallel trends assumption can fail because of differential shocks or because treatment is chosen in response to trends. Pre-trend tests have low power and can mislead. Spillovers between treated and control units violate assumptions. Standard errors must account for serial correlation and clustering. Explain why the comparison group is credible and show robustness to alternatives.
+
+## Reading and next steps
+
+Read Angrist and Pischke on the design, the survey by de Chaisemartin and D'Haultfoeuille, and the software documentation for did and fixest. Practise by simulating data with staggered adoption and heterogeneous effects, then compare two-way fixed effects with a robust estimator to see the bias directly.
+
+## How to report it
+
+Show the raw means or trends for treated and comparison groups, an event-study plot with confidence intervals, the estimator used and why, and how standard errors are clustered. Document the timing of treatment and whether units are ever treated or never treated. Report placebo tests and alternatives to the comparison group. For staggered adoption, use an estimator that avoids negative weights and explain the choice. State the parallel trends argument in words and discuss what could violate it.
+
+## A short glossary
+
+Parallel trends: the assumption that groups would have evolved similarly absent treatment. Event study: estimates of effects by period relative to treatment. Staggered adoption: units treated at different times. Negative weights: a problem in two-way fixed effects with heterogeneous effects. Placebo test: a test in a setting where no effect should exist. Anticipation: responses before treatment starts.
+
+## Questions to carry away
+
+1. Why would the treated group have followed the same trend?
+2. Did anyone anticipate the policy?
+3. How sensitive is the result to the control group?
 
 ## Recommendation
 
-Choose the method for the question first and the software second. State assumptions and report uncertainty.
+A strong design when parallel trends is credible. Show the evidence for it and use modern estimators when adoption is staggered.
 
 
 

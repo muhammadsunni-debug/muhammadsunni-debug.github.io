@@ -11,29 +11,99 @@ title: "Instrumental Variables"
 | **Name** | Instrumental Variables |
 | **Category** | Causal |
 
+## Why it deserves your attention
+
+Instrumental variables address endogeneity when the regressor of interest is correlated with the error. They are used when randomisation is impossible but a source of exogenous variation exists.
+
 ## Angle of this review
 
 Practical. The review asks when the tool fits a research question and what can go wrong.
 
-## Scope and audience
+## What it is
 
-Uses an external source of variation to isolate exogenous change, if the exclusion restriction is credible.
+An instrument affects the outcome only through the endogenous regressor and is uncorrelated with the error. Two stage least squares first predicts the regressor using the instrument, then uses the prediction in the outcome equation.
+
+## How it works in practice
+
+Choose an instrument with a clear argument, estimate the first stage and check its strength, run two stage least squares with robust errors and compare with OLS.
+
+## Key ideas to know
+
+Relevance requires a strong first stage. Exclusion requires that the instrument has no other channel. With heterogeneous effects, IV estimates a local average treatment effect for compliers. Weak instruments bias estimates and distort inference.
 
 ## What it does well
 
-It answers a defined class of research questions with a transparent procedure.
+Can recover causal effects with credible instruments. Handles measurement error and simultaneity. Conceptually clear.
 
-## Cautions
+## Limits and cautions
 
-Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+Good instruments are rare, and exclusion cannot be tested directly. Estimates can be imprecise. The complier interpretation may not match the policy question.
 
-## Evidence and examples
+## A sensible workflow
 
-Look for published applications in your own field and read how the authors defend their assumptions.
+Write the argument for relevance and exclusion, report the first stage F statistic, estimate IV and OLS side by side, test overidentifying restrictions if available and report weak instrument robust intervals.
+
+## A worked example
+
+Suppose distance to the nearest school instruments for schooling. The first stage shows that each extra kilometre lowers schooling by 0.15 years with an F statistic of 28. The IV return to schooling is 0.11, against 0.08 from OLS. The numbers are illustrative, and the exclusion restriction needs a defence.
+
+## A project you could run on Indonesian data
+
+Study the effect of credit access on small business income using an exogenous change in branch openings as an instrument. Report first stage strength and discuss whether openings relate to local demand.
+
+## How to check your work
+
+Report the first stage. Use robust weak instrument tests. Check reduced form estimates. Probe exclusion with placebo outcomes and with subsamples where the instrument should have no effect.
+
+## Debates and recent developments
+
+Critics argue that many instruments are implausible, and reviewers are sceptical of instruments in observational work. The field values careful institutional arguments over statistical tests.
+
+## How to learn it
+
+Read Angrist and Pischke, the IV chapter in the Mixtape and the weak instrument literature. Replicate a classic study with ivreg or ivregress.
+
+## Common mistakes
+
+Using an instrument because it is available. Reporting a weak first stage. Ignoring the complier interpretation.
+
+## A teaching exercise
+
+Ask students to propose three candidate instruments for schooling and to rank them by the strength of the exclusion argument.
+
+## Background and history
+
+The method of instrumental variables originated in work by Philip and Sewall Wright in the 1920s and was developed in econometrics through the 1950s. Its modern interpretation, the local average treatment effect of Imbens and Angrist in 1994, clarified what it estimates when effects differ across people. Famous applications include using quarter of birth, distance to college and rainfall as instruments. The literature on weak instruments since the 1990s changed how researchers test and report first stages.
+
+## A second worked case
+
+A second case is estimating the effect of schooling on earnings using a change in compulsory schooling laws as an instrument. The first stage shows how the reform shifted schooling, the reduced form links the reform to earnings, and the ratio gives the instrumental variables estimate for those whose schooling changed because of the reform. The numbers are illustrative. The exercise shows that the estimate applies to compliers, not everyone.
+
+## A critical assessment
+
+A good instrument must be relevant and excluded, and the exclusion restriction cannot be tested directly. Weak instruments bias estimates toward least squares and distort inference, so report the first-stage strength. With many instruments, overidentification tests help but do not settle validity. Report the first stage, the reduced form and a clear argument for exclusion.
+
+## Reading and next steps
+
+Read Angrist and Pischke, Chapter 4, and the Stock and Yogo work on weak instruments. Practise with ivreg2 in Stata, AER or fixest in R, and test how your estimate changes when the instrument is weakened deliberately in simulated data.
+
+## How to report it
+
+Report the first stage with its F statistic, the reduced form, the two-stage estimate and the ordinary least squares estimate for comparison. Argue for relevance with data and for exclusion with institutional knowledge, and list the threats. Use weak-instrument-robust confidence intervals when the first stage is modest. Say which population the estimate describes, usually compliers. If there are several instruments, report overidentification tests but do not treat them as proof.
+
+## A short glossary
+
+Relevance: correlation between the instrument and the endogenous variable. Exclusion restriction: the instrument affects the outcome only through the treatment. First stage: regression of the treatment on the instrument. Reduced form: regression of the outcome on the instrument. Complier: a unit whose treatment responds to the instrument. Weak instrument: one with little explanatory power in the first stage.
+
+## Questions to carry away
+
+1. What is the single channel from instrument to outcome?
+2. Who are the compliers?
+3. How strong is the first stage?
 
 ## Recommendation
 
-Choose the method for the question first and the software second. State assumptions and report uncertainty.
+A powerful method that lives or dies by the instrument. Argue the exclusion restriction openly and report strength honestly.
 
 
 

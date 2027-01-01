@@ -11,29 +11,91 @@ title: "Random forest"
 | **Name** | Random forest |
 | **Category** | Tree ensemble |
 
+## Why it deserves your attention
+
+Random forests handle nonlinearities and interactions without a model specification. They are a strong default for prediction and for exploring which variables matter, for example in credit scoring, default prediction and classification of firms.
+
 ## Angle of this review
 
 Practical. The review asks when the tool fits a research question and what can go wrong.
 
-## Scope and audience
+## What it is
 
-Averages many trees to capture nonlinearities. Feature importance is not a structural effect.
+A random forest averages the predictions of many decision trees. Each tree is grown on a bootstrap sample and at each split considers only a random subset of variables. Averaging reduces variance, and the random subsets decorrelate the trees.
+
+## How it works in practice
+
+Choose the number of trees, the number of variables tried at each split and the minimum leaf size. Fit the forest, evaluate it on held out data or with out of bag error, and inspect variable importance and partial dependence plots.
+
+## Key ideas to know
+
+Bagging reduces variance. Out of bag samples provide a built in validation estimate. Variable importance measures how much accuracy falls when a variable is permuted. Partial dependence shows average effect patterns. Forests cannot extrapolate beyond the range of the training data.
 
 ## What it does well
 
-It answers a defined class of research questions with a transparent procedure.
+Requires little tuning, handles mixed variable types and captures interactions. Robust to outliers and scaling. Gives a quick indication of which variables carry predictive information.
 
-## Cautions
+## Limits and cautions
 
-Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+Harder to interpret than a regression. Importance measures can be biased toward variables with many categories or high correlation. Poor extrapolation makes it weak for trending macro series. It predicts associations and does not identify causes.
 
-## Evaluation
+## A sensible workflow
 
-Check out-of-sample performance and explain what the model adds to the economic question.
+Split data by time or group, fit a baseline forest, tune leaf size and number of variables, and compare with a regularised regression. Use permutation importance on held out data and plot partial dependence for the main variables. Save seeds for reproducibility.
+
+## A worked example
+
+Consider predicting whether a small firm defaults within a year using 40 financial ratios. A logistic regression may reach an area under the curve of 0.74, and a forest may reach 0.82 by capturing interactions between leverage and liquidity. These numbers are illustrative. The important step is to test on firms not used in training.
+
+## A project you could run on Indonesian data
+
+Use bank or survey data on micro and small enterprises to predict loan repayment. Compare a forest with a logistic model, examine which features matter and test whether performance is stable across regions and years.
+
+## How to check your work
+
+Validate on out of sample groups, such as different regions or years. Check calibration of predicted probabilities. Compare permutation importance with partial dependence to avoid misleading rankings. Look for leakage, where a feature contains information unavailable at prediction time.
+
+## Debates and recent developments
+
+Causal forests extend the method to estimate heterogeneous treatment effects, and the field debates how reliable these estimates are in small samples. Used carefully, forests complement rather than replace structural or design based analysis.
+
+## How to learn it
+
+Start with Breiman's original paper and a practical text such as An Introduction to Statistical Learning. Then read about generalised random forests for causal questions and practise using ranger or scikit-learn.
+
+## Common mistakes
+
+Using random splits on time series. Trusting importance rankings blindly. Leaving leakage in the features.
+
+## A teaching exercise
+
+Have students predict default on a public credit dataset, then remove one suspicious feature and explain the change in accuracy.
+
+## Background and history
+
+Random forests were introduced by Leo Breiman in 2001, building on bagging and on earlier work on randomised trees. The idea is to grow many decision trees on bootstrap samples, consider only a random subset of predictors at each split and average the results. This decorrelates the trees and gives strong predictive accuracy with little tuning. Economists adopted forests for prediction tasks and, more recently, for heterogeneous treatment effects through the causal forest work of Wager and Athey, which extends the method to estimate how effects vary across units.
+
+## A second worked case
+
+A second case is predicting which firms are likely to default on loans from balance sheet ratios, sector and region. A forest can capture nonlinearities and interactions, such as leverage mattering more in volatile sectors, without the analyst specifying them. You would hold out a test sample, compare the area under the curve with a logistic regression and examine permutation importance to see which inputs drive predictions. The numbers are illustrative. The value is a benchmark for how much predictive signal exists, even if the final policy model is simpler.
+
+## A critical assessment
+
+Forests predict well but explain poorly. Importance scores can be biased toward variables with many categories or correlated groups, and partial dependence plots can mislead when predictors are strongly related. Forests cannot extrapolate beyond the range of training data, which matters for trending macro series. They do not by themselves give causal effects. Use time-aware validation for temporal data and report uncertainty, not only a point accuracy score.
+
+## Reading and next steps
+
+Read Breiman's 2001 paper and the random forest chapter in The Elements of Statistical Learning. For economic applications, study the causal forest paper by Wager and Athey and Athey and Imbens on machine learning methods for economists. Practise with ranger in R or scikit-learn in Python, and compare permutation importance with model-based importance on the same data.
+
+## Questions to carry away
+
+1. What leakage could inflate your accuracy?
+2. Why might variable importance mislead?
+3. Why is extrapolation a problem for trending data?
 
 ## Recommendation
 
-Choose the method for the question first and the software second. State assumptions and report uncertainty.
+A dependable workhorse for prediction and exploration. It is less suited to causal claims and to series with strong trends. Recommended as a benchmark for any prediction task.
 
 
 

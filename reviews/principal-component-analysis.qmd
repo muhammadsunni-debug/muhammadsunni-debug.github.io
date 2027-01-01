@@ -11,29 +11,99 @@ title: "Principal component analysis"
 | **Name** | Principal component analysis |
 | **Category** | Dimension reduction |
 
+## Why it deserves your attention
+
+Principal component analysis summarises many correlated indicators with a few factors. It underlies composite indexes, dynamic factor nowcasting and the diagnostic work that precedes many regressions.
+
 ## Angle of this review
 
 Practical. The review asks when the tool fits a research question and what can go wrong.
 
-## Scope and audience
+## What it is
 
-Compresses correlated variables into a few components, useful for composite indicators.
+PCA finds orthogonal directions that capture the largest share of variance in a set of variables. The first component explains the most, the second the most of what remains, and so on. The loadings show how each variable contributes to a component.
+
+## How it works in practice
+
+Standardise the variables, compute the covariance or correlation matrix, extract eigenvalues and eigenvectors, and keep enough components to explain a chosen share of variance. Scores for each observation can then be used as indexes or regressors.
+
+## Key ideas to know
+
+Eigenvalues measure explained variance. Loadings are weights. A scree plot helps choose the number of components. Standardisation matters when variables have different units. Factor models extend PCA with a statistical model and are used for nowcasting.
 
 ## What it does well
 
-It answers a defined class of research questions with a transparent procedure.
+Reduces dimension, handles multicollinearity and produces simple indexes from many indicators. Easy to compute and explain. Widely used for financial conditions indexes and composite indicators.
 
-## Cautions
+## Limits and cautions
 
-Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+Components maximise variance, not relevance to the outcome. Interpretation can be hard, and signs and scale are arbitrary. Sensitive to outliers and to variable choice. Assumes linear relations. Weights may be unstable over time.
 
-## Evaluation
+## A sensible workflow
 
-Check out-of-sample performance and explain what the model adds to the economic question.
+Select and transform variables so that they are stationary and comparable, standardise them, extract components and inspect loadings. Test stability across subsamples and compare the index with known events. Document variable choices.
+
+## A worked example
+
+Suppose ten monthly activity indicators share one common movement. PCA might show that the first component explains 62 percent of the variance with positive loadings on all of them. Its score series then serves as a coincident index that turns down in known downturns. The shares here are illustrative.
+
+## A project you could run on Indonesian data
+
+Build a composite index of financial conditions or regional economic activity from several indicators. Assess whether the index leads growth or stress episodes, and test its stability before and after major policy changes.
+
+## How to check your work
+
+Verify stationarity before extraction. Compare results with an alternative weighting, such as equal weights. Check that loadings have sensible signs and are stable over time. Avoid using future data when building a real time index.
+
+## Debates and recent developments
+
+Critics say data reduction can hide information, and that indexes should be guided by theory. Supporters argue that PCA provides a transparent baseline. Good practice reports loadings and robustness, and avoids giving an index more meaning than its construction supports.
+
+## How to learn it
+
+Read a short treatment in An Introduction to Statistical Learning, then the dynamic factor model literature, for example Stock and Watson. Practise by building an index from public data and testing its real time behaviour.
+
+## Common mistakes
+
+Mixing stationary and trending series. Reading arbitrary signs as meaning. Building an index with future data.
+
+## A teaching exercise
+
+Ask students to build an activity index from ten indicators and test whether it turns before a known slowdown.
+
+## Background and history
+
+Principal component analysis goes back to Karl Pearson in 1901 and Harold Hotelling in the 1930s. It finds orthogonal directions that capture the most variance in a set of variables and is computed through an eigen decomposition of a covariance or correlation matrix, or equivalently a singular value decomposition. In economics it underlies factor models for large panels, such as the diffusion indexes of Stock and Watson, and it is used to build composite indicators from many related series.
+
+## A second worked case
+
+A second case is building a financial conditions index. Suppose you collect interest rate spreads, exchange rate volatility, equity returns and credit growth for a set of months. After standardising the series you extract the first component and check that its loadings have economic sense. You would then see whether the index helps predict future growth. The numbers are illustrative. The main design choices are which variables to include, how to standardise them and how many components to keep.
+
+## A critical assessment
+
+PCA summarises variance, not relevance. A component with large variance may be unrelated to your outcome, and a small one may matter a lot. Components are sensitive to scaling and outliers, and their signs and meaning can be unstable across samples. Interpretation of loadings is subjective. Report how much variance each component explains, test stability on subsamples and avoid treating a composite index as a measured quantity.
+
+## Reading and next steps
+
+Read Jolliffe's book on principal component analysis and the Stock and Watson papers on diffusion indexes. For an applied view, read the chapter on unsupervised learning in An Introduction to Statistical Learning. Practise in R with prcomp or in Python with scikit-learn, and compare results with and without standardisation to see how strongly the scale changes the answer.
+
+## How to report it
+
+Report the variables, their transformations and standardisation, the number of components retained with the criterion, the variance explained and the loadings. Show a scree plot and test stability across subsamples. If the component is used as an index, state how it was scaled and signed and validate it against an external benchmark. Avoid claiming that a component is a single underlying factor without supporting evidence, and record the sample used for estimation.
+
+## A short glossary
+
+Eigenvalue: the variance captured by a component. Loading: the weight of a variable in a component. Scree plot: a plot of eigenvalues used to choose the number of components. Standardisation: rescaling variables to unit variance. Factor model: a model where common factors drive many series. Score: the value of a component for an observation.
+
+## Questions to carry away
+
+1. What economic story justifies combining these variables?
+2. How stable are the loadings over time?
+3. Does the index work in real time or only in hindsight?
 
 ## Recommendation
 
-Choose the method for the question first and the software second. State assumptions and report uncertainty.
+A simple and reliable way to summarise many indicators. It supports indexes and nowcasts but should be paired with theory and stability checks.
 
 
 

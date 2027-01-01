@@ -3,6 +3,10 @@ pagetitle: "Policy Writing & Commentary"
 ---
 
 ```{=html}
+<nav class="dock pg" aria-label="Writing sections"><a href="#awards" data-t="Award-winning" aria-label="Award-winning"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></a><a href="#opinion" data-t="Opinion manuscripts" aria-label="Opinion manuscripts"><svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16zM14 6l3 3"/></svg></a><a href="#other" data-t="Other writing" aria-label="Other writing"><svg viewBox="0 0 24 24"><path d="M7 3h8l4 4v14H7zM14 3v5h5M10 13h6M10 17h6"/></svg></a><a href="#future" data-t="Future writing" aria-label="Future writing"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg></a></nav>
+```
+
+```{=html}
 <header class="pf-hero rv"><span class="pf-kick">Policy writing &amp; commentary</span><h1 class="pf-h">Writing that <em>travels</em> beyond the journal.</h1><p class="pf-lede">Research-informed commentary on economic policy, trade resilience and industrial development, written for <mark>policymakers and the public</mark>.</p><div class="pf-ctas"><a class="pf-btn" href="#hak">Start with the prize articles <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></header>
 <h2 class="pf-h2 rv">Award-winning <em>articles</em></h2>
 <div class="pf-bento rv"><a class="pf-bc" href="#hak"><div class="pf-bt k0"><span class="pf-tag">First prize</span><span class="pf-tag">Dec 2026</span><b>66.53</b></div><div class="pf-bb"><h4>Hak Yang Terputus</h4><p>Digital divide and human rights in 38 provinces. Average readiness score shown.</p><i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></div></a><a class="pf-bc" href="#sawit"><div class="pf-bt k1"><span class="pf-tag">First prize</span><span class="pf-tag">Nov 2026</span><b>2.3%</b></div><div class="pf-bb"><h4>Ketika Sawit Menua</h4><p>Palm output growth, 2019 to 2023, and what it means for forest recovery.</p><i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></div></a></div>
@@ -39,7 +43,7 @@ This article explores the interaction between ageing oil palm plantations, produ
 **Policy implication.** Use maps of fire history, peat and plantation age to target recovery, tie replanting aid to a commitment of no burning and no new clearing, finance farmers through the years without harvest, and report real outcomes such as survival, yield and land cover.
 :::
 
-## Research-informed opinion manuscripts
+## Research-informed opinion manuscripts {#opinion}
 
 These are selected manuscripts and pitches, rather than confirmed publications.
 
@@ -75,7 +79,7 @@ A product-level perspective on trade concentration and supplier diversification 
 
 Selection and publication status for these submissions remains unconfirmed as of 28 December 2026.
 
-## Areas of interest for future writing
+## Areas of interest for future writing {#future}
 
 - Macroeconomic resilience and monetary transmission in emerging economies.
 - Product-level trade vulnerability and economic security.

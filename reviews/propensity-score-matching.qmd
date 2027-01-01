@@ -11,29 +11,99 @@ title: "Propensity Score Matching"
 | **Name** | Propensity Score Matching |
 | **Category** | Causal |
 
+## Why it deserves your attention
+
+Propensity score matching tries to mimic an experiment using observational data by comparing treated and untreated units with similar characteristics.
+
 ## Angle of this review
 
 Practical. The review asks when the tool fits a research question and what can go wrong.
 
-## Scope and audience
+## What it is
 
-Matches treated and comparison units on observed characteristics. Hidden confounders can remain.
+The propensity score is the estimated probability of treatment given covariates. Units are matched or weighted by score, and outcomes are compared. The approach assumes that all confounders are observed.
+
+## How it works in practice
+
+Estimate the score with a logit or a flexible model, check overlap, match or weight, assess balance and estimate the treatment effect with appropriate standard errors.
+
+## Key ideas to know
+
+Conditional independence assumes no unobserved confounders. Common support ensures that comparable units exist. Balance diagnostics check that matching worked. Doubly robust methods combine weighting with outcome models.
 
 ## What it does well
 
-It answers a defined class of research questions with a transparent procedure.
+Reduces dimension of controls and makes comparisons transparent. Useful when detailed covariates are available.
 
-## Cautions
+## Limits and cautions
 
-Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+Cannot fix unobserved confounding. Sensitive to model choice and to overlap. Standard errors need care. Often oversold as equivalent to randomisation.
 
-## Evidence and examples
+## A sensible workflow
 
-Look for published applications in your own field and read how the authors defend their assumptions.
+Define treatment, choose pre treatment covariates, estimate the score, restrict to common support, match, test balance and report sensitivity to hidden bias.
+
+## A worked example
+
+Suppose firms that joined a training programme earn higher profits. After matching on size, sector, age and location, the gap falls from 25 percent to 9 percent, suggesting that much of the raw difference came from selection. The numbers are illustrative.
+
+## A project you could run on Indonesian data
+
+Compare micro enterprises that received credit with similar ones that did not, using survey data. Report balance before and after matching and test sensitivity to unobserved factors.
+
+## How to check your work
+
+Display overlap plots and balance tables. Try different matching algorithms and calipers. Use sensitivity analysis such as Rosenbaum bounds and compare with an alternative design.
+
+## Debates and recent developments
+
+Evidence from comparisons with randomised trials shows that matching works when rich pre treatment data exist and poorly otherwise. Doubly robust and machine learning variants improve flexibility.
+
+## How to learn it
+
+Read the matching chapter in the Mixtape and the guide by Imbens and Rubin. Practise with MatchIt in R or teffects in Stata.
+
+## Common mistakes
+
+Matching on post treatment variables. Ignoring lack of overlap. Treating matching as proof of causation.
+
+## A teaching exercise
+
+Ask students to match on three covariates, show balance before and after and discuss which confounders remain.
+
+## Background and history
+
+Propensity score methods come from Rosenbaum and Rubin in 1983, who showed that adjusting for the probability of treatment given covariates can balance observed characteristics. Matching, weighting and stratification on the score became common in evaluations without randomisation. Later work by Heckman and coauthors and a debate sparked by Dehejia and Wahba's reanalysis of a job training evaluation showed that results depend heavily on data and specification.
+
+## A second worked case
+
+A second case is evaluating a credit programme where participation was not randomised. You would estimate the probability of participation from pre-programme characteristics, check overlap of the score distributions, match or weight and then test balance. The numbers are illustrative. The central caveat is that matching adjusts only for observed variables, so hidden differences can still bias the result.
+
+## A critical assessment
+
+Matching does not fix unobserved confounding. Poor overlap forces extrapolation, and standard errors need care because the score is estimated. Results can be sensitive to the matching algorithm. Report balance tables, overlap plots and sensitivity analysis.
+
+## Reading and next steps
+
+Read Imbens and Wooldridge's 2009 survey and Caliendo and Kopeinig's practical guide. Practise with MatchIt in R or teffects in Stata, and try a sensitivity analysis such as Rosenbaum bounds to see how strong an unobserved confounder would need to be.
+
+## How to report it
+
+Report the number of treated and control units before and after matching, the covariates used and why, the matching algorithm and caliper, balance statistics such as standardised mean differences, and the overlap plot. State the estimand, usually the average effect on the treated, and the standard error method. Add a sensitivity analysis for hidden bias and say plainly that the estimate rests on selection on observables. If a result disappears when the algorithm changes, say so. Readers trust a table of robustness checks more than a single preferred estimate.
+
+## A short glossary
+
+Propensity score: the probability of treatment given covariates. Common support: the range where treated and control units have comparable scores. Caliper: the maximum allowed distance for a match. Standardised mean difference: a scale-free measure of covariate imbalance. ATT: the average treatment effect on the treated. Unconfoundedness: the assumption that outcomes are independent of treatment given covariates.
+
+## Questions to carry away
+
+1. Which confounders might you be missing?
+2. Is there enough overlap between groups?
+3. How would hidden bias change your conclusion?
 
 ## Recommendation
 
-Choose the method for the question first and the software second. State assumptions and report uncertainty.
+A useful tool for rich data, with limits that must be stated plainly. Pair it with sensitivity analysis.
 
 
 

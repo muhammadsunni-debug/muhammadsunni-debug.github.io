@@ -11,29 +11,91 @@ title: "MATLAB"
 | **Name** | MATLAB |
 | **Category** | Structural macro modelling and simulation |
 
+## Why it deserves your attention
+
+MATLAB is a numerical computing environment that macroeconomists use to solve and simulate models. Its strength is linear algebra, optimisation and matrix programming, which underlie dynamic stochastic general equilibrium models, state space estimation and nowcasting routines.
+
 ## Angle of this review
 
 Practical. The review asks when the tool fits a research question and what can go wrong.
 
-## Scope and audience
+## What it is
 
-Numerical linear algebra, optimisation and Dynare for DSGE models.
+MATLAB is a commercial language and environment for numerical work. It provides matrices as the basic data type, a vast library of functions, toolboxes for optimisation and statistics and interactive plotting. The Dynare toolbox for DSGE models runs on top of it.
+
+## How it works in practice
+
+Models are written as matrices and functions. Optimisation routines estimate parameters, simulation routines generate paths, and plotting functions present results. For DSGE work, a model file describes equations and shocks, and Dynare computes a solution, impulse responses and estimates with Bayesian methods.
+
+## Key ideas to know
+
+Matrix algebra and vectorised code are central. State space models and the Kalman filter handle unobserved variables. Perturbation methods approximate nonlinear models around a steady state. Bayesian estimation combines priors with the likelihood. Optimisation requires good starting values and attention to convergence.
 
 ## What it does well
 
-It answers a defined class of research questions with a transparent procedure.
+Performance on numerical tasks is excellent and documentation is thorough. Many published macro codes are available in MATLAB, so replication is easier. Debugging and plotting tools are mature. The environment suits experimentation with new models and nowcasting systems such as dynamic factor models.
 
-## Cautions
+## Limits and cautions
 
-Every method rests on assumptions. Results are only as credible as the data and the identification strategy.
+The licence is expensive outside institutions. It is less convenient for data wrangling and text work than Python or R. Code written in MATLAB is not easily shared with those without licences, though some alternatives exist. Users must understand the numerics, since errors can hide in solver settings.
 
-## Ease of use
+## A sensible workflow
 
-Learn it through a small project with real data. Keep scripts so that every result can be reproduced.
+Organise code into functions, keep parameters in a single structure and separate data loading from model code. Start with a small version of the model, verify that simulations behave as expected, then add complexity. Use version control, and store random seeds and solver options so results can be reproduced.
+
+## A worked example
+
+A small nowcasting model extracts a common factor from dozens of monthly indicators and links it to quarterly growth. The algorithm alternates between estimating the factor with the Kalman filter and updating parameters. Each new release of data revises the estimate, and a chart shows how the nowcast evolves over the quarter.
+
+## A project you could run on Indonesian data
+
+Build a dynamic factor model using monthly indicators of consumption and investment, and evaluate its nowcasts against the first release of quarterly data. Compare with a simple autoregressive benchmark and report root mean squared errors over a rolling window.
+
+## How to check your work
+
+Confirm that a model reproduces known results in a special case. Check that the solver converges from different starting values. Compare steady state values with analytic ones and test that impulse responses have the expected signs. Keep a record of settings for every reported run.
+
+## Debates and recent developments
+
+Open alternatives such as Julia, Python and Octave attract macroeconomists, especially for speed and licensing. MATLAB remains common because of legacy code and Dynare. Teams should choose based on the code they need to read and the collaborators they have.
+
+## How to learn it
+
+Learn matrices and plotting first, then write a small simulation of a growth model. Move to Dynare with a simple real business cycle model, and then try a state space nowcast. Read replication files for a published model to see good structure.
+
+## Common mistakes
+
+Starting with a model too large to debug. Ignoring solver warnings. Reporting estimates that depend on one starting value.
+
+## A teaching exercise
+
+Ask students to code a simple growth model, verify it against the analytic steady state and then add one shock.
+
+## Background and history
+
+MATLAB was created by Cleve Moler in the late 1970s as an interactive matrix laboratory and was commercialised by MathWorks in the 1980s. It became the working language of numerical analysis, control engineering and, later, macroeconomic modelling, where Dynare and many dynamic stochastic general equilibrium codes were written in or around it. Central banks and research institutes built toolboxes for filtering, state-space models and simulation on top of it. That legacy is why many published macro models still come with MATLAB replication code.
+
+## A second worked case
+
+A second case is a small nowcasting model. You might assemble a panel of monthly indicators, extract a few common factors with a dynamic factor model, estimate it with the expectation-maximisation algorithm and map the factors to quarterly growth. MATLAB suits this because the core objects are matrices and the state-space recursions are short to write. You would then run a pseudo real-time evaluation, re-estimating on expanding windows and recording forecast errors. The numbers in any such exercise are for illustration, but the structure shows how the language supports models that are awkward in menu-driven software.
+
+## A critical assessment
+
+MATLAB is powerful but proprietary, and toolbox licences add cost. Code written for it can be hard to share with colleagues who lack a licence, which is why open alternatives such as Octave, Julia and Python are attractive. Its matrix focus makes data cleaning and text work clumsy. If you use it, keep scripts modular, document the timing conventions of your state-space code and verify your results on a simulated data set where the true parameters are known.
+
+## Reading and next steps
+
+To go further, work through the MathWorks documentation on the functions you use and read the user guide for Dynare if you work on structural macro models. The lectures at quantecon.org implement many of the same algorithms in Python and Julia, so translating one model between languages is a good way to check understanding. Keep a test suite of simulations that confirms your estimator recovers known parameters before you trust it on real data.
+
+## Questions to carry away
+
+1. Can you verify your model against a known special case?
+2. How sensitive is the estimate to starting values and priors?
+3. Could a colleague without a licence reproduce the main result?
 
 ## Recommendation
 
-Choose the method for the question first and the software second. State assumptions and report uncertainty.
+A powerful environment for structural modelling and numerical work. It is less friendly for data management and is costly without institutional access. Recommended for those who build or estimate dynamic models.
 
 
 
