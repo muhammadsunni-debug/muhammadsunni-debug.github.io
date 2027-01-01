@@ -3,7 +3,7 @@ title: "The Grab"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f06.webp" alt="The Grab"></div><div><span class="rv-kick">Film review. Directed by Gabriela Cowperthwaite, 2022</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f06.webp" alt="The Grab"></div><div><span class="rv-kick">Featured review. Directed by Gabriela Cowperthwaite, 2022</span></div></div>
 ```
 
 | | |
@@ -13,35 +13,73 @@ title: "The Grab"
 | **Year** | 2022 |
 | **Economic theme** | Food and water security |
 
+## Why it deserves your attention
+
+The Grab is a documentary built like a thriller. A reporter follows the money behind the purchase of farmland, water rights and food companies by states and investors who want security of supply. The subject sits at the centre of modern political economy, because it asks who controls the inputs that feed the world and what happens when governments treat food as a strategic asset.
+
 ## Angle of this review
 
-Thematic and social. The review looks at the economic idea behind the story, not at film craft alone.
+Food and water security, and resource control. The review connects the film to open access resources, export restrictions and the economics of supply vulnerability.
 
-## Synopsis
+## The story in brief
 
-Competition for land, food and water. Relevant to supply vulnerability research.
+Nate Halverson, an investigative journalist at the Center for Investigative Reporting, starts with the 2013 purchase of the pork producer Smithfield Foods by a Chinese company for about USD 4.7 billion, a deal that gave the buyer a large share of American pork output. He then follows similar patterns, including farms in Arizona where companies linked to Gulf states grow alfalfa for export using groundwater that local farmers say is running low, and a land deal in Zambia.
 
-## Theme and message
+## How the film is built
 
-The central theme is food and water security. Competition for land, food and water. Relevant to supply vulnerability research.
+Director Gabriela Cowperthwaite, known for Blackfish, spent about six years on the project. The film is built around the reporter's investigation, so each case opens with a puzzle, a document or an interview and ends with a question about who benefits. Archive footage and maps explain the scale, and the pace is that of a news investigation.
 
-## Characters and performance
+## Background and context
 
-The characters carry the economic argument. Watch how their incentives and constraints explain what they do.
+The film premiered at a major festival in 2022 and reached wider audiences through streaming. It covers a period of rising concern about food prices after the pandemic and the war in Ukraine. Two of its threads, the acquisition of a large meat processor and the use of groundwater for export crops, have been covered by other journalists, and the film adds the argument that they share a common logic of securing supply. Viewers should note that the reporter is also the central character, so the story is told from his point of view.
 
-## Craft
+## Key ideas to know
 
-Notice how the cinematography, editing and music set the pace of the story. Good craft makes the economics easier to follow, but it can also hide simplifications.
+Food security means reliable access to enough affordable food. Export restrictions are measures that countries impose to protect their own supplies, and they can amplify price spikes. Open access resources, such as groundwater without limits on pumping, are prone to overuse, as Garrett Hardin and Elinor Ostrom discussed in different ways. Foreign direct investment in farmland can bring capital but also create conflicts over rights. Amartya Sen's work shows that hunger is often a problem of access, not of total supply.
 
-## Strengths and weaknesses
+## Why it still matters today
 
-**Strength.** It turns an economic idea into a story that people remember and discuss.
+Supply shocks since 2020, including the pandemic and wars, made governments more alert to import dependence. The film is timely for analysts who study trade concentration, because it shows how ownership of the supply chain can be a strategy to reduce vulnerability, with costs for others.
 
-**Limitation.** Dramatisation simplifies and compresses events. Check the facts and the data before drawing conclusions.
+## Using it in economic analysis
 
-## Recommendation
+Use it to discuss how trade data and ownership data together reveal exposure. Ask whether buying assets abroad is a substitute for trade, and who holds the risk when water is pumped for export. It is also a good prompt for discussing regulation of groundwater and screening of foreign investment.
 
-Worth watching for its take on food and water security. Afterwards, look up the real data and the critics of the film's account.
+## A worked case
+
+Imagine ten farms draw from one aquifer and each extra pumping lowers the water table by 0.1 metre for everyone. A farm that adds one pump gains the full crop benefit but bears only one tenth of the drop. Each farm makes the same calculation, so pumping exceeds the level that would maximise joint returns. The numbers are hypothetical and illustrate why a permit or a price on water is needed.
+
+## A project you could run on Indonesian data
+
+Indonesia imports staples such as wheat, soybeans and sugar and is exposed to concentrated suppliers. Build a table of import categories, the share of the top supplier and whether that supplier has restricted exports in recent years. Combine it with a map of land used for food estate projects, and discuss groundwater use in Java and the subsidence of Jakarta.
+
+## A critical assessment
+
+The film is persuasive and selective. It presents a connected pattern that critics say is sometimes assembled from separate cases with different motives. Some of the claims about strategy are inferred from deals and statements, not from published plans. Economists should check the data on ownership shares and on trade flows before accepting a single narrative.
+
+## What research since then has shown
+
+Research on land acquisitions by foreign investors has found that the scale of announced deals is often larger than the land actually developed, and that local outcomes vary widely. Studies of export restrictions find that they raise world prices and hurt importers, which supports the film's concern about food as a strategic good.
+
+## Teaching it in class
+
+Ask students to pick one case from the film and collect independent sources on it. They should compare ownership documents, trade data and local reports, then write a short note on what the film proves and what it only suggests. The exercise builds the habit of testing a documentary against evidence and it introduces data sources that analysts use for supply vulnerability work.
+
+## Who should watch it and what to read next
+
+Recommended for students of development, agriculture and trade. Follow it with Ostrom's Governing the Commons, Sen's Poverty and Famines and a report on export restrictions from a multilateral organisation.
+
+Pair it with The Territory for a set on land, water and rights.
+
+## Questions to carry away
+
+1. When is owning farmland abroad different from buying its harvest?
+2. Who should regulate groundwater that is pumped for export?
+3. How can a country measure its food supply vulnerability?
+
+## Verdict
+
+Gripping and well reported, though one sided in its framing. Use it to motivate data work on supply concentration and resource governance. Recommended.
 
 
 

@@ -3,7 +3,7 @@ title: "BlackBerry"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f02.webp" alt="BlackBerry"></div><div><span class="rv-kick">Film review. Directed by Matt Johnson, 2023</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f02.webp" alt="BlackBerry"></div><div><span class="rv-kick">Featured review. Directed by Matt Johnson, 2023</span></div></div>
 ```
 
 | | |
@@ -13,35 +13,73 @@ title: "BlackBerry"
 | **Year** | 2023 |
 | **Economic theme** | Creative destruction |
 
+## Why it deserves your attention
+
+BlackBerry tells one of the great business reversals of the smartphone age with wit and speed. A Canadian company that owned the mobile email market loses ground within a few years to a device that does not even have a keyboard. The film is a compact lesson in why winning firms fail.
+
 ## Angle of this review
 
-Thematic and social. The review looks at the economic idea behind the story, not at film craft alone.
+Innovation economics and industrial organisation. The review places the story inside the theory of creative destruction, network effects and the innovator's dilemma.
 
-## Synopsis
+## The story in brief
 
-Why first movers can lose ground when technology and consumer preferences change.
+Two friends from Waterloo, Mike Lazaridis and Doug Fregin, build a device that sends email over wireless networks. A hard charging executive, Jim Balsillie, joins as co-chief executive, sells the product to carriers and turns the company into a global brand. Then Apple launches the iPhone in 2007, touchscreens reset consumer expectations and the company's culture, governance and engineering choices come under strain.
 
-## Theme and message
+## How the film is built
 
-The central theme is creative destruction. Why first movers can lose ground when technology and consumer preferences change.
+Director Matt Johnson uses handheld camerawork and a comic tone, which makes the office scenes feel like a documentary of a garage startup. The film follows the book Losing the Signal by Jacquie McNish and Sean Silcoff, although it takes liberties with timing and detail. Glenn Howerton and Jay Baruchel carry the central conflict between a salesman and an engineer.
 
-## Characters and performance
+## Background and context
 
-The characters carry the economic argument. Watch how their incentives and constraints explain what they do.
+The first devices offered secure mobile email at a time when most phones could not. By the late 2000s the brand was a status symbol for professionals and the messaging service was a social network in its own right in several countries. The company was also criticised for the time it took to respond to the new generation of touchscreen phones and app stores. Its hardware business later shrank sharply, and the firm eventually shifted toward software and security. The film compresses these years into a few scenes, so viewers should treat the order of events as approximate and consult the book for the fuller chronology.
 
-## Craft
+## Key ideas to know
 
-Notice how the cinematography, editing and music set the pace of the story. Good craft makes the economics easier to follow, but it can also hide simplifications.
+Creative destruction is Schumpeter's term for new technologies displacing old firms. The innovator's dilemma, from Clayton Christensen, explains why good management of existing customers can blind a firm to a new market. Network effects arise when a service becomes more valuable as more people use it, as with BlackBerry Messenger. Platform competition and switching costs determine how long a lead lasts. Path dependence means early choices limit later options.
 
-## Strengths and weaknesses
+## Why it still matters today
 
-**Strength.** It turns an economic idea into a story that people remember and discuss.
+Every technology cycle repeats the pattern. Firms that dominate one platform struggle to move to the next, and the reasons are usually organisational. The film is a useful reminder when people debate whether incumbents in artificial intelligence, electric vehicles or payments can defend their positions, and it shows how fast a lead can disappear once the user experience changes.
 
-**Limitation.** Dramatisation simplifies and compresses events. Check the facts and the data before drawing conclusions.
+## Using it in economic analysis
 
-## Recommendation
+Use the film to structure a business case on disruption. Ask what the firm measured, what it ignored and who inside the company could have changed direction. Economists can also use it to discuss how a carrier relationship, a hardware keyboard and an enterprise security reputation acted as both assets and traps.
 
-Worth watching for its take on creative destruction. Afterwards, look up the real data and the critics of the film's account.
+## A worked case
+
+A messaging network with 1,000 users has about 499,500 possible pairs of connections. With 2,000 users there are about 1,999,000 pairs. Doubling the users quadruples the links, which is why a firm with a large installed base can look unbeatable. The same arithmetic works in reverse, because once users leave, the value for those who remain falls quickly and the decline can accelerate.
+
+## A project you could run on Indonesian data
+
+Indonesia was one of the strongest BlackBerry markets outside North America, and messaging was central to that success. Assemble quarterly data on smartphone shipments, operating system share and mobile data prices for Indonesia from 2009 to 2015. Estimate how quickly share moved once cheaper touchscreen devices arrived, and relate the switch to mobile data pricing and app availability.
+
+## A critical assessment
+
+The film turns a complex story into a duel between two personalities, which simplifies the role of engineering constraints, carrier deals and competition from Android. It also handles the options backdating scandal and the later attempt to buy a hockey team in a compressed way. Read the source book if you want a more balanced account of why the company lost ground.
+
+## What research since then has shown
+
+Research on incumbent failure since the film's setting has emphasised complementary assets, organisational inertia and the role of platform ecosystems more than any single product mistake. Studies of the smartphone market show that the winner was determined by the app developer ecosystem as much as by hardware, which supports the view that the fight was about platforms.
+
+## Teaching it in class
+
+Divide a class into two groups, one arguing that the firm could have adapted and one that its decline was inevitable. Each group must find evidence in the film and in published sources about the choices available in 2007 and 2008, including whether to open the platform to outside developers. Then discuss how a firm can measure the threat of a product that looks inferior to current customers. The exercise links theory to decisions, and it shows that the right answer is rarely obvious at the time.
+
+## Who should watch it and what to read next
+
+Recommended for students of strategy, technology policy and industrial economics. Read Schumpeter's chapter on creative destruction, Christensen's book and the McNish and Silcoff account afterwards.
+
+Pair it with Air and Tetris for a set on how firms capture value and protect it.
+
+## Questions to carry away
+
+1. Which of the firm's strengths became liabilities after 2007?
+2. How important are network effects compared with device design?
+3. What would you have measured earlier to see the threat?
+
+## Verdict
+
+Funny, fast and smarter than it first looks. The film dramatises rather than documents, yet it captures the logic of disruption better than many textbook cases. Recommended, with the book as a companion for the facts.
 
 
 

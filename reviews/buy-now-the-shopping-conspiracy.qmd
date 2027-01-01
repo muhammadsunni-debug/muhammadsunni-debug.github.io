@@ -3,7 +3,7 @@ title: "Buy Now! The Shopping Conspiracy"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f09.webp" alt="Buy Now! The Shopping Conspiracy"></div><div><span class="rv-kick">Film review. Directed by Nic Stacey, 2024</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f09.webp" alt="Buy Now! The Shopping Conspiracy"></div><div><span class="rv-kick">Featured review. Directed by Nic Stacey, 2024</span></div></div>
 ```
 
 | | |
@@ -13,35 +13,73 @@ title: "Buy Now! The Shopping Conspiracy"
 | **Year** | 2024 |
 | **Economic theme** | Consumption |
 
+## Why it deserves your attention
+
+Buy Now! is a documentary about why we own so much and keep buying more. It interviews people who worked inside large retailers and brands, and it lays out, with a mix of humour and alarm, how design, marketing and logistics encourage consumption. For economists it is a tour through consumer behaviour, product design and the environmental costs that prices do not capture.
+
 ## Angle of this review
 
-Thematic and social. The review looks at the economic idea behind the story, not at film craft alone.
+Consumption, planned obsolescence and environmental externalities. The review places the film beside theories of consumer choice and the circular economy.
 
-## Synopsis
+## The story in brief
 
-Practices that stimulate purchases and the environmental costs of overconsumption.
+The film, directed by Nic Stacey for Netflix, is guided by an artificial voice and built from interviews with former employees of large companies, including an Amazon designer who describes how buying is made easy. It covers shortened product lifespans, the flood of returns and discarded goods, misleading recycling claims, fast fashion and the marketing events that create urgency. It ends with examples of repair and reuse.
 
-## Theme and message
+## How the film is built
 
-The central theme is consumption. Practices that stimulate purchases and the environmental costs of overconsumption.
+Released in November 2024 with a running time of about 84 minutes, the film has a brisk, wry tone and uses animation and stock footage to illustrate the points. Each section takes one stage of the product cycle, from design to advertising to disposal, so the logic of the system is visible from start to end.
 
-## Characters and performance
+## Background and context
 
-The characters carry the economic argument. Watch how their incentives and constraints explain what they do.
+The documentary arrived just before a major shopping season and was widely discussed when it was released on a streaming service. It draws on interviews with former insiders at retailers and consumer brands, and it refers to figures on phone disposal, clothing waste and plastic production that appear in public reports. Some of the claims are general and some are specific to one company, so a viewer should separate them. The film is a piece of advocacy as well as a documentary, and it is best read in that light.
 
-## Craft
+## Key ideas to know
 
-Notice how the cinematography, editing and music set the pace of the story. Good craft makes the economics easier to follow, but it can also hide simplifications.
+Planned obsolescence means designing products to wear out or become outdated sooner than necessary. Jeremy Bulow's 1986 paper shows that a monopolist producing durable goods has an incentive to shorten their life. Conspicuous consumption, from Thorstein Veblen, describes buying to signal status. Externalities arise when waste and emissions are not priced. A circular economy tries to keep materials in use through repair, reuse and recycling. Behavioural economics explains how default options and urgency cues change choices.
 
-## Strengths and weaknesses
+## Why it still matters today
 
-**Strength.** It turns an economic idea into a story that people remember and discuss.
+Online shopping has lowered the friction of buying and increased returns and packaging waste. Right to repair laws, ecodesign rules and extended producer responsibility schemes are being discussed in many countries. The film brings those debates to a broad audience.
 
-**Limitation.** Dramatisation simplifies and compresses events. Check the facts and the data before drawing conclusions.
+## Using it in economic analysis
 
-## Recommendation
+Use it to discuss how firms choose product durability and how prices relate to full costs. Students can compare the private cost of replacing a device with the social cost of the waste and emissions it creates, and then discuss which policy tool would close the gap, such as a fee at purchase, a repair subsidy or a minimum lifespan standard.
 
-Worth watching for its take on consumption. Afterwards, look up the real data and the critics of the film's account.
+## A worked case
+
+Suppose a phone that lasts two years is replaced four times in eight years, while a phone that lasts four years is replaced twice. If making each phone causes about 60 kilograms of emissions, a figure used here only for illustration, the longer lasting phone avoids 120 kilograms over the period. If buyers pay nothing for that saving, a price premium for durability is hard to sustain in a competitive market.
+
+## A project you could run on Indonesian data
+
+Indonesia has a fast growing online retail sector and a long record of waste management challenges, including large landfills near major cities. Compare data on e-commerce sales, textile imports and municipal waste over time, and discuss the 2023 ban on imported used clothing. Estimate how the policy affected small traders and what it implies for a circular economy strategy.
+
+## A critical assessment
+
+The film makes its case forcefully and uses the language of conspiracy, which can suggest a single plan where there are many separate incentives. It says little about the benefits of consumption, including lower prices, wider choice and jobs. Some figures are quoted without context. Economists would want to see the underlying studies before accepting the totals.
+
+## What research since then has shown
+
+Evidence on planned obsolescence is mixed. Studies of consumer durables show that lifetimes have fallen for some products and risen for others, and that reliability depends on competition and on consumer information. Research on repair and reuse markets finds large potential savings but also barriers in design, cost and access to parts.
+
+## Teaching it in class
+
+Ask students to keep a one week log of what they buy and why, then match each purchase to a technique in the film, such as urgency or free returns. Then discuss how prices, defaults and information would need to change for them to choose differently. The exercise connects behavioural economics to real choices and makes clear that policy design depends on understanding the behaviour.
+
+## Who should watch it and what to read next
+
+Recommended for students of consumer theory, environmental economics and marketing. Read Bulow's paper on planned obsolescence, Veblen's book and a report on the circular economy from an international organisation.
+
+Pair it with The Grab for a set on consumption and resources.
+
+## Questions to carry away
+
+1. Who pays for waste created by short product lives?
+2. Is planned obsolescence a market failure or a response to demand?
+3. Which policy would you choose to extend product lifetimes?
+
+## Verdict
+
+Punchy and persuasive, though one sided. A good classroom opener for environmental and consumer economics. Recommended with a critical eye.
 
 
 

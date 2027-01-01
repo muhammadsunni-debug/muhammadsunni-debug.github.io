@@ -3,7 +3,7 @@ title: "The AI Doc: Or How I Became an Apocaloptimist"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f10.webp" alt="The AI Doc: Or How I Became an Apocaloptimist"></div><div><span class="rv-kick">Film review. Directed by Daniel Roher and Charlie Tyrell, 2026</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f10.webp" alt="The AI Doc: Or How I Became an Apocaloptimist"></div><div><span class="rv-kick">Featured review. Directed by Daniel Roher and Charlie Tyrell, 2026</span></div></div>
 ```
 
 | | |
@@ -13,35 +13,73 @@ title: "The AI Doc: Or How I Became an Apocaloptimist"
 | **Year** | 2026 |
 | **Economic theme** | AI and governance |
 
+## Why it deserves your attention
+
+The AI Doc is the newest film in this library and the most personal. A filmmaker about to become a father asks whether the technology that will shape his child's life is a promise or a threat. The film gathers researchers, critics and company leaders and lets them disagree, which makes it a good entry point to the economics and governance of artificial intelligence.
+
 ## Angle of this review
 
-Thematic and social. The review looks at the economic idea behind the story, not at film craft alone.
+AI, productivity and governance. The review uses the film to frame questions about growth, labour and regulation under uncertainty.
 
-## Synopsis
+## The story in brief
 
-The promises, risks and uncertainty of artificial intelligence for productivity and regulation.
+Co-directed by Daniel Roher, who made Navalny, and Charlie Tyrell, the film premiered at the Sundance Film Festival in January 2026 and was released in cinemas in March. Roher interviews dozens of people, among them heads of leading AI companies and critics of the industry, and weaves their views into a story about his own family. The title joins two words, apocalypse and optimist, to describe a position that accepts both risk and hope.
 
-## Theme and message
+## How the film is built
 
-The central theme is ai and governance. The promises, risks and uncertainty of artificial intelligence for productivity and regulation.
+The film runs about 104 minutes. It combines talking head interviews, home footage and animated sequences, with the director appearing as an anxious guide. Reviews noted that it aims to start a conversation more than to settle it, and some critics felt that the voices of industry leaders were not challenged enough on questions of wealth and power.
 
-## Characters and performance
+## Background and context
 
-The characters carry the economic argument. Watch how their incentives and constraints explain what they do.
+The film was more than two years in the making and was completed quickly in order to premiere in early 2026. Its producers include one of the directors of a well known science fiction comedy, and the interviewees include the head of a major AI company and the co-founder of an organisation that campaigns for humane technology. The title and the personal frame were designed to reach people who are not specialists. Because the subject moves quickly, the film is best seen as a snapshot of the debate in early 2026.
 
-## Craft
+## Key ideas to know
 
-Notice how the cinematography, editing and music set the pace of the story. Good craft makes the economics easier to follow, but it can also hide simplifications.
+General purpose technologies, such as electricity, raise productivity across many sectors but take time to diffuse. Task based models, developed by Daron Acemoglu and Pascual Restrepo, analyse how automation displaces some tasks and creates new ones. Complementarity and substitution determine whether workers gain or lose. Concentration of computing power and data can create market power. Regulation under uncertainty requires weighing the cost of acting too early against the cost of acting too late.
 
-## Strengths and weaknesses
+## Why it still matters today
 
-**Strength.** It turns an economic idea into a story that people remember and discuss.
+Investment in data centres and models is now a macroeconomic factor, and governments are writing rules while the technology changes. The film is timely because it shows the range of expert opinion, from those who expect large gains to those who warn about loss of control.
 
-**Limitation.** Dramatisation simplifies and compresses events. Check the facts and the data before drawing conclusions.
+## Using it in economic analysis
 
-## Recommendation
+Use the film as a prompt for a scenario exercise. Ask students to write a forecast for productivity, employment and inequality under an optimistic, a baseline and a cautious view, and to state the assumptions behind each. It also works as a way to discuss how to evaluate expert claims when incentives differ.
 
-Worth watching for its take on ai and governance. Afterwards, look up the real data and the critics of the film's account.
+## A worked case
+
+If artificial intelligence raised annual productivity growth by one percentage point for ten years, output would be about 10.5 percent higher at the end of the decade than in the baseline, because 1.01 raised to the tenth power is roughly 1.105. The gain would matter for living standards, but the distribution of that gain between capital and labour would decide who benefits. The figures are a simple illustration and not a forecast.
+
+## A project you could run on Indonesian data
+
+Indonesia has a national strategy for artificial intelligence and a large informal workforce. Use household labour survey data to classify occupations by exposure to AI tasks, using published exposure indices, and compare exposure by formal and informal status, region and education. The result would show which groups face the greatest change and how policy on skills and social protection could respond.
+
+## A critical assessment
+
+Critics found that the film gives a lot of room to industry voices and is less probing about economic interests, and that it can feel more like an expression of anxiety than an analysis. It is also a film made at a particular moment, so some claims may age quickly. An economist should treat the predictions in the film as views to test, not as findings.
+
+## What research since then has shown
+
+The research literature is still young. Early experiments find sizeable productivity gains for some tasks and for less experienced workers, while macro studies find modest effects so far. Work on exposure suggests that many occupations include tasks that current systems can do, but the effects on jobs depend on adoption and on new tasks.
+
+## Teaching it in class
+
+Organise a panel in which students play an AI company leader, a labour economist, a regulator and a worker in a sector exposed to automation. Each states what evidence they would need to change their mind. Then ask the class to write three indicators that a government should monitor, such as adoption rates, wage changes and market concentration. The exercise turns anxiety into measurable questions.
+
+## Who should watch it and what to read next
+
+Recommended for anyone who works on technology policy, labour markets or growth. Read Acemoglu and Restrepo on automation and new tasks, Autor on why there are still so many jobs and a recent review of the evidence on generative AI at work.
+
+Pair it with Mountainhead and The YouTube Effect.
+
+## Questions to carry away
+
+1. Which claims in the film can be tested with data and which are beliefs?
+2. How should policy act when experts disagree about risk?
+3. Who captures the gains if productivity rises?
+
+## Verdict
+
+A thoughtful and humane overview that prefers questions to answers. It is not a substitute for the research, yet it is a strong prompt. Recommended as a conversation starter and as a way to see how experts frame uncertainty.
 
 
 

@@ -1,12 +1,20 @@
 ---
-title: "Projects & Ongoing Research"
+pagetitle: "Projects & Ongoing Research"
 ---
 
+```{=html}
+<header class="pf-hero rv"><span class="pf-kick">Projects &amp; ongoing research</span><h1 class="pf-h">Different projects. <em>Real evidence.</em></h1><p class="pf-lede">Institutional policy work, personal research manuscripts and past professional projects, kept apart so you can see what is <mark>live</mark>, what is in review and what is done.</p><div class="pf-ctas"><a class="pf-btn" href="#current">See current work <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="pf-btn ghost" href="#papers">Working papers</a></div></header>
+<div class="pf-carwrap rv"><button class="pf-cb-l" aria-label="Previous">&larr;</button><div class="pf-car"><a class="pf-cc k0" href="#dekonas"><div class="pf-ct"><span>Policy</span><b>Dec 2024</b></div><div class="pf-cb"><h4>National Economic Council</h4><p>Macro surveillance, nowcasting and briefings for senior leadership.</p><em>Ongoing</em></div></a><a class="pf-cc k1" href="#leaf"><div class="pf-ct"><span>Fellowship</span><b>LEAF</b></div><div class="pf-cb"><h4>Local Energy Action</h4><p>Fellowship on local energy policy and the transition, run by CELIOS.</p><em>Dec 2026 to Jan 2027</em></div></a><a class="pf-cc k2" href="#bread"><div class="pf-ct"><span>Training</span><b>PhD level</b></div><div class="pf-cb"><h4>Political economy</h4><p>BREAD, IGC and LSE virtual course on institutions and incentives.</p><em>Sep to Nov 2026</em></div></a><a class="pf-cc k3" href="#papers"><div class="pf-ct"><span>Research</span><b>3 strands</b></div><div class="pf-cb"><h4>Working papers</h4><p>Employment, trade vulnerability, and palm oil and industrial policy.</p><em>In preparation</em></div></a><a class="pf-cc k0" href="#lemhannas"><div class="pf-ct"><span>Past role</span><b>2023 to 24</b></div><div class="pf-cb"><h4>Lemhannas RI</h4><p>Palm oil, poverty and water resilience research.</p><em>Completed</em></div></a><a class="pf-cc k1" href="#ibc"><div class="pf-ct"><span>Past role</span><b>2024</b></div><div class="pf-cb"><h4>Indonesia Business Council</h4><p>Associate editor on two financial development policy papers.</p><em>Completed</em></div></a></div><button class="pf-cb-r" aria-label="Next">&rarr;</button></div>
+<section class="pf-dark"><div class="pf-in"><h2 class="pf-h2">Launch, rescue or <em>scale</em>: how the work is organised</h2><p>Three blocks, each with its own status and outputs.</p><div class="pf-dgrid"><div class="pf-dc"><span class="pf-n">01</span><h4>Applied policy work</h4><p>What I do day to day at the National Economic Council.</p></div><div class="pf-dc"><span class="pf-n">02</span><h4>Working papers</h4><p>Manuscripts and conference papers with their current status.</p></div><div class="pf-dc"><span class="pf-n">03</span><h4>Past professional projects</h4><p>BRIDS, Lemhannas RI and the IBC policy series.</p></div></div><a class="pf-btn" href="#past">Jump to past projects <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></section>
+<script>(function(){document.querySelectorAll('.pf-carwrap').forEach(function(w){var c=w.querySelector('.pf-car');w.querySelector('.pf-cb-l').onclick=function(){c.scrollBy({left:-320,behavior:'smooth'})};w.querySelector('.pf-cb-r').onclick=function(){c.scrollBy({left:320,behavior:'smooth'})};});})();</script>
+```
+
+::: {.pf .pf-p}
 My work combines applied economic analysis, policy research and independent academic projects. This page separates institutional work from personal research manuscripts and past professional projects.
 
-## Current applied policy work
+## Current applied policy work {#current}
 
-### Indonesia’s National Economic Council (Dekonas) — December 2024–present
+### Indonesia’s National Economic Council (Dekonas), December 2024–present {#dekonas}
 
 As an economic policy analyst, I contribute to evidence-based monitoring and analysis of Indonesia’s economic performance and its exposure to external developments.
 
@@ -19,21 +27,21 @@ As an economic policy analyst, I contribute to evidence-based monitoring and ana
 
 These descriptions summarise the scope of my work, not the contents of confidential documents or official policy positions.
 
-### Local energy action — December 2026–January 2027
+### Local energy action, December 2026–January 2027 {#leaf}
 
 I was selected for the Local Energy Action Fellowship (LEAF) organised by CELIOS. The programme is relevant to my interests in local energy policy, sustainable development and the economic dimensions of the energy transition. It is ongoing as of 28 December 2026.
 
-### Political economy training, September–November 2026
+### Political economy training, September–November 2026 {#bread}
 
 I completed the BREAD–IGC–LSE virtual PhD-level course on political economy, which complements the fellowship with a focus on institutions, incentives and policy implementation in developing economies.
 
-## Working papers and research manuscripts
+## Working papers and research manuscripts {#papers}
 
 ### Macroeconomics, consumption, investment and employment
 
 **Who hires when households spend? Consumption, investment and formal versus informal employment in Indonesia**
 
-2026 — Presented at IFLP–ICDSOS. Manuscript in preparation for journal submission.
+2026, presented at IFLP–ICDSOS. Manuscript in preparation for journal submission.
 
 This paper examines how household consumption and investment relate to employment, distinguishing formal and informal segments of Indonesia’s labour market. The study explores the implications of the composition of aggregate demand for employment outcomes.
 
@@ -45,7 +53,7 @@ This paper examines how household consumption and investment relate to employmen
 
 **Buried in Concrete: How Aggregation Hides Monetary Transmission to Indonesian Investment**
 
-2026 — Presented at the 10th ICEB. Publication status not confirmed.
+2026, presented at the 10th ICEB. Publication status not confirmed.
 
 The research considers whether an aggregate measure of investment obscures differences in the way monetary conditions affect its underlying components.
 
@@ -57,7 +65,7 @@ The research considers whether an aggregate measure of investment obscures diffe
 
 **Anchored but Adrift: Consumption, Investment, and the Growth of Indonesia’s Capital Market**
 
-2026 — Revised full paper accepted and presented at TCMBC. Proceedings publication pending confirmation.
+2026, revised full paper accepted and presented at TCMBC. Proceedings publication pending confirmation.
 
 The paper investigates how consumption and investment relate to Indonesia’s capital-market development within a broader macroeconomic framework.
 
@@ -71,7 +79,7 @@ The paper investigates how consumption and investment relate to Indonesia’s ca
 
 **Ketahanan Pangan dan Energi sebagai Amanat Pasal 33: Risiko Pemasok Tunggal dan Arah Pokok-Pokok Haluan Negara**
 
-2026 — Presented at KONAS; working manuscript.
+2026. Presented at KONAS. Working manuscript.
 
 The analysis considers concentrated food and energy import sources and their implications for national economic resilience and long-term development policy.
 
@@ -83,7 +91,7 @@ The analysis considers concentrated food and energy import sources and their imp
 
 **When a Strategic Partnership Has Yet to Become an Economic Force: Indonesia, South Korea, and the Vulnerabilities Behind Global Supply Chains**
 
-2026 — Research-based op-ed manuscript.
+2026, research-based op-ed manuscript.
 
 The study uses product-level trade data to assess import concentration and possible supplier diversification. It addresses the economic implications of supply-chain exposure in Indonesia–South Korea relations.
 
@@ -95,7 +103,7 @@ The study uses product-level trade data to assess import concentration and possi
 
 **Importing the Grid: Equipment Supply Security for Grid Integration in Indonesia and ASEAN**
 
-2026 — Abstract submitted to REGRID Integration Asia 2027; decision pending.
+2026. Abstract submitted to REGRID Integration Asia 2027, decision pending.
 
 The research explores supply-chain risks associated with equipment required to integrate regional electricity systems, with a focus on Indonesia and ASEAN.
 
@@ -121,7 +129,7 @@ The study examines the ageing structure of oil palm plantations and the challeng
 
 **Does the Earmark Bind? Statutory Purpose and Actual Allocation of Indonesia’s Palm Oil Levy**
 
-2026 — Presented at the 7th CSS. Publication status not confirmed.
+2026, presented at the 7th CSS. Publication status not confirmed.
 
 The paper looks at how the palm oil levy is allocated relative to its statutory objectives and the policy trade-offs associated with prioritising different uses of the funds.
 
@@ -133,7 +141,7 @@ The paper looks at how the palm oil levy is allocated relative to its statutory 
 
 **The Mandate Takes Twice: Fiscal and Physical Claims of Indonesia’s Palm Oil Blending Programme**
 
-2026 — Working manuscript.
+2026, working manuscript.
 
 The paper examines the fiscal and commodity-balance implications of Indonesia’s biodiesel blending programme, including trade-offs for food security and smallholder replanting.
 
@@ -143,9 +151,9 @@ The paper examines the fiscal and commodity-balance implications of Indonesia’
 **Policy implication.** Publish a monthly national supply and utilisation balance with fuel as a separate line, report the feedstock needed for each blending rate as a share of domestic availability, make each increase conditional on a published minimum non-fuel supply, and ring-fence a share of the levy for replanting.
 :::
 
-## Past professional projects
+## Past professional projects {#past}
 
-### BRI Danareksa (BRIDS) — November 2023–November 2024
+### BRI Danareksa (BRIDS), November 2023–November 2024
 
 **Sectoral Analysis of Four Key Agribusiness Sectors**
 
@@ -159,7 +167,7 @@ Developed a CPO credit-scoring learning module and assessment materials in colla
 
 Contributed to a banking feasibility study and territorial analysis of IKN, including regional economic trends, urbanisation, infrastructure, opportunities and risks, and consumer perspectives on the new capital.
 
-### Lembaga Ketahanan Nasional Republik Indonesia (Lemhannas RI) — November 2023–November 2024
+### Lembaga Ketahanan Nasional Republik Indonesia (Lemhannas RI), November 2023–November 2024 {#lemhannas}
 
 **Research on extreme poverty and national resilience.** Contributed to the research and collaborative authorship of *Melawan Kemiskinan Ekstrem: Menuju Titik Nol* with SIGMAPHI Research Centre.
 
@@ -171,7 +179,7 @@ Contributed to a banking feasibility study and territorial analysis of IKN, incl
 
 **Jewellery industry research.** Translated research findings on the Indonesian and ASEAN jewellery industry in 2023.
 
-### Indonesia Business Council (IBC) — May–November 2024
+### Indonesia Business Council (IBC), May–November 2024 {#ibc}
 
 As an associate editor, I supported peer review and assessment of policy-research manuscripts for the Financial Development Studies initial report series, including:
 
@@ -202,3 +210,8 @@ These were editorial contributions, rather than publications claimed as my own a
 Manuscript statuses reflect the latest information available to me as of 28 December 2026. A presented or submitted paper is not treated as a published article unless a publication record is available.
 
 See [Research & Publications](research.qmd) for my published research and [Presentations](presentations.qmd) for the conference record.
+
+```{=html}
+<section class="pf-cta rv"><h3>Working on something that needs <em>evidence</em>? <em>Let us talk.</em></h3><a class="pf-btn dk" href="contact.html">Get in touch <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></section>
+```
+:::

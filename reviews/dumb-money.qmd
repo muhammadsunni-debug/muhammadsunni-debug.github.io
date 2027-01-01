@@ -3,7 +3,7 @@ title: "Dumb Money"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f01.webp" alt="Dumb Money"></div><div><span class="rv-kick">Film review. Directed by Craig Gillespie, 2023</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f01.webp" alt="Dumb Money"></div><div><span class="rv-kick">Featured review. Directed by Craig Gillespie, 2023</span></div></div>
 ```
 
 | | |
@@ -13,35 +13,73 @@ title: "Dumb Money"
 | **Year** | 2023 |
 | **Economic theme** | Behavioural finance |
 
+## Why it deserves your attention
+
+Few films explain a market episode while it is still fresh in memory. Dumb Money retells the GameStop squeeze of January 2021 as a human story, yet it also contains almost every idea in a behavioural finance course. It shows retail investors, leverage, short selling, margin calls and broker plumbing in one sequence that students can follow without a textbook.
+
 ## Angle of this review
 
-Thematic and social. The review looks at the economic idea behind the story, not at film craft alone.
+Behavioural finance and market microstructure. The review treats the film as a case study and checks each dramatic beat against what economists know about limits to arbitrage, noise traders and the mechanics of clearing.
 
-## Synopsis
+## The story in brief
 
-The GameStop saga as a lesson in retail investors, short selling and market sentiment.
+Keith Gill, a small investor who posts online as Roaring Kitty, builds a large position in GameStop because he believes the company is undervalued. Reddit users on r/WallStreetBets follow him, buy shares and call options, and push the price sharply higher. Hedge funds that had sold the stock short face heavy losses. Then the trading app Robinhood restricts purchases and the story turns from a market contest into a political one.
 
-## Theme and message
+## How the film is built
 
-The central theme is behavioural finance. The GameStop saga as a lesson in retail investors, short selling and market sentiment.
+Director Craig Gillespie intercuts several households, a hedge fund office, a trading app and a Washington hearing. The approach follows the book The Antisocial Network by Ben Mezrich. Social media posts appear on screen as part of the narrative, which keeps the pace brisk. The structure is a rise, a collapse of trust and a public reckoning, so the economics arrive as plot rather than as lecture.
 
-## Characters and performance
+## Background and context
 
-The characters carry the economic argument. Watch how their incentives and constraints explain what they do.
+By the start of 2021 interest rates were near zero, many people were at home during the pandemic and commission free trading apps had attracted millions of new customers. GameStop was a struggling video game retailer that several funds had bet against. Short interest was widely reported to exceed the number of shares available to trade, which is possible because the same share can be lent more than once. The price rose from under USD 20 early in January to an intraday high close to USD 480 on 28 January, and the reversal after the broker restrictions was almost as fast. Melvin Capital, one of the funds on the wrong side, received new capital from two large firms and later closed.
 
-## Craft
+## Key ideas to know
 
-Notice how the cinematography, editing and music set the pace of the story. Good craft makes the economics easier to follow, but it can also hide simplifications.
+Short selling means borrowing shares, selling them and hoping to buy them back cheaper. A short squeeze happens when rising prices force short sellers to buy, which pushes prices up further. Short interest is the share of the float sold short. Limits to arbitrage, a term from Shleifer and Vishny, explains why mispricing can persist. A gamma squeeze links options dealers hedging to the underlying price. Payment for order flow describes how brokers earn revenue from routing client orders.
 
-## Strengths and weaknesses
+## Why it still matters today
 
-**Strength.** It turns an economic idea into a story that people remember and discuss.
+Retail participation in markets has grown across many countries, and social media now coordinates trading in a way that regulators did not plan for. The episode changed debates about brokerage rules, settlement cycles and disclosure of short positions. It also gave economists a clean natural experiment on whether small investors can move prices of a single stock for weeks.
 
-**Limitation.** Dramatisation simplifies and compresses events. Check the facts and the data before drawing conclusions.
+## Using it in economic analysis
 
-## Recommendation
+Use the film to teach how prices form when order flow is lopsided. It helps to separate fundamentals from flows. A student can ask whether the price path reflects information about the company or the mechanical need of short sellers to close positions. The film also invites questions about market design, such as circuit breakers and collateral rules.
 
-Worth watching for its take on behavioural finance. Afterwards, look up the real data and the critics of the film's account.
+## A worked case
+
+A short seller who sells one share at USD 20 has a gain limited to USD 20 if the company fails, but the loss has no ceiling. If the price rises to USD 320 the seller must buy back at a loss of USD 300, which is fifteen times the original proceeds. That asymmetry explains why a lender's recall or a margin call can force buying at the worst moment and why short positions above 100 percent of the float are fragile.
+
+## A project you could run on Indonesian data
+
+Construct a dataset of Indonesian retail investor growth, using the number of investor accounts reported by the securities depository and daily trading data from the stock exchange. Test whether weeks of unusually high retail turnover predict volatility in small-cap stocks, and compare the effect around the auto-rejection price limits that the exchange applies. The result would show how market design shapes a retail boom in Indonesia.
+
+## A critical assessment
+
+The film is sympathetic to the small investors and turns the hedge funds into villains, which is dramatic and partial. It compresses the timeline, merges characters and cannot show the complexity of clearing house collateral. Economists would also note that many retail buyers lost money after the peak, a fact that a feel-good arc underplays. Treat the film as a narrative, not as evidence.
+
+## What research since then has shown
+
+Later analysis by regulators and academics found that the squeeze combined short interest that was very high relative to the float with a surge of call option buying. A staff report by the United States Securities and Exchange Commission in 2021 did not find evidence of coordinated manipulation, and it pointed to clearing deposit requirements as the reason brokers restricted trading. Studies since then debate whether retail traders improve or degrade price discovery.
+
+## Teaching it in class
+
+In a seminar, stop the film after the first hearing scene and ask three questions. First, what information did the small investors have that the funds did not, if any. Second, which parts of the price move were driven by fundamentals and which by forced buying. Third, who should bear the cost of a broker's liquidity shortage, the client or the market infrastructure. Students can then download daily prices and volumes for the stock and plot them beside the short interest reported by exchanges. The exercise shows how a narrative, a chart and a legal rule can tell three different versions of the same week.
+
+## Who should watch it and what to read next
+
+Watch it with students of finance, policy staff who work on capital markets and anyone curious about how trading apps work. Follow it with Ben Mezrich's book, the Shleifer and Vishny paper on limits to arbitrage and Owen Lamont's work on short sellers and firms.
+
+Pair it with the reviews of BlackBerry and Air for a set on corporate strategy and market power.
+
+## Questions to carry away
+
+1. Who bears the cost when a short position is forced to close at a high price?
+2. Should a broker be allowed to restrict buying during extreme volatility?
+3. Does the film show investors acting irrationally or responding to incentives?
+
+## Verdict
+
+A lively and well paced introduction to market mechanics that rewards a second, more sceptical viewing. Its weakness is a tidy moral frame, but its strength is that it makes clearing, leverage and sentiment visible. Recommended as a starting point for discussion, followed by the data and the regulatory reports.
 
 
 

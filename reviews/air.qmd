@@ -3,7 +3,7 @@ title: "Air"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f03.webp" alt="Air"></div><div><span class="rv-kick">Film review. Directed by Ben Affleck, 2023</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f03.webp" alt="Air"></div><div><span class="rv-kick">Featured review. Directed by Ben Affleck, 2023</span></div></div>
 ```
 
 | | |
@@ -13,35 +13,73 @@ title: "Air"
 | **Year** | 2023 |
 | **Economic theme** | Brand economics |
 
+## Why it deserves your attention
+
+Air is a film about a negotiation, and that is its strength. A shoe company far behind its rivals tries to sign a rookie basketball player on terms that no one has offered before. Everything that happens is bargaining power, information and credible commitment, which makes it unusually useful for economists.
+
 ## Angle of this review
 
-Thematic and social. The review looks at the economic idea behind the story, not at film craft alone.
+Brand economics and bargaining. The review reads the film through bargaining theory, value capture and the structure of global production.
 
-## Synopsis
+## The story in brief
 
-The Nike and Michael Jordan deal as a case of value capture and bargaining power.
+In 1984 the basketball division at Nike is small and struggling. Sonny Vaccaro, a talent scout, persuades the leadership to spend the whole budget on one player, Michael Jordan, and to design a product around him. He then has to convince the player's family and agent that a deal with Nike is better than an offer from Adidas or Converse, and the film ends with a contract that gives the athlete a share of the revenue.
 
-## Theme and message
+## How the film is built
 
-The central theme is brand economics. The Nike and Michael Jordan deal as a case of value capture and bargaining power.
+Ben Affleck directs a tight, dialogue driven film with a cast that includes Matt Damon, Viola Davis and Affleck himself as Phil Knight. The period details and soundtrack carry the mid eighties setting. Scenes are mostly rooms with a few people, so the tension comes from offers, counteroffers and the silences between them.
 
-## Characters and performance
+## Background and context
 
-The characters carry the economic argument. Watch how their incentives and constraints explain what they do.
+In the early 1980s the basketball shoe market was led by other brands and the company in the story was known mainly for running shoes. The drama is set in 1984 around the recruitment of a rookie who had not yet played a professional game. The NBA's rules about uniform colours and the fines that followed became part of the marketing story. Widely cited accounts report that the first year of sales was many times the forecast, and that the brand grew into a billion dollar business. The film draws on interviews and public accounts, so specific conversations are dramatised and some details are contested.
 
-## Craft
+## Key ideas to know
 
-Notice how the cinematography, editing and music set the pace of the story. Good craft makes the economics easier to follow, but it can also hide simplifications.
+Bargaining power depends on outside options, patience and information. The Nash bargaining solution and the Rubinstein model describe how surplus is divided. A revenue share aligns incentives compared with a fixed fee. Brand equity is the extra willingness to pay that a name creates. The smile curve, a term used in supply chain analysis, shows that design and branding capture more value than assembly.
 
-## Strengths and weaknesses
+## Why it still matters today
 
-**Strength.** It turns an economic idea into a story that people remember and discuss.
+Athlete endorsements, creator partnerships and licensing deals are now routine, and the structure pioneered in this story is common. The film also reminds readers that most of the physical work of making a sneaker is done in low cost economies while most of the profit sits with the brand owner, which is a central theme in trade and development.
 
-**Limitation.** Dramatisation simplifies and compresses events. Check the facts and the data before drawing conclusions.
+## Using it in economic analysis
 
-## Recommendation
+Use the film to teach how a party with weaker finances can still win through commitment and creative terms. It is also a good case on incentive design, because a revenue share turns the athlete into a partner who benefits from the success of the product.
 
-Worth watching for its take on brand economics. Afterwards, look up the real data and the critics of the film's account.
+## A worked case
+
+Suppose a shoe sells 1 million pairs at a wholesale price of USD 40. A royalty of 5 percent, used here only as an illustration, would pay USD 2 million. If a flop sells 100,000 pairs the payment falls to USD 200,000. The athlete shares the downside and the upside, and the firm pays little when the product fails. Widely cited accounts say the real line earned far more than planned in its first year.
+
+## A project you could run on Indonesian data
+
+Indonesia is a major footwear producer for global brands. Use trade data for footwear exports and compare the unit value of Indonesian exports with retail prices in destination markets. Estimate how much of the final price is earned in production and how much in design and branding, and discuss what upgrading policies could change the split.
+
+## A critical assessment
+
+The film dramatises a real story and takes liberties with dialogue, with the roles of individuals and with the weight given to different participants. The central figures are treated with affection, so tension and conflict are softened. It also says little about the labour conditions in the supply chain, which is an obvious omission for an economist.
+
+## What research since then has shown
+
+Studies of athlete endorsement and brand value show large returns for a few stars and weak effects for most, which suggests that the winner take all pattern in the film is typical. Research on global value chains continues to find that branding and design capture a large share of the price, while low wage assembly earns a small fraction.
+
+## Teaching it in class
+
+Ask students to reconstruct the bargaining game. What were the outside options for each side, which terms were unusual and why did the athlete's mother matter to the decision. Then ask them to price the deal, using assumptions about unit sales, margins and royalties, and test how the split changes if the forecast is halved. Finally, discuss what the story leaves out, including factory workers in the supply chain and the role of marketing in creating demand. The exercise turns a feel good story into a quantitative case.
+
+## Who should watch it and what to read next
+
+Recommended for students of microeconomics, marketing and trade. Read about Nash bargaining, the smile curve and a case study of Nike's supply chain to extend the film.
+
+Pair it with BlackBerry and Tetris for a set on strategy and contracts.
+
+## Questions to carry away
+
+1. Why did a revenue share matter more than a higher fixed fee?
+2. Where does the value of a sneaker come from?
+3. Who is missing from the story of the product?
+
+## Verdict
+
+A crisp negotiation drama that makes bargaining theory feel human. It skips the supply chain and smooths the conflict, yet as a teaching case it is excellent. Recommended.
 
 
 

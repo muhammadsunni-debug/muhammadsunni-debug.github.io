@@ -3,7 +3,7 @@ title: "Tetris"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f04.webp" alt="Tetris"></div><div><span class="rv-kick">Film review. Directed by Jon S. Baird, 2023</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f04.webp" alt="Tetris"></div><div><span class="rv-kick">Featured review. Directed by Jon S. Baird, 2023</span></div></div>
 ```
 
 | | |
@@ -13,35 +13,73 @@ title: "Tetris"
 | **Year** | 2023 |
 | **Economic theme** | Property rights |
 
+## Why it deserves your attention
+
+Tetris looks like a story about a game, and turns out to be a story about who owns an idea. Rights to a globally beloved puzzle are sold by people who did not own them, to buyers who did not know, across an Iron Curtain. The result is a thriller about property rights and transaction costs.
+
 ## Angle of this review
 
-Thematic and social. The review looks at the economic idea behind the story, not at film craft alone.
+Property rights and contracts. The review uses the film to explain why unclear ownership raises costs and how licensing shapes cross border business.
 
-## Synopsis
+## The story in brief
 
-How licensing rights, contracts and politics shape cross-border business.
+Henk Rogers, a game designer, discovers Tetris at a trade fair in 1988 and tries to secure the rights for handheld consoles. He finds that several Western companies claim licences of uncertain scope, while the true rights sit with a Soviet state body. He travels to Moscow, meets the inventor Alexey Pajitnov and negotiates with officials while a media tycoon and another dealmaker compete for the same rights.
 
-## Theme and message
+## How the film is built
 
-The central theme is property rights. How licensing rights, contracts and politics shape cross-border business.
+Director Jon S. Baird mixes period thriller style with eight bit graphics that appear on screen as transitions. Taron Egerton plays Rogers as an optimist moving through a hostile system. The film adds invented set pieces such as chases to heighten tension, which is a reminder that the film is a dramatisation of a real dispute.
 
-## Characters and performance
+## Background and context
 
-The characters carry the economic argument. Watch how their incentives and constraints explain what they do.
+The puzzle was created in Moscow in the mid 1980s and spread through copies on computers before any commercial deal existed. A state body that handled software exports sought to control the rights in 1989, and several Western companies had signed deals with people who did not hold the full rights. Nintendo's decision to bundle the game with its handheld console changed the scale of sales. The inventor received no royalties for years and only later became a partner in the company that manages the brand. Total sales across platforms are usually put in the hundreds of millions of units, although exact figures differ by source.
 
-## Craft
+## Key ideas to know
 
-Notice how the cinematography, editing and music set the pace of the story. Good craft makes the economics easier to follow, but it can also hide simplifications.
+Property rights define who can use, sell and exclude others from an asset. Transaction costs, in the work of Ronald Coase, are the costs of finding, negotiating and enforcing agreements. The anticommons, a term from Michael Heller, describes how too many owners with veto rights can block use. Licensing is the sale of limited rights, such as for computers or for handheld devices. Intellectual property law defines the scope of those rights.
 
-## Strengths and weaknesses
+## Why it still matters today
 
-**Strength.** It turns an economic idea into a story that people remember and discuss.
+Digital goods raise the same issues. Music catalogues, software libraries, open source code and training data all depend on clear rights. The film also shows how a state owned enterprise dealt with foreign buyers as the Soviet economy opened, which is a useful picture of an economy in transition.
 
-**Limitation.** Dramatisation simplifies and compresses events. Check the facts and the data before drawing conclusions.
+## Using it in economic analysis
 
-## Recommendation
+Use the film in a class on law and economics. Ask who held which rights, which were ambiguous and how the ambiguity created the opportunity for dealmakers. It also works as a negotiation case, because Rogers wins through preparation and trust rather than pressure.
 
-Worth watching for its take on property rights. Afterwards, look up the real data and the critics of the film's account.
+## A worked case
+
+If four parties each need to agree on the rights to a product, there are six possible pairwise negotiations. With six parties there are fifteen. The cost of reaching a deal rises faster than the number of parties, and any one holder can block the whole agreement. Clear assignment of rights to one party reduces the number of deals to one, which is why the eventual consolidation made the product easy to distribute.
+
+## A project you could run on Indonesian data
+
+Use balance of payments data on charges for the use of intellectual property to compare Indonesia's payments and receipts with neighbouring economies. Add information on software and game revenue, and discuss how the 2014 copyright law and enforcement affect the development of a local creative sector.
+
+## A critical assessment
+
+The film is not a documentary. It invents action scenes and compresses negotiations, and it gives little space to the Soviet officials as people. It also treats the inventor mostly as a symbol. Readers who want accuracy should consult the accounts of the dispute by journalists and the later history of the company formed by Rogers and Pajitnov.
+
+## What research since then has shown
+
+Research on intellectual property has moved toward weighing incentives for creators against the costs of fragmented ownership. Empirical studies of patent thickets and music licensing suggest that complex rights slow down new products, which supports the anticommons argument that the film dramatises.
+
+## Teaching it in class
+
+Give students a one page summary of the different rights claimed in the film and ask them to draw a map of who needed to sign what. Then ask how they would redesign the process to lower transaction costs, for example through a single licensing body or a standard contract. Compare this with how music and software are licensed today. The exercise teaches the logic of rights allocation and shows why clarity at the start saves large costs later.
+
+## Who should watch it and what to read next
+
+Recommended for students of law and economics, trade and creative industries. Read Coase on the nature of the firm and social cost, and Heller on the anticommons.
+
+Pair it with Air and BlackBerry.
+
+## Questions to carry away
+
+1. Who really owned the rights and how could anyone know?
+2. What does the film show about trust in bargaining?
+3. How should a country design rules for licensing creative work?
+
+## Verdict
+
+A brisk and stylish dramatisation that explains why clear property rights matter. Some of the thrills are invented, yet the core lesson about transaction costs is sound. Recommended.
 
 
 

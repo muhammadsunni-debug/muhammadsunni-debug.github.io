@@ -1,14 +1,23 @@
 ---
-title: "Policy Writing & Commentary"
+pagetitle: "Policy Writing & Commentary"
 ---
 
+```{=html}
+<header class="pf-hero rv"><span class="pf-kick">Policy writing &amp; commentary</span><h1 class="pf-h">Writing that <em>travels</em> beyond the journal.</h1><p class="pf-lede">Research-informed commentary on economic policy, trade resilience and industrial development, written for <mark>policymakers and the public</mark>.</p><div class="pf-ctas"><a class="pf-btn" href="#hak">Start with the prize articles <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></header>
+<h2 class="pf-h2 rv">Award-winning <em>articles</em></h2>
+<div class="pf-bento rv"><a class="pf-bc" href="#hak"><div class="pf-bt k0"><span class="pf-tag">First prize</span><span class="pf-tag">Dec 2026</span><b>66.53</b></div><div class="pf-bb"><h4>Hak Yang Terputus</h4><p>Digital divide and human rights in 38 provinces. Average readiness score shown.</p><i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></div></a><a class="pf-bc" href="#sawit"><div class="pf-bt k1"><span class="pf-tag">First prize</span><span class="pf-tag">Nov 2026</span><b>2.3%</b></div><div class="pf-bb"><h4>Ketika Sawit Menua</h4><p>Palm output growth, 2019 to 2023, and what it means for forest recovery.</p><i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></div></a></div>
+<h2 class="pf-h2 rv">All pieces, <em>at a glance</em></h2>
+<div class="pf-rows"><a class="pf-row rv" href="#hak"><b>Hak Yang Terputus</b><span>KORPRI Human Rights Day article competition, first prize</span><i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="pf-row rv" href="#sawit"><b>Ketika Sawit Menua, Mengapa Hutan yang Terancam?</b><span>KIFC article contest, first prize</span><i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="pf-row rv" href="#food"><b>Indonesia's Food and Energy Security</b><span>Op-ed pitch to SEA Daily, December 2026</span><i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="pf-row rv" href="#korea"><b>Indonesia, South Korea and supply-chain vulnerabilities</b><span>Research-based op-ed manuscript, 2026</span><i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="pf-row rv" href="#other"><b>Other submitted writing</b><span>Halal MSME digital gap, air pollution and drug policy</span><i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
+```
+
+::: {.pf .pf-w}
 Beyond academic publications, I write research-informed commentary on economic policy, trade resilience, industrial development and wider public-policy questions. My aim is to communicate analytical findings and policy trade-offs in a form accessible to policymakers and the public.
 
-## Award-winning articles
+## Award-winning articles {#awards}
 
-### Hak Yang Terputus: Kesenjangan Digital dan Pemenuhan Hak Asasi Manusia di Indonesia
+### Hak Yang Terputus: Kesenjangan Digital dan Pemenuhan Hak Asasi Manusia di Indonesia {#hak}
 
-**First Prize, KORPRI Human Rights Day Article Competition 2026 — December 2026.**
+**First Prize, KORPRI Human Rights Day Article Competition 2026, December 2026.**
 
 The article considers the digital divide not only as an economic or technological challenge but also as a barrier to the effective exercise of rights. It explores the implications of unequal digital access for participation and access to services.
 
@@ -18,9 +27,9 @@ The article considers the digital divide not only as an economic or technologica
 **Policy implication.** Five groups of human-rights-based recommendations: connectivity and infrastructure, digital financial inclusion, digital literacy and adoption, participation in the digital economy, and guaranteed offline public services, with every province keeping a minimum service standard.
 :::
 
-### Ketika Sawit Menua, Mengapa Hutan yang Terancam? Mengubah Arah Pemulihan Pascakebakaran
+### Ketika Sawit Menua, Mengapa Hutan yang Terancam? Mengubah Arah Pemulihan Pascakebakaran {#sawit}
 
-**First Prize, Korea-Indonesia Forest Cooperation Center (KIFC) Article Contest 2026 — November 2026.**
+**First Prize, Korea-Indonesia Forest Cooperation Center (KIFC) Article Contest 2026, November 2026.**
 
 This article explores the interaction between ageing oil palm plantations, productivity improvements, land-use pressures and the need to align post-fire forest recovery with agricultural renewal.
 
@@ -34,7 +43,7 @@ This article explores the interaction between ageing oil palm plantations, produ
 
 These are selected manuscripts and pitches, rather than confirmed publications.
 
-### Indonesia’s Food and Energy Security: Towards Greater Reliability or Greater Uncertainty?
+### Indonesia’s Food and Energy Security: Towards Greater Reliability or Greater Uncertainty? {#food}
 
 Op-ed pitch submitted to SEA Daily, December 2026.
 
@@ -46,7 +55,7 @@ The article discusses how dependence on concentrated import suppliers may affect
 **Policy implication.** Diversification is necessary but not sufficient. It should be combined with higher domestic productivity, fiscal preparedness, efficient distribution and deeper ASEAN supply cooperation.
 :::
 
-### When a Strategic Partnership Has Yet to Become an Economic Force: Indonesia, South Korea, and the Vulnerabilities Behind Global Supply Chains
+### When a Strategic Partnership Has Yet to Become an Economic Force: Indonesia, South Korea, and the Vulnerabilities Behind Global Supply Chains {#korea}
 
 Research-based op-ed manuscript, 2026.
 
@@ -58,7 +67,7 @@ A product-level perspective on trade concentration and supplier diversification 
 **Policy implication.** Sequence the agenda: use the bilateral trade agreement for vulnerable products with a credible partner, focus battery cooperation on cathode materials with offtake commitments, diversify electronics and solar sourcing, and monitor concentration jointly.
 :::
 
-## Other submitted policy and public-interest writing
+## Other submitted policy and public-interest writing {#other}
 
 - **Kesenjangan Digital UMKM Halal: Analisis Kesiapan Provinsi dan Implikasinya terhadap Strategi Penetrasi Pasar.** Submitted to LKTI IOU in 2026. Examines provincial digital readiness and opportunities for halal MSMEs. **Findings:** a vulnerability index for 34 provinces ranks Papua as most vulnerable (0.567) and Gorontalo (0.261) and Bali (0.284) as least, while 78 per cent of Islamic boarding schools (pesantren) are in Java without matching digital readiness. **Implication:** combine regional priorities with pesantren readiness checks, halal certification support and marketplace partnerships, and pilot before scaling.
 - **Industrialisasi dan Ongkos Udara Kotor.** Submitted to an air-pollution opinion-writing competition in 2026. Considers the trade-offs between industrialisation and environmental costs. **Findings:** studies cited show that cleaner air raises manufacturing productivity and that heavy pollution cuts worker efficiency, a cost that firms do not book. **Implication:** measure productivity losses from pollution, target emission sources with cross-jurisdiction enforcement, and protect workers now through air monitoring and ventilation.
@@ -76,3 +85,8 @@ Selection and publication status for these submissions remains unconfirmed as of
 - Formal and informal employment, household consumption and inclusive development.
 
 The views expressed in my personal writing are my own and do not necessarily reflect those of my employer or any other affiliated institution.
+
+```{=html}
+<section class="pf-cta rv"><h3>Want to discuss a <em>policy question</em>? <em>Write to me.</em></h3><a class="pf-btn dk" href="contact.html">Get in touch <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></section>
+```
+:::

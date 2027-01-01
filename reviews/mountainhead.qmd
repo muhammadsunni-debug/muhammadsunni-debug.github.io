@@ -3,7 +3,7 @@ title: "Mountainhead"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f05.webp" alt="Mountainhead"></div><div><span class="rv-kick">Film review. Directed by Jesse Armstrong, 2025</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f05.webp" alt="Mountainhead"></div><div><span class="rv-kick">Featured review. Directed by Jesse Armstrong, 2025</span></div></div>
 ```
 
 | | |
@@ -13,35 +13,73 @@ title: "Mountainhead"
 | **Year** | 2025 |
 | **Economic theme** | Platform power |
 
+## Why it deserves your attention
+
+Mountainhead is a satire, and a sharp one. Four very rich men discuss how to respond while AI generated videos push the world into chaos. It is worth watching for economists because it dramatises questions that policy makers discuss in a dry form, about concentrated private power, platform externalities and the speed of regulation.
+
 ## Angle of this review
 
-Thematic and social. The review looks at the economic idea behind the story, not at film craft alone.
+Political economy of platforms. The review uses the film as a prompt to discuss externalities, concentration and the governance of technology.
 
-## Synopsis
+## The story in brief
 
-A satire that opens questions about concentrated wealth and privately controlled platforms.
+Three friends and their mentor gather at a luxurious mountain retreat. One of them runs a social platform whose tools make realistic fake videos easy to produce. Another has built an AI system meant to detect such fakes. As violence spreads across the world, they argue about responsibility, profit and whether they should use the moment to seize control.
 
-## Theme and message
+## How the film is built
 
-The central theme is platform power. A satire that opens questions about concentrated wealth and privately controlled platforms.
+Jesse Armstrong, creator of the series Succession, wrote and directed the film for HBO, with Steve Carell, Jason Schwartzman, Cory Michael Smith and Ramy Youssef. It takes place almost entirely in one house and leans on dialogue, so it feels like a stage play. The tone is comic with a darker turn, and the news on their phones provides the outside world.
 
-## Characters and performance
+## Background and context
 
-The characters carry the economic argument. Watch how their incentives and constraints explain what they do.
+The film was released on HBO in May 2025, with a running time of about 109 minutes, and was described by its writer as inspired by reading about the crypto industry and by listening to technology podcasts. The platform in the story is fictional, as is the detection tool, but both echo real debates about synthetic media. The film is set in a single weekend, which gives it the claustrophobic feeling of a stage play. Critics compared it with the author's earlier series about a media dynasty, while noting that the conflicts here are about the control of information.
 
-## Craft
+## Key ideas to know
 
-Notice how the cinematography, editing and music set the pace of the story. Good craft makes the economics easier to follow, but it can also hide simplifications.
+An externality is a cost imposed on people who are not part of a transaction, such as the damage caused by misinformation. A Pigouvian tax makes the producer pay for it. Platform markets have network effects and tend toward concentration. Moral hazard arises when the decision maker does not bear the consequences. Regulatory lag describes the time it takes for rules to follow technology.
 
-## Strengths and weaknesses
+## Why it still matters today
 
-**Strength.** It turns an economic idea into a story that people remember and discuss.
+The subject is current. Debates about deepfakes, content moderation, data centres and the concentration of computing power all involve the themes of the film. It works as a reminder that private decisions at a few firms can have public consequences.
 
-**Limitation.** Dramatisation simplifies and compresses events. Check the facts and the data before drawing conclusions.
+## Using it in economic analysis
 
-## Recommendation
+Use the film to start a seminar on platform regulation. Ask which of the characters' incentives lead to harm, what rules could change them and who should enforce them. It also helps to discuss how wealth can translate into political influence and why economists care about market power beyond prices.
 
-Worth watching for its take on platform power. Afterwards, look up the real data and the critics of the film's account.
+## A worked case
+
+Suppose a platform earns USD 0.02 for each view of a piece of viral content, while the social cost of misleading content is USD 0.05 per view. The platform's private profit is positive and the social result is negative by USD 0.03. Only a charge of at least the harm, or a rule that changes the content, aligns the two. These figures are hypothetical and are used to show the logic.
+
+## A project you could run on Indonesian data
+
+Indonesia has a large online population and has adopted a personal data protection law. Build an indicator of platform concentration in digital advertising and social media use, and compare it with reported cases of misinformation around elections. Discuss which institutions could monitor platform risk and how fast they can act.
+
+## A critical assessment
+
+The characters are caricatures, so the film is better at mood than at analysis. It does not offer much on the technical side of detection, and it does not show the perspective of the people affected. A satire can exaggerate to make a point, but the result is not evidence about how technology executives behave.
+
+## What research since then has shown
+
+Academic work on AI and power has argued that the direction of technology is a choice shaped by those who control it, a point made by Daron Acemoglu and Simon Johnson. Others argue that markets and competition discipline firms more than the film suggests. The evidence on how much deepfakes change beliefs is still mixed.
+
+## Teaching it in class
+
+Use the film's central question as a debate motion, such as whether a private firm should be allowed to decide what counts as true online. One side argues for voluntary standards and market discipline, the other for binding regulation and public oversight. Students should find real examples, such as transparency rules and content labelling, and discuss their costs and who enforces them. The exercise connects the satire to the practical design of institutions.
+
+## Who should watch it and what to read next
+
+Recommended for policy staff, students of political economy and anyone following AI governance. Read Acemoglu and Johnson on technology and power, and Rochet and Tirole on two sided markets.
+
+Pair it with The YouTube Effect and The AI Doc.
+
+## Questions to carry away
+
+1. Which incentives in the film lead to harm?
+2. What rules could change the characters' decisions?
+3. Is concentrated private power a market failure or a political one?
+
+## Verdict
+
+Sharp, funny and unsettling. It is a satire rather than an analysis, so use it as a provocation and not as a source. Recommended for discussion.
 
 
 

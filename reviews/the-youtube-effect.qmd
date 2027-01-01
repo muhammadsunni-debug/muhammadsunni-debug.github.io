@@ -3,7 +3,7 @@ title: "The YouTube Effect"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f08.webp" alt="The YouTube Effect"></div><div><span class="rv-kick">Film review. Directed by Alex Winter, 2022</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f08.webp" alt="The YouTube Effect"></div><div><span class="rv-kick">Featured review. Directed by Alex Winter, 2022</span></div></div>
 ```
 
 | | |
@@ -13,35 +13,73 @@ title: "The YouTube Effect"
 | **Year** | 2022 |
 | **Economic theme** | Digital platforms |
 
+## Why it deserves your attention
+
+The YouTube Effect asks whether a recommendation engine can change what a society believes. It is a documentary about a platform used by billions, told through former insiders, creators and researchers, and it is useful to economists because it treats attention as a resource that firms compete to capture.
+
 ## Angle of this review
 
-Thematic and social. The review looks at the economic idea behind the story, not at film craft alone.
+Digital platforms and the attention economy. The review connects the film to two sided markets, advertising incentives and the evidence on algorithmic influence.
 
-## Synopsis
+## The story in brief
 
-How a platform reshaped information, creator incentives and market concentration.
+Director Alex Winter traces the history of the video platform from a small startup to one of the most powerful media companies in the world. He shows how a system that recommends the next video to keep people watching changed what creators make, how political and conspiracy content spread and how the company responded to criticism. The film includes interviews with people who worked on the product, with researchers and with creators.
 
-## Theme and message
+## How the film is built
 
-The central theme is digital platforms. How a platform reshaped information, creator incentives and market concentration.
+The film mixes archive clips, interviews and screen recordings. It moves from the optimism of the early years to the disputes over moderation, advertisers and public harm. The structure is chronological with thematic detours, so the economics appear as cause and effect rather than as a separate argument.
 
-## Characters and performance
+## Background and context
 
-The characters carry the economic argument. Watch how their incentives and constraints explain what they do.
+The platform was founded in 2005, bought by a large search company the following year and built an advertising business that made it a central part of online culture. Over time the company introduced a partner programme to share revenue with creators and changed its recommendation system several times. The film was released in 2022 when regulators in several countries were considering rules for large platforms. It reflects the debates of that moment and does not cover later changes such as short video formats.
 
-## Craft
+## Key ideas to know
 
-Notice how the cinematography, editing and music set the pace of the story. Good craft makes the economics easier to follow, but it can also hide simplifications.
+A two sided market connects two groups, here viewers and advertisers, and the platform sets prices on one side to attract the other. Engagement optimisation means the system is trained to increase watch time. Attention is scarce, so platforms compete for it. Content moderation has costs and creates trade offs between safety and speech. Network effects and data make it hard for rivals to enter. Advertising revenue shared with creators shapes what is produced.
 
-## Strengths and weaknesses
+## Why it still matters today
 
-**Strength.** It turns an economic idea into a story that people remember and discuss.
+Every large platform faces the same questions about recommendation systems and responsibility. Regulators now debate transparency rules, data access for researchers and liability. The film is a reminder that the design of an algorithm is an economic choice because it decides what is rewarded.
 
-**Limitation.** Dramatisation simplifies and compresses events. Check the facts and the data before drawing conclusions.
+## Using it in economic analysis
 
-## Recommendation
+Use it to discuss how incentives flow through a platform. Advertisers pay for attention, the platform shares part of that revenue with creators and creators adjust content to what the system promotes. Students can model the choice of a creator who faces a trade off between quality and sensational content, and then ask how a change in the recommendation rule would shift the equilibrium.
 
-Worth watching for its take on digital platforms. Afterwards, look up the real data and the critics of the film's account.
+## A worked case
+
+Suppose a video earns USD 1,000 in advertising and the creator receives 55 percent, or USD 550, a share often cited for long form video. If a sensational edit raises watch time by 10 percent and the creator loses no viewers, income rises by USD 55 per video. If the social cost of that content is not borne by the creator or the platform, the private incentive points in the wrong direction. The numbers are illustrative.
+
+## A project you could run on Indonesian data
+
+Indonesia has one of the largest populations of online video users in the world. Assemble data on creator earnings, platform use and reported cases of harmful content, and estimate the size of the creator economy in GDP terms. Discuss how moderation rules, advertising rules and data access for researchers could be designed and who would monitor them.
+
+## A critical assessment
+
+The film relies on accounts from former insiders and critics, and it gives less space to the company's defence and to the research that finds limited effects. It also tends to treat the algorithm as the main cause of polarisation, while social and political factors matter too. A careful viewer should look for the quantitative evidence behind each claim.
+
+## What research since then has shown
+
+Research on the question is mixed. Some audits found that the system could lead users toward more extreme content, while a large study published in 2021 found that most consumption of radical content came from people who already sought it. Work on social media and misinformation in elections suggests real but modest effects on average. The honest summary is that the size of the effect is contested.
+
+## Teaching it in class
+
+Split the class into a platform team, a creator group and a regulator. Give the platform the goal of maximising watch time, the creators the goal of maximising income and the regulator the goal of reducing harm. Ask each to propose a rule and predict the response of the others. The discussion shows why interventions that look simple can have unexpected effects in a multi sided market.
+
+## Who should watch it and what to read next
+
+Recommended for students of industrial organisation, media and politics. Read Rochet and Tirole on two sided markets and the studies of radicalisation and exposure that test the claims.
+
+Pair it with Mountainhead and The AI Doc.
+
+## Questions to carry away
+
+1. Who pays for attention and who benefits from it?
+2. What would change if recommendations were optimised for something other than watch time?
+3. How should researchers get access to platform data?
+
+## Verdict
+
+An accessible overview of a big question, stronger on narrative than on evidence. Use it as a starting point and then read the studies. Recommended.
 
 
 

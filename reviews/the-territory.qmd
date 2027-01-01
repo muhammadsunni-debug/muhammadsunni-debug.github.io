@@ -3,7 +3,7 @@ title: "The Territory"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f07.webp" alt="The Territory"></div><div><span class="rv-kick">Film review. Directed by Alex Pritz, 2022</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/f07.webp" alt="The Territory"></div><div><span class="rv-kick">Featured review. Directed by Alex Pritz, 2022</span></div></div>
 ```
 
 | | |
@@ -13,35 +13,73 @@ title: "The Territory"
 | **Year** | 2022 |
 | **Economic theme** | Land rights |
 
+## Why it deserves your attention
+
+The Territory shows a frontier in real time. An Indigenous people defend their land in the Brazilian Amazon against settlers and farmers who clear forest. It is an observational film with a political economy at its centre, because it shows how property rights, enforcement and prices shape who wins when land is valuable and the state is absent.
+
 ## Angle of this review
 
-Thematic and social. The review looks at the economic idea behind the story, not at film craft alone.
+Property rights and environmental externalities. The review explains why open frontiers are cleared and what it takes to protect forest and the people who live in it.
 
-## Synopsis
+## The story in brief
 
-Land encroachment in the Amazon, property rights and environmental externalities.
+The film follows the Uru-eu-wau-wau people in the state of Rondônia, including a young leader named Bitaté, and a local activist who supports them. Settlers move into the protected territory, clear land for cattle and crops and try to gain claims by occupying it. The community builds its own monitoring with drones and cameras to document the invasions and press authorities to act.
 
-## Theme and message
+## How the film is built
 
-The central theme is land rights. Land encroachment in the Amazon, property rights and environmental externalities.
+Director Alex Pritz spent years with the community and trained Indigenous participants to film, so much of the footage is shot by the people in the story. The film mixes observational scenes, meetings and night time raids. It was made during a political period in which enforcement weakened, and that context shapes the events on screen.
 
-## Characters and performance
+## Background and context
 
-The characters carry the economic argument. Watch how their incentives and constraints explain what they do.
+The Uru-eu-wau-wau territory lies in a region that has seen heavy pressure from cattle ranching and land speculation. The community's contact with outsiders is relatively recent in historical terms, and its population fell sharply after contact. The film was released in 2022 to wide festival acclaim and was made with the participation of Indigenous filmmakers. It also follows the leadership of a local ally who has worked on the issue for decades. The political setting, in which enforcement agencies were under pressure, is important for understanding why the invasions accelerate in the story.
 
-## Craft
+## Key ideas to know
 
-Notice how the cinematography, editing and music set the pace of the story. Good craft makes the economics easier to follow, but it can also hide simplifications.
+Property rights define who can exclude others and benefit from a resource. Weak enforcement turns a resource into de facto open access. An externality arises when forest clearing imposes costs, such as carbon emissions and lost biodiversity, on others. Harold Demsetz argued that property rights emerge when the value of a resource rises enough to justify the cost of defining them. Elinor Ostrom showed that communities can govern shared resources when rules and monitoring exist.
 
-## Strengths and weaknesses
+## Why it still matters today
 
-**Strength.** It turns an economic idea into a story that people remember and discuss.
+The Amazon is central to climate policy, and the film connects a local struggle to global stakes. It also shows that technology, such as satellite monitoring, can change the cost of enforcement, which is a key variable in the economics of deforestation.
 
-**Limitation.** Dramatisation simplifies and compresses events. Check the facts and the data before drawing conclusions.
+## Using it in economic analysis
 
-## Recommendation
+Use it to teach the link between land tenure, enforcement and deforestation. Ask what returns a settler expects from clearing, what penalties exist and who benefits from a standing forest. The film supports discussions of payments for ecosystem services, community forest management and the design of land registries.
 
-Worth watching for its take on land rights. Afterwards, look up the real data and the critics of the film's account.
+## A worked case
+
+A hectare cleared for pasture might yield a modest annual return to a settler, while a standing forest yields carbon storage and other benefits that the settler does not capture. If the chance of being fined is 5 percent and the fine is small, the expected penalty is tiny compared with the gain from a future land title. The figures are illustrative and show why enforcement probability matters more than the size of a fine.
+
+## A project you could run on Indonesian data
+
+Indonesia faces a similar tension in palm oil and timber frontiers. Use satellite based forest loss data by province and compare it with the area of recognised customary forest, the recognition of which followed a Constitutional Court ruling in 2013. Test whether areas with secure community tenure show lower clearing, and discuss how the result relates to palm oil expansion and replanting.
+
+## A critical assessment
+
+The film is sympathetic to the community and does not give equal time to the settlers' reasons, many of whom are poor and arrived under earlier government programmes. An economist should ask why they came and what alternatives they have. The film also follows a short period, so it cannot show long run outcomes.
+
+## What research since then has shown
+
+Studies of the Brazilian Amazon find that enforcement, commodity prices and credit rules all affect clearing, and that recognised Indigenous territories often have lower deforestation than surrounding land. Other research shows that gains can be reversed when enforcement weakens, which is the situation in the film.
+
+## Teaching it in class
+
+Divide students into four roles, a settler, a community leader, a regional official and a climate investor, and ask each to state what they would accept as a solution. Then ask the class to design a policy package with titling, monitoring and payments. The exercise shows that property rights are not only legal documents and that compensation and enforcement matter as much as rules.
+
+## Who should watch it and what to read next
+
+Recommended for students of environmental and development economics and for anyone working on land policy. Read Demsetz on property rights, Ostrom on the commons and a study of deforestation and enforcement in Brazil.
+
+Pair it with The Grab and with the palm oil reviews in the library.
+
+## Questions to carry away
+
+1. Why do settlers clear land they do not legally own?
+2. How does monitoring technology change enforcement costs?
+3. Who should pay to keep a forest standing?
+
+## Verdict
+
+Moving and instructive, with a clear economic lesson about rights and enforcement. It lacks the settlers' view, so read it with a study that includes them. Recommended.
 
 
 
