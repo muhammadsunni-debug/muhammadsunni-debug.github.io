@@ -3,7 +3,7 @@ title: "Mubyarto"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi08.webp" alt="Mubyarto"></div><div><span class="rv-kick">Profile. Pioneer of Indonesian economics</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi08.webp" alt="Mubyarto"></div><div><span class="rv-kick">Featured profile. Pioneer of Indonesian economics</span></div></div>
 ```
 
 | | |
@@ -13,25 +13,59 @@ title: "Mubyarto"
 | **Role** | Professor of Economics, Universitas Gadjah Mada |
 | **Focus** | Pancasila economics, rural development |
 
-## Angle of this review
+## Angle of this profile
 
-Historical and biographical. The review places the figure in Indonesia's economic history.
+Historical and biographical, with a critical reading. It places the figure in Indonesia's economic history, explains the ideas and policies, and shows how to use them in analysis today.
 
-## Life and context
+## Life and career
 
-Mubyarto (1938 to 2005) was professor of Economics, Universitas Gadjah Mada
+Born in Yogyakarta in 1938, Mubyarto studied economics at Gadjah Mada University and trained in the United States, receiving his doctorate at Iowa State University. He spent his career at Gadjah Mada, led the Centre for Pancasila Economics Studies, and served as an adviser on rural development and poverty. He died in 2005.
 
-## Main contribution
+## Why this figure is remembered
 
-Work centred on pancasila economics, rural development.
+He was a prominent critic of mainstream growth strategy, and a proponent of an economy rooted in Pancasila values, with emphasis on cooperatives, rural livelihoods and fairness. He also led research on village poverty and the Inpres Desa Tertinggal programme evaluation.
 
-## Legacy
+## Core ideas and values
 
-The institutions and debates that followed still shape Indonesian economic policy. Compare this figure with the others on the list to see how ideas changed across decades.
+Mubyarto argued that Western economic theory did not fit Indonesian social values, and proposed Pancasila economics, which gives weight to moral and social goals, mutual cooperation and equity. He called for policies that favour small farmers and traditional sectors.
 
-## Balance
+## Significant contributions
 
-The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+He built an academic community around rural development research, wrote on agriculture, cooperatives and poverty, and raised questions about the social effects of development that influenced debates after the 1997 crisis.
+
+## Legacy and relevance today
+
+The Pancasila economics idea remains a reference for those who favour people-based economic policy, and the Centre he founded continues. His poverty research fed into the design of village programmes.
+
+## Using this legacy in economic analysis
+
+Use his approach to design evaluations that capture social and distributional effects, such as changes in village inequality, food security and community participation, alongside income.
+
+## A worked case
+
+Evaluate a village programme with household panel data. Measure income, food consumption and participation, and compare beneficiaries with similar non-beneficiaries. Assess whether benefits reached the poorest households, which is central to his concerns.
+
+## A project you could run on Indonesian data
+
+A project could examine how village fund allocations affect poverty and inequality across villages, using village potential census data and national survey data, with attention to local governance features.
+
+## A critical assessment
+
+Critics say that Pancasila economics lacks a precise analytical framework and testable claims, and that its rejection of mainstream methods limits its policy usefulness. Supporters value its focus on fairness and cultural context.
+
+## Where to start reading
+
+Read his works on Pancasila economics and rural poverty in Indonesian, and commentaries from the Gadjah Mada school. Compare with the development literature on participation and local institutions.
+
+## Questions to carry away
+
+1. Can a values-based approach be made empirically testable?
+2. Which social outcomes are missed by income measures?
+3. How should village programmes be evaluated?
+
+## Verdict
+
+A critical voice for rural and social concerns, best used as a prompt to broaden the measures of progress.
 
 
 

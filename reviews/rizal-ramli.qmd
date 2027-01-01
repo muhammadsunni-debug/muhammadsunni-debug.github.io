@@ -3,7 +3,7 @@ title: "Rizal Ramli"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi09.webp" alt="Rizal Ramli"></div><div><span class="rv-kick">Profile. Pioneer of Indonesian economics</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi09.webp" alt="Rizal Ramli"></div><div><span class="rv-kick">Featured profile. Pioneer of Indonesian economics</span></div></div>
 ```
 
 | | |
@@ -13,25 +13,59 @@ title: "Rizal Ramli"
 | **Role** | Former coordinating economic minister |
 | **Focus** | Economic restructuring, political economy |
 
-## Angle of this review
+## Angle of this profile
 
-Historical and biographical. The review places the figure in Indonesia's economic history.
+Historical and biographical, with a critical reading. It places the figure in Indonesia's economic history, explains the ideas and policies, and shows how to use them in analysis today.
 
-## Life and context
+## Life and career
 
-Rizal Ramli (1954 to 2024) was former coordinating economic minister
+Born in Padang in 1954, Rizal Ramli studied engineering at the Bandung Institute of Technology and earned a doctorate in economics at Boston University. He became a well known activist and was imprisoned in the late 1970s for student protests. He later headed the national logistics agency Bulog, served as Coordinating Minister for Economic Affairs under Abdurrahman Wahid, Minister of Finance and later Coordinating Minister for Maritime Affairs under Joko Widodo. He died in 2024.
 
-## Main contribution
+## Why this figure is remembered
 
-Work centred on economic restructuring, political economy.
+He advised on debt and restructuring, was outspoken in criticism of economic policy and the role of international institutions, and became a public commentator.
 
-## Legacy
+## Core ideas and values
 
-The institutions and debates that followed still shape Indonesian economic policy. Compare this figure with the others on the list to see how ideas changed across decades.
+He argued against strict austerity and for policies to expand domestic demand and public investment, for debt renegotiation during crises, and for restructuring the economy toward productivity and fairness. He criticised the standard programmes of international lenders.
 
-## Balance
+## Significant contributions
 
-The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+His contributions lie in his public advocacy, his policy stints, and his role in shaping debates on debt, state enterprise governance and the maritime economy.
+
+## Legacy and relevance today
+
+He remains a reference for those who favour a more state-led, nationalist economic strategy, and his statements influenced public discussion of debt and foreign borrowing.
+
+## Using this legacy in economic analysis
+
+Use his positions as hypotheses to test. For instance, compare growth, inflation and debt dynamics under austerity and stimulus episodes, and examine how debt structure affects vulnerability.
+
+## A worked case
+
+Select an episode of debt restructuring or fiscal stimulus and compare outcomes with a control group of similar countries using synthetic control. Check whether expansion supported recovery without unsustainable debt.
+
+## A project you could run on Indonesian data
+
+A project could assess the sustainability of state enterprise debt and its contingent liabilities using financial statements, and compare the risk with government debt indicators.
+
+## A critical assessment
+
+Critics judged some of his proposals as populist or lacking in fiscal detail, and his periods in office were short and contentious. Supporters praise his independence and focus on inequality.
+
+## Where to start reading
+
+Read interviews and speeches, his columns, and analyses of the economic policies of the Wahid government. Compare with mainstream accounts of post-crisis recovery.
+
+## Questions to carry away
+
+1. When is austerity harmful and when is it needed?
+2. How should contingent liabilities be monitored?
+3. What evidence would settle the stimulus versus austerity question?
+
+## Verdict
+
+A combative critic whose ideas are best treated as arguments to test against data.
 
 
 

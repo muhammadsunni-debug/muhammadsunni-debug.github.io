@@ -3,7 +3,7 @@ title: "Radius Prawiro"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi07.webp" alt="Radius Prawiro"></div><div><span class="rv-kick">Profile. Pioneer of Indonesian economics</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi07.webp" alt="Radius Prawiro"></div><div><span class="rv-kick">Featured profile. Pioneer of Indonesian economics</span></div></div>
 ```
 
 | | |
@@ -13,25 +13,59 @@ title: "Radius Prawiro"
 | **Role** | Former Minister of Finance, former Bank Indonesia Governor |
 | **Focus** | Monetary policy, financial reform |
 
-## Angle of this review
+## Angle of this profile
 
-Historical and biographical. The review places the figure in Indonesia's economic history.
+Historical and biographical, with a critical reading. It places the figure in Indonesia's economic history, explains the ideas and policies, and shows how to use them in analysis today.
 
-## Life and context
+## Life and career
 
-Radius Prawiro (1928 to 2005) was former Minister of Finance, former Bank Indonesia Governor
+Born in Yogyakarta in 1928, Radius Prawiro studied in Jakarta and the Netherlands. He was Governor of Bank Indonesia from 1966 to 1973, Minister of Trade from 1973 to 1978, Minister of Finance from 1983 to 1988 and Coordinating Minister for Economy, Finance and Industry from 1988 to 1993. He died in 2005.
 
-## Main contribution
+## Why this figure is remembered
 
-Work centred on monetary policy, financial reform.
+His central role was in the financial sector reforms of the late 1980s, including the deregulation of banking in October 1988 (Pakto 88), the development of the stock exchange and the opening of capital markets.
 
-## Legacy
+## Core ideas and values
 
-The institutions and debates that followed still shape Indonesian economic policy. Compare this figure with the others on the list to see how ideas changed across decades.
+He supported a market-based financial system, lower entry barriers for banks, and opening to foreign capital, alongside efforts to boost exports of non-oil goods after the oil price fall.
 
-## Balance
+## Significant contributions
 
-The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+Pakto 88 allowed many new banks and branches, and the capital market reform of 1987 and 1988 revived the Jakarta Stock Exchange. He also led the export promotion measures of the mid 1980s.
+
+## Legacy and relevance today
+
+The financial liberalisation widened access but also left weak supervision, and the risks played out in the 1997 to 1998 crisis. The reforms remain a key case on the sequencing of liberalisation and regulation.
+
+## Using this legacy in economic analysis
+
+His reforms illustrate the need to pair liberalisation with supervision. Analyse the growth of banks, credit and non-performing loans after 1988 alongside the strength of prudential rules.
+
+## A worked case
+
+Collect the number of banks, credit growth and the ratio of non-performing loans from 1985 to 1998. Show how rapid credit growth with weak supervision preceded the crisis, and compare with the Thai experience. The lesson is about sequencing.
+
+## A project you could run on Indonesian data
+
+A project could compare the 1988 deregulation with recent financial reforms such as the consolidation of financial supervision under the Financial Services Authority, using bank-level data to test how entry affected competition and risk.
+
+## A critical assessment
+
+Critics link Pakto 88 to the excessive credit growth and connected lending that weakened banks. Supporters argue that the reforms were necessary for growth and that supervisory failures came later.
+
+## Where to start reading
+
+Read Radius Prawiro's memoir on economic policymaking in English, and studies of the 1997 crisis by Hal Hill, and by Stephan Haggard.
+
+## Questions to carry away
+
+1. How should financial liberalisation be sequenced with supervision?
+2. What indicators give early warning of credit booms?
+3. Were the risks visible in 1988?
+
+## Verdict
+
+A reformer who opened the financial system, and whose experience is a standard case on liberalisation risk.
 
 
 

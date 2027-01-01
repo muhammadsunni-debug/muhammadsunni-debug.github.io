@@ -3,7 +3,7 @@ title: "Mohammad Hatta"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi01.webp" alt="Mohammad Hatta"></div><div><span class="rv-kick">Profile. Pioneer of Indonesian economics</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi01.webp" alt="Mohammad Hatta"></div><div><span class="rv-kick">Featured profile. Pioneer of Indonesian economics</span></div></div>
 ```
 
 | | |
@@ -13,25 +13,59 @@ title: "Mohammad Hatta"
 | **Role** | Founding Vice President, economic thinker |
 | **Focus** | Cooperatives, economic democracy |
 
-## Angle of this review
+## Angle of this profile
 
-Historical and biographical. The review places the figure in Indonesia's economic history.
+Historical and biographical, with a critical reading. It places the figure in Indonesia's economic history, explains the ideas and policies, and shows how to use them in analysis today.
 
-## Life and context
+## Life and career
 
-Mohammad Hatta (1902 to 1980) was founding Vice President, economic thinker
+Born in Bukittinggi, West Sumatra, in 1902, Hatta studied economics at the Rotterdam School of Commerce in the Netherlands from 1921 and led the Indonesian students' association there. He was tried in The Hague in 1928 for his nationalist activity, and gave the defence speech Indonesia Free. Back in the Indies he was exiled to Boven Digoel and Banda Neira in the 1930s. He became Indonesia's first Vice President in 1945, served as prime minister from 1948 to 1950, and resigned as vice president in 1956 after disagreements with President Sukarno. He died in 1980.
 
-## Main contribution
+## Why this figure is remembered
 
-Work centred on cooperatives, economic democracy.
+He is remembered as a proclaimer of independence alongside Sukarno and as the founding thinker of the cooperative movement, which is why he is called the Father of Indonesian Cooperatives. He led the delegation at the Round Table Conference in 1949 that secured Dutch recognition of sovereignty.
 
-## Legacy
+## Core ideas and values
 
-The institutions and debates that followed still shape Indonesian economic policy. Compare this figure with the others on the list to see how ideas changed across decades.
+Hatta argued that an economy built on the family principle should rest on cooperatives, which he linked to Article 33 of the 1945 Constitution. He favoured economic democracy, in which production serves the welfare of people and not just the owners of capital, and he warned against both unrestrained capitalism and centralised state control. He also insisted on fiscal prudence and sound money.
 
-## Balance
+## Significant contributions
 
-The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+His main contributions are the intellectual basis of Article 33, the cooperative model, and a moral standard for public office marked by personal frugality. His writings include Indonesia Free, essays on cooperatives, and a well known memoir. He shaped the early debate on how a postcolonial state should organise its economy.
+
+## Legacy and relevance today
+
+Cooperatives and Article 33 are still invoked in debates on natural resources, state enterprises and village economies. The Ministry of Cooperatives and the cooperative law trace their lineage to his thinking, and recent village cooperative initiatives revive the theme.
+
+## Using this legacy in economic analysis
+
+Hatta gives a normative yardstick for evaluating institutions. Ask whether an arrangement spreads ownership and benefits broadly, whether members really control it, and whether it is financially sound. These questions apply to village-owned enterprises, credit cooperatives, farmer groups and state enterprises that manage natural resources.
+
+## A worked case
+
+Compare a set of cooperatives using their annual reports and the cooperative ministry's data. Measure membership growth, savings and loan volumes, non-performing loans and the share of members who participate in annual meetings. Cooperatives with active governance and prudent lending should outperform those that are cooperatives in name only. The exercise tests Hatta's ideal against practice.
+
+## A project you could run on Indonesian data
+
+A project could build a panel of savings and loan cooperatives, or of village enterprises, and relate financial performance to governance features such as member participation, management turnover and supervision. It would show which design features support the success that Hatta expected.
+
+## A critical assessment
+
+Critics note that many cooperatives have suffered from weak governance, dependence on government support, and capture by managers or local elites, which is the opposite of his ideal. Some observers say his economic democracy was hard to operationalise in a large, diverse economy, and that Article 33 has been read in conflicting ways. Supporters reply that the failures show the need for better institutions, not that the idea is wrong.
+
+## Where to start reading
+
+Read Indonesia Free, his essays on cooperatives, and his memoirs. For interpretation, see the biographies by Deliar Noer and later studies of Article 33.
+
+## Questions to carry away
+
+1. What makes a cooperative truly member-controlled in practice?
+2. How should Article 33 be interpreted for modern resource sectors?
+3. Which of Hatta's ideas survive the test of evidence?
+
+## Verdict
+
+A statesman whose moral and institutional ideas remain a reference point. Treat them as a standard to test against evidence.
 
 
 

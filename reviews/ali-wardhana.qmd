@@ -3,7 +3,7 @@ title: "Ali Wardhana"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi06.webp" alt="Ali Wardhana"></div><div><span class="rv-kick">Profile. Pioneer of Indonesian economics</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi06.webp" alt="Ali Wardhana"></div><div><span class="rv-kick">Featured profile. Pioneer of Indonesian economics</span></div></div>
 ```
 
 | | |
@@ -13,25 +13,59 @@ title: "Ali Wardhana"
 | **Role** | Former Minister of Finance, coordinating economic minister |
 | **Focus** | Fiscal discipline, macro management |
 
-## Angle of this review
+## Angle of this profile
 
-Historical and biographical. The review places the figure in Indonesia's economic history.
+Historical and biographical, with a critical reading. It places the figure in Indonesia's economic history, explains the ideas and policies, and shows how to use them in analysis today.
 
-## Life and context
+## Life and career
 
-Ali Wardhana (1928 to 2015) was former Minister of Finance, coordinating economic minister
+Born in Surakarta in 1928, Wardhana studied at the University of Indonesia and received his doctorate at Berkeley in 1962. He was a member of the economic team from the 1960s, served as Minister of Finance from 1968 to 1983, and then as Coordinating Minister for Economy, Finance and Industry from 1983 to 1988. He died in 2015.
 
-## Main contribution
+## Why this figure is remembered
 
-Work centred on fiscal discipline, macro management.
+He presided over the devaluation of 1978 and of 1983 and the 1983 tax reform, which replaced the old tax system with a modern one, and he oversaw the 1986 devaluation and deregulation measures.
 
-## Legacy
+## Core ideas and values
 
-The institutions and debates that followed still shape Indonesian economic policy. Compare this figure with the others on the list to see how ideas changed across decades.
+Wardhana emphasised a balanced budget, exchange rate flexibility when needed and simplification of taxes and customs. He believed in adjusting to shocks early and supported reforms that improved efficiency.
 
-## Balance
+## Significant contributions
 
-The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+The 1983 tax reform created income tax and value added tax based on self-assessment, and the customs reform of the late 1980s reduced the role of the inspection agency. These measures broadened the non-oil revenue base.
+
+## Legacy and relevance today
+
+Indonesia's tax system still rests on the 1983 framework, and the tax ratio remains low, so debates on reform continue. His approach to adjusting to oil price falls is often cited as an example of timely policy.
+
+## Using this legacy in economic analysis
+
+His record offers a way to study tax reform. Compare revenue, tax ratio and compliance before and after the 1983 reform, and the response to later reforms.
+
+## A worked case
+
+Construct the time series of non-oil tax revenue as a share of GDP from 1980 to 2000, and identify the breaks around 1983 and 1985. Compare with reform episodes in other countries. The exercise shows both the achievement and the persistent low ratio.
+
+## A project you could run on Indonesian data
+
+A project could estimate the tax gap for value added tax using input-output tables and compare with the reported revenue, or examine the compliance response to tax amnesties. It updates the reform agenda with current data.
+
+## A critical assessment
+
+Critics point to the low tax ratio that persists, the reliance on oil revenue that delayed reform, and the weak enforcement. Supporters say the reform was a foundation that later governments did not build upon enough.
+
+## Where to start reading
+
+Read studies of tax reform in Indonesia, including works by Gillis and the World Bank, and Hal Hill's economic histories.
+
+## Questions to carry away
+
+1. Why has the tax ratio stayed low despite the reform?
+2. What is the right timing for devaluation in a commodity shock?
+3. How should compliance be built in a self-assessment system?
+
+## Verdict
+
+A disciplined finance minister whose tax and exchange rate reforms remain the base of fiscal policy.
 
 
 

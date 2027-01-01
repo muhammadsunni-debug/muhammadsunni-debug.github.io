@@ -3,7 +3,7 @@ title: "Subroto"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi04.webp" alt="Subroto"></div><div><span class="rv-kick">Profile. Pioneer of Indonesian economics</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi04.webp" alt="Subroto"></div><div><span class="rv-kick">Featured profile. Pioneer of Indonesian economics</span></div></div>
 ```
 
 | | |
@@ -13,25 +13,59 @@ title: "Subroto"
 | **Role** | Former Minister of Mining and Energy, former OPEC Secretary General |
 | **Focus** | Energy economics, natural resources |
 
-## Angle of this review
+## Angle of this profile
 
-Historical and biographical. The review places the figure in Indonesia's economic history.
+Historical and biographical, with a critical reading. It places the figure in Indonesia's economic history, explains the ideas and policies, and shows how to use them in analysis today.
 
-## Life and context
+## Life and career
 
-Subroto (1923 to 2022) was former Minister of Mining and Energy, former OPEC Secretary General
+Born in 1923 in Central Java, Subroto studied at the University of Indonesia and trained in economics and politics. He served as Minister of Manpower and then, from 1978 to 1988, as Minister of Mines and Energy, and was Secretary General of OPEC from 1988 to 1994. He later led organisations dealing with energy and education and lived to 2022, aged 99.
 
-## Main contribution
+## Why this figure is remembered
 
-Work centred on energy economics, natural resources.
+His decade as energy minister covered the oil boom and the price shocks of the early 1980s, and his term at OPEC fell during the period of low prices and the Gulf War. He became a respected voice on energy policy.
 
-## Legacy
+## Core ideas and values
 
-The institutions and debates that followed still shape Indonesian economic policy. Compare this figure with the others on the list to see how ideas changed across decades.
+Subroto argued for managing oil wealth prudently, developing domestic energy infrastructure, and balancing producer and consumer interests in global energy. He supported diversification of energy sources.
 
-## Balance
+## Significant contributions
 
-The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+His work shaped production sharing arrangements, domestic fuel supply policies and Indonesia's role in OPEC diplomacy. He helped build state energy institutions.
+
+## Legacy and relevance today
+
+Indonesia left OPEC and later rejoined and withdrew again, and is now a net oil importer. His term is studied as the high point of the oil era, and the lessons about windfalls remain relevant for the energy transition.
+
+## Using this legacy in economic analysis
+
+Use his era as a case in resource revenue management. Track the share of oil and gas in government revenue and exports, and examine how windfalls were used for investment and subsidies.
+
+## A worked case
+
+Compile oil revenue, fuel subsidy spending and public investment over 1970 to 2020. Show that subsidy costs grew as production fell and consumption rose, and relate the trajectory to policy choices. The case illustrates the need for stabilisation funds and for pricing reform.
+
+## A project you could run on Indonesian data
+
+A project could model the fiscal cost of fuel subsidies under different oil price and exchange rate scenarios, or compare Indonesia's handling of oil windfalls with Norway and Malaysia using public finance data.
+
+## A critical assessment
+
+The oil era left Indonesia with entrenched fuel subsidies and weak incentives for diversification. Critics say that windfall revenue was not saved enough and that energy governance was opaque. Supporters note that oil revenue financed important development spending.
+
+## Where to start reading
+
+Read accounts of OPEC in the 1980s and Indonesian energy policy histories. Studies of the oil boom and the Dutch disease literature add analysis.
+
+## Questions to carry away
+
+1. How should windfall revenues be saved and invested?
+2. Why are fuel subsidies so hard to reform?
+3. What lessons does the oil era hold for the energy transition?
+
+## Verdict
+
+A figure of the oil age whose record is a practical lesson in managing natural resource wealth.
 
 
 

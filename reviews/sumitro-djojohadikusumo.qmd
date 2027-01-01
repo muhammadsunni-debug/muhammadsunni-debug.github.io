@@ -3,7 +3,7 @@ title: "Sumitro Djojohadikusumo"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi02.webp" alt="Sumitro Djojohadikusumo"></div><div><span class="rv-kick">Profile. Pioneer of Indonesian economics</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi02.webp" alt="Sumitro Djojohadikusumo"></div><div><span class="rv-kick">Featured profile. Pioneer of Indonesian economics</span></div></div>
 ```
 
 | | |
@@ -13,25 +13,59 @@ title: "Sumitro Djojohadikusumo"
 | **Role** | Economist, minister and educator |
 | **Focus** | Industrialisation, development planning |
 
-## Angle of this review
+## Angle of this profile
 
-Historical and biographical. The review places the figure in Indonesia's economic history.
+Historical and biographical, with a critical reading. It places the figure in Indonesia's economic history, explains the ideas and policies, and shows how to use them in analysis today.
 
-## Life and context
+## Life and career
 
-Sumitro Djojohadikusumo (1917 to 2001) was economist, minister and educator
+Born in Kebumen in 1917, Sumitro studied economics at the Netherlands School of Economics in Rotterdam and received his doctorate there in 1943. He returned to take part in the independence struggle, served as an envoy abroad, and later as Minister of Trade and Industry and Minister of Finance in the 1950s. Involved in the regional rebellion of the late 1950s, he spent years in exile, and returned in the late 1960s to serve as Minister of Trade and later Minister of Research. He taught at the University of Indonesia and died in 2001.
 
-## Main contribution
+## Why this figure is remembered
 
-Work centred on industrialisation, development planning.
+He is regarded as the founder of modern economics education in Indonesia, and a mentor to the group of economists later known as the Berkeley Mafia. He designed the Benteng programme to nurture indigenous importers, a policy whose record was mixed.
 
-## Legacy
+## Core ideas and values
 
-The institutions and debates that followed still shape Indonesian economic policy. Compare this figure with the others on the list to see how ideas changed across decades.
+Sumitro stressed industrialisation and planning to transform an agrarian economy. He argued for building national entrepreneurship, attracting foreign capital on national terms, and for strong economic institutions. He also warned about leakage in state-run projects and the high-cost economy caused by corruption.
 
-## Balance
+## Significant contributions
 
-The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+He shaped the early development plans, trained a generation of economists, and helped establish research institutions. His work on trade and industry policy and on the economic history of Indonesia influenced policy debate for decades.
+
+## Legacy and relevance today
+
+His students led economic management under the New Order, and his family remained prominent in politics and business. Debates on industrial policy, domestic entrepreneurs and the quality of investment still echo his themes.
+
+## Using this legacy in economic analysis
+
+His concerns suggest a set of indicators: the structure of output, the depth of domestic value added, the share of manufacturing in exports and the level of leakage in public projects. An analyst can track these over time to judge whether industrialisation is progressing.
+
+## A worked case
+
+Use input-output tables over several decades to compute the share of domestic value added in manufacturing exports, and compare with Vietnam or Thailand. If the domestic share is falling while exports rise, growth reflects assembly more than deep industrialisation. The finding connects to his call for broader national participation.
+
+## A project you could run on Indonesian data
+
+A project could evaluate the Benteng episode with archival data on import licences and firm outcomes, or a modern analogue evaluating preferential credit schemes for small firms. Either shows how industrial policy design determines whether support builds capability.
+
+## A critical assessment
+
+The Benteng programme is often criticised for creating rent-seeking licence holders who did not develop into competitive firms. His involvement in the regional rebellion remains contested. Some assess his planning approach as too state-centred, while others consider it ahead of its time.
+
+## Where to start reading
+
+Read Sumitro's writings on economic development in Indonesia and biographical accounts such as the autobiography Jejak Perlawanan Begawan Pejuang. Histories of the Berkeley Mafia provide context.
+
+## Questions to carry away
+
+1. What distinguishes industrial policy that builds capability from one that breeds rents?
+2. How should domestic entrepreneurs be supported without protecting inefficiency?
+3. What does Benteng teach about licence-based support?
+
+## Verdict
+
+An architect of Indonesian economics as a discipline and a policy adviser whose mixed record is instructive.
 
 
 

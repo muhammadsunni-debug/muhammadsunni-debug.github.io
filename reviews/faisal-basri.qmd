@@ -3,7 +3,7 @@ title: "Faisal Basri"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi10.webp" alt="Faisal Basri"></div><div><span class="rv-kick">Profile. Pioneer of Indonesian economics</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi10.webp" alt="Faisal Basri"></div><div><span class="rv-kick">Featured profile. Pioneer of Indonesian economics</span></div></div>
 ```
 
 | | |
@@ -13,25 +13,59 @@ title: "Faisal Basri"
 | **Role** | Universitas Indonesia economist, public policy commentator |
 | **Focus** | Political economy, competition |
 
-## Angle of this review
+## Angle of this profile
 
-Historical and biographical. The review places the figure in Indonesia's economic history.
+Historical and biographical, with a critical reading. It places the figure in Indonesia's economic history, explains the ideas and policies, and shows how to use them in analysis today.
 
-## Life and context
+## Life and career
 
-Faisal Basri (1959 to 2024) was universitas Indonesia economist, public policy commentator
+Born in Bandung in 1959, Faisal Basri studied at the University of Indonesia and received a master's degree in the United States, and taught economics at the University of Indonesia. He was active in public policy debate, served on the team that reviewed the national electricity and oil governance, chaired a government anti-mafia task force on oil and gas and ran for public office. He died in 2024.
 
-## Main contribution
+## Why this figure is remembered
 
-Work centred on political economy, competition.
+He was known as a commentator, a columnist and a critic of monopoly and rent-seeking, and worked on the reform of state enterprises and competition. He was also a board member of several organisations.
 
-## Legacy
+## Core ideas and values
 
-The institutions and debates that followed still shape Indonesian economic policy. Compare this figure with the others on the list to see how ideas changed across decades.
+Basri argued that Indonesia's economic problems rest on concentrated power, rent-seeking and weak competition, and that deindustrialisation had held back growth. He called for stronger regulation of competition and clearer governance of state enterprises.
 
-## Balance
+## Significant contributions
 
-The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+His contributions include textbooks and columns on the Indonesian economy, public advocacy on oil and gas governance, and a steady critique of early deindustrialisation.
+
+## Legacy and relevance today
+
+The debate on premature deindustrialisation, competition policy and state enterprise governance that he helped popularise continues in policy discussions.
+
+## Using this legacy in economic analysis
+
+His themes suggest measurable questions. Track the manufacturing share of GDP and employment against income levels, and measure concentration in key markets.
+
+## A worked case
+
+Compare Indonesia's manufacturing share with peers at similar income per capita, using World Bank and national data, to test the claim of premature deindustrialisation. Identify sectors that lost share, and relate to trade and commodity booms.
+
+## A project you could run on Indonesian data
+
+A project could measure market concentration in selected industries using economic census data, and relate it to productivity and prices, to see whether weak competition coincides with poorer performance.
+
+## A critical assessment
+
+Some economists think deindustrialisation is partly a natural result of rising incomes and technology, and that his diagnosis understates other factors. Critics also point to disagreements over state enterprise policy.
+
+## Where to start reading
+
+Read his columns, his book on the Indonesian economy and the reports of the oil and gas reform team. Compare with Dani Rodrik's work on premature deindustrialisation.
+
+## Questions to carry away
+
+1. Is Indonesia's deindustrialisation premature or normal?
+2. How should competition be enforced in state-linked markets?
+3. What reforms would cut rent-seeking?
+
+## Verdict
+
+An independent critic whose themes of competition and industry remain central.
 
 
 

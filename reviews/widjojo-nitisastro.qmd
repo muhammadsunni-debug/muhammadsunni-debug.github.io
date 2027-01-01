@@ -3,7 +3,7 @@ title: "Widjojo Nitisastro"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi05.webp" alt="Widjojo Nitisastro"></div><div><span class="rv-kick">Profile. Pioneer of Indonesian economics</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/pi05.webp" alt="Widjojo Nitisastro"></div><div><span class="rv-kick">Featured profile. Pioneer of Indonesian economics</span></div></div>
 ```
 
 | | |
@@ -13,25 +13,59 @@ title: "Widjojo Nitisastro"
 | **Role** | Former Bappenas chairman, coordinating economic minister |
 | **Focus** | Stabilisation, development planning |
 
-## Angle of this review
+## Angle of this profile
 
-Historical and biographical. The review places the figure in Indonesia's economic history.
+Historical and biographical, with a critical reading. It places the figure in Indonesia's economic history, explains the ideas and policies, and shows how to use them in analysis today.
 
-## Life and context
+## Life and career
 
-Widjojo Nitisastro (1927 to 2012) was former Bappenas chairman, coordinating economic minister
+Born in Malang in 1927, Widjojo studied economics at the University of Indonesia and earned his doctorate at the University of California, Berkeley in 1961. He taught at the University of Indonesia and was an adviser to the army's staff college in the 1960s. He headed the National Development Planning Agency (Bappenas) from 1967 to 1983, and was then Coordinating Minister for Economy, Finance and Industry until 1988, followed by an advisory role. He died in 2012.
 
-## Main contribution
+## Why this figure is remembered
 
-Work centred on stabilisation, development planning.
+He led the technocrats who stabilised the economy after the high inflation of the mid 1960s, and designed the five-year development plans (Repelita) beginning in 1969. He is often described as the leader of the Berkeley Mafia.
 
-## Legacy
+## Core ideas and values
 
-The institutions and debates that followed still shape Indonesian economic policy. Compare this figure with the others on the list to see how ideas changed across decades.
+The approach combined stabilisation, a balanced budget, rehabilitation of infrastructure and agriculture, and opening to foreign aid and investment, with planning used to coordinate public investment. Rice self-sufficiency and family planning were important elements.
 
-## Balance
+## Significant contributions
 
-The body of work is influential and easy to trace through primary sources. Influence does not mean agreement. Read critics and the historical context next to the ideas.
+He designed the stabilisation programme that cut inflation from above 600 percent in 1966 to much lower levels within a few years, established the planning system and the aid coordination group, and shaped policy during the oil boom.
+
+## Legacy and relevance today
+
+The period from 1967 to 1997 saw rapid growth and a large fall in poverty, which is often credited to his team, although it also produced centralisation and dependence on patronage. The technocratic style influences the institutions of economic management today.
+
+## Using this legacy in economic analysis
+
+His stabilisation case is a template for studying disinflation. Track inflation, the fiscal balance, money growth and the exchange rate in 1966 to 1970 and ask which measures mattered most.
+
+## A worked case
+
+Assemble annual data on inflation, money supply, fiscal deficit and rice prices for 1965 to 1972. Show how the balanced budget rule and foreign assistance reduced monetary financing, and how inflation followed. Compare with other stabilisation episodes such as Bolivia in 1985.
+
+## A project you could run on Indonesian data
+
+A project could measure poverty reduction by province during the Repelita years, and relate it to public investment in agriculture and infrastructure. It would test how much of the growth effect came from the planning priorities.
+
+## A critical assessment
+
+Critics claim that the technocrats tolerated cronyism, centralised control and resource dependence, and that the approach left the economy fragile to the 1997 crisis. Defenders note the record on stability and poverty reduction and the political constraints of the time.
+
+## Where to start reading
+
+Read accounts of the Berkeley Mafia such as David Ransom's critical essay and more balanced histories such as Bruce Glassburner's work and Hal Hill's studies of the Indonesian economy.
+
+## Questions to carry away
+
+1. Which elements of the 1966 stabilisation were essential?
+2. How should growth achievements be weighed against governance costs?
+3. What is the role of technocrats in a political system?
+
+## Verdict
+
+The central figure of Indonesian economic management in its formative decades, whose legacy needs careful and balanced reading.
 
 
 
