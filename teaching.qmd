@@ -1,12 +1,20 @@
 ---
-title: "Teaching & Learning Resources"
+pagetitle: "Teaching & Learning Resources"
 ---
 
+```{=html}
+<section class="dw-paper"><div class="dw-pl"><span class="dw-k rv">Teaching &amp; learning resources</span><h1 class="dw-h rv">teach <em>slowly</em>,<br>learn <em>deeply</em></h1><p class="rv">Over a thousand hours of IELTS instruction and a shelf of personal learning guides for students and practitioners.</p><div class="dw-pills rv"><a href="#experience">Teaching experience</a><a href="#resources">Learning guides</a></div></div><div class="dw-pr rv"><svg class="dw-ill" viewBox="0 0 520 320" aria-hidden="true"><rect x="40" y="250" width="440" height="10" rx="5" fill="#3D2B1F" opacity=".25"/><path d="M260 90C210 70 140 72 90 96v150c50-22 120-24 170 0Z" fill="#F2EBDD" stroke="#6B4423" stroke-width="4"/><path d="M260 90c50-20 120-18 170 6v150c-50-22-120-24-170 0Z" fill="#E8D5B0" stroke="#6B4423" stroke-width="4"/><path d="M120 125c40-10 90-8 120 6M120 150c40-10 90-8 120 6M120 175c40-10 90-8 120 6M280 131c30-14 80-16 120-6M280 156c30-14 80-16 120-6" stroke="#8B5E3C" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M380 40l30 56-54 22z" fill="#C8860D"/><circle cx="398" cy="40" r="14" fill="#D9A441"/><path d="M60 250v-70h26v70M62 180c0-22 24-22 24 0" fill="#8B5E3C"/><circle cx="74" cy="160" r="14" fill="#C98B5E"/></svg></div></section>
+<section class="dw-scene sm"><p class="rv">What if learning had <em>another way</em>?</p></section>
+<section class="dw-scene sm dw-c"><div class="dw-glass rv"><div class="dw-gl"><small>At a glance</small><h3>Hours of practice, <em>one learner at a time</em>.</h3><p>Designed and delivered IELTS preparation from May 2023 to January 2025.</p></div><div class="dw-stat"><div><b>1,070+</b><span>hours taught</span></div><div><b>650</b><span>learners</span></div><div><b>13</b><span>learning guides</span></div></div></div></section>
+<section class="dw-paper2"><h2 class="dw-h2 rv">An eight week <em>study sequence</em></h2><ol class="dw-steps"><li class="rv"><span>Week 1</span><div><h4>Diagnose</h4><p>Take a timed baseline and list weaknesses.</p></div></li><li class="rv"><span>Weeks 2 to 3</span><div><h4>Listening and reading</h4><p>Build accuracy before speed.</p></div></li><li class="rv"><span>Weeks 4 to 5</span><div><h4>Writing</h4><p>Plan, draft and revise with feedback.</p></div></li><li class="rv"><span>Weeks 6 to 7</span><div><h4>Speaking</h4><p>Record, review and refine.</p></div></li><li class="rv"><span>Week 8</span><div><h4>Full mock tests</h4><p>Simulate exam conditions and close the gaps.</p></div></li></ol></section>
+```
+
+::: {.dw .dw-e}
 I have experience in English-language instruction and academic communication. I also use applied economic analysis and data visualisation in my professional and research work. This page brings together my teaching experience and personal learning resources.
 
-## Teaching experience
+## Teaching experience {#experience}
 
-### IELTS Tutor — Kobi Education
+### IELTS Tutor, Kobi Education
 
 May 2023–January 2025 | Jakarta, Indonesia (remote, part-time)
 
@@ -19,7 +27,7 @@ Instruction covered:
 - Reading and listening strategies, test preparation and progress assessment.
 - Individual feedback and practical language-improvement plans.
 
-## Learning resources
+## Learning resources {#resources}
 
 The following notes are introductory, personal learning materials for students and practitioners. They are not a record of university courses I have taught or official training supplied by my employer. They are intended to illustrate general analytical and learning approaches using public or hypothetical information.
 
@@ -42,8 +50,13 @@ The following notes are introductory, personal learning materials for students a
 - [IELTS on YouTube: Targeted Improvement and Official Channels](resources/ielts-youtube-targeted.qmd). Channels for specific weaknesses and official expectations.
 - [IELTS: An Eight-Week Study Sequence](resources/ielts-eight-week-plan.qmd). A simple plan that turns the recommendations into measurable progress.
 
-## Workshops and professional development
+## Workshops and professional development {#workshops}
 
 I have participated in and coordinated professional development activities, including the Dekonas–AMRO ARTEMIS workshop on global trade and macroeconomic resilience, the BREAD–IGC–LSE PhD-level political economy course, and training in Excel and data analysis.
 
 Further information on these activities, fellowships and certifications is available under [Awards & Development](awards.qmd).
+
+```{=html}
+<div class="dw-mark lt rv"><span>teach</span><i></i></div>
+```
+:::
