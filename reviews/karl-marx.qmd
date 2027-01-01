@@ -3,43 +3,73 @@ title: "Karl Marx"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t03.webp" alt="Karl Marx"></div><div><span class="rv-kick">Profile. Marxian political economy</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t03.webp" alt="Karl Marx"></div><div><span class="rv-kick">Thinker profile. Marxian political economy, 1818 to 1883</span></div></div>
 ```
 
 | | |
 |---|---|
 | **Name** | Karl Marx |
-| **Lived** | 1818 to 1883 |
+| **Years** | 1818 to 1883 |
 | **Tradition** | Marxian political economy |
 | **Signature work** | Capital, Volume I, 1867 |
 
-## Angle of this review
+## Why they are famous
 
-Historical. The review places the thinker in their era and asks what still matters today.
+Marx is among the most influential and controversial thinkers in history. His critique of capitalism inspired political movements, revolutions and whole academic traditions, and it left an enduring mark on economics, sociology and history. Even economists who reject his conclusions engage with his questions about class, exploitation, accumulation, crisis and the dynamics of technological change. He remains relevant because capitalism continues to generate debates about inequality, labour and instability.
 
-## Life and context
+## Angle of this profile
 
-Karl Marx belongs to the marxian political economy tradition. Class relations, surplus value and accumulation, still influential in debates on labour and inequality.
+A biographical and critical profile. It covers the life and career, the major works, the core ideas and contributions, and then shows how to use the ideas in economic analysis today.
 
-## Main contribution
+## Career path and historical context
 
-The signature work is Capital, Volume I, 1867. Class relations, surplus value and accumulation, still influential in debates on labour and inequality.
+Born in Trier, in the Prussian Rhineland, in 1818, Marx studied law and philosophy at Bonn and Berlin and was influenced by Hegel. He worked as a journalist and editor, was expelled from Germany and lived in Paris, Brussels and finally London from 1849. With Friedrich Engels he wrote The Communist Manifesto in 1848. In London he spent years in the British Museum reading economics and wrote for newspapers including the New York Tribune, while often living in poverty and depending on Engels. He died in London in 1883.
 
-## Values and ideas defended
+## What they wrote
 
-The work reflects the concerns of its time and the questions that the marxian political economy tradition put at the centre.
+The major works are The Communist Manifesto, the Economic and Philosophic Manuscripts of 1844, the Grundrisse notebooks, A Contribution to the Critique of Political Economy in 1859, and Capital. Only the first volume of Capital appeared in his lifetime, in 1867. Volumes II and III were edited by Engels from Marx's manuscripts and published in 1885 and 1894. Theories of Surplus Value, a historical critique of earlier economists, was edited later.
 
-## Challenges and criticism
+## Core ideas
 
-Every major thinker has critics. Some assumptions have been revised or rejected by later research, which is part of how the field progresses.
+Marx argues that capitalism is based on the private ownership of the means of production, so workers must sell their labour power. Value arises from socially necessary labour time, and capitalists extract surplus value, the difference between the value workers create and the wages they receive. Competition forces capitalists to accumulate and to introduce labour-saving technology, generating a reserve army of unemployed workers that holds down wages. He predicted a tendency for the rate of profit to fall and recurrent crises. The idea of commodity fetishism describes how social relations between people appear as relations between things.
 
-## Legacy and relevance
+## Significant contributions
 
-The body of work is influential and easy to trace through primary sources. Read the original work where you can, then a modern critical introduction.
+Marx's contributions include the analysis of capital as a social relation, the study of accumulation and technical change, a theory of crises, the concept of class as an economic category, and a historical approach to economic systems. His influence extends to labour economics, development theory, world systems analysis and the study of inequality. He also contributed to the methodology of political economy by linking economic categories to historical periods.
 
-## Balance
+## Why they still matter today
 
-Influence does not mean agreement. Read critics and the historical context next to the ideas.
+Discussions of the labour share of income, automation, precarious work, platform labour, monopoly power and financialisation often draw on his ideas. The concept of the reserve army resonates with debates on informal labour markets. Many heterodox economists use Marxian categories to analyse profit rates and crises, and historians use them to study global capitalism.
+
+## Using their ideas in economic analysis
+
+An analyst can use Marxian categories to frame empirical questions about distribution. Compute the wage share and profit share of value added over time, and look for structural changes after technology adoption or reforms. Examine how the bargaining power of labour relates to unemployment and informality. In Indonesia, the concept of a reserve army can be related to the large informal sector and to the rural to urban flow of workers, and to how these affect formal wages and the effectiveness of labour regulation.
+
+## A worked case
+
+Use national accounts and labour force survey data to construct a series of the labour share of value added for manufacturing and for the whole economy. Compare with productivity growth to see whether workers have shared gains. Then look at the relationship between the informality rate and wage growth in different sectors. If productivity rises faster than wages and informality is high, the pattern is consistent with a weak bargaining position. The analysis gives a structured way to discuss distribution without predetermined conclusions.
+
+## A project you could run on Indonesian data
+
+A project could estimate sectoral profit and wage shares from the input-output tables and labour data, and relate them to indicators of market concentration and unionisation or collective agreements. The goal is to test whether sectors with more concentration and weaker labour institutions show lower labour shares. This connects a classical theme to modern data and enables policy discussion on minimum wages, collective bargaining and competition policy.
+
+## A critical assessment
+
+Critics point to several issues. The labour theory of value is difficult to sustain, and the transformation problem of converting values into prices was never satisfactorily solved on Marx's terms. The predictions of absolute impoverishment and a falling profit rate have not been borne out as simply as expected, and capitalism proved adaptable. Political movements claiming his name produced centrally planned systems with serious economic and human costs. Defenders respond that the analysis of capitalism should be separated from later politics, and that his diagnostic insights about accumulation and crises remain useful.
+
+## Where to start reading
+
+Start with the short, readable Wage Labour and Capital and Value, Price and Profit, then the opening chapters of Capital Volume I on commodities and the working day. David Harvey's lectures and Michael Heinrich's introduction offer guidance, and Joan Robinson's essays give an economist's critical view.
+
+## Questions to carry away
+
+1. How has the labour share of income moved in your country, and what explains it?
+2. What role does informality play as a reserve army in your labour market?
+3. Which of Marx's predictions do you think was most and least accurate, and why?
+
+## Verdict
+
+A thinker to be read critically and historically. Whatever your view, understanding his questions sharpens the analysis of capitalism.
 
 
 

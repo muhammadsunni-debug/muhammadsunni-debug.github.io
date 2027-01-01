@@ -3,43 +3,73 @@ title: "Milton Friedman"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t08.webp" alt="Milton Friedman"></div><div><span class="rv-kick">Profile. Monetarism</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t08.webp" alt="Milton Friedman"></div><div><span class="rv-kick">Thinker profile. Monetarism, 1912 to 2006</span></div></div>
 ```
 
 | | |
 |---|---|
 | **Name** | Milton Friedman |
-| **Lived** | 1912 to 2006 |
+| **Years** | 1912 to 2006 |
 | **Tradition** | Monetarism |
 | **Signature work** | A Monetary History of the United States, 1963 |
 
-## Angle of this review
+## Why they are famous
 
-Historical. The review places the thinker in their era and asks what still matters today.
+Friedman was the most visible advocate of free-market economics in the twentieth century, and also a rigorous empirical economist. His monetary research changed how central banks think about inflation, and his public writing and television series reached millions. He received the Nobel Memorial Prize in 1976 for his work on consumption analysis, monetary history and the complexity of stabilisation policy.
 
-## Life and context
+## Angle of this profile
 
-Milton Friedman belongs to the monetarism tradition. Monetary economics, consumption theory and the limits of discretionary policy.
+A biographical and critical profile. It covers the life and career, the major works, the core ideas and contributions, and then shows how to use the ideas in economic analysis today.
 
-## Main contribution
+## Career path and historical context
 
-The signature work is A Monetary History of the United States, 1963. Monetary economics, consumption theory and the limits of discretionary policy.
+Born in Brooklyn in 1912 to immigrant parents, Friedman studied at Rutgers and Chicago, and received his doctorate at Columbia. He worked in government during the Second World War on tax policy, and then at the National Bureau of Economic Research. In 1946 he joined the University of Chicago, where he taught until 1977 and built the Chicago school with colleagues. He advised political leaders, wrote a column in Newsweek and produced the television series Free to Choose in 1980. He died in 2006.
 
-## Values and ideas defended
+## What they wrote
 
-The work reflects the concerns of its time and the questions that the monetarism tradition put at the centre.
+His key academic works are A Theory of the Consumption Function in 1957, A Monetary History of the United States, 1867 to 1960 with Anna Schwartz in 1963, Essays in Positive Economics in 1953, and the 1968 presidential address to the American Economic Association, The Role of Monetary Policy. His popular books include Capitalism and Freedom in 1962 and Free to Choose with Rose Friedman in 1980.
 
-## Challenges and criticism
+## Core ideas
 
-Every major thinker has critics. Some assumptions have been revised or rejected by later research, which is part of how the field progresses.
+The permanent income hypothesis argues that households base consumption on expected long-run income, not current income, so temporary changes in income have smaller effects on spending. Monetarism emphasises that inflation is always and everywhere a monetary phenomenon, resulting from money supply growth faster than output. In the Monetary History, he and Schwartz argued that the Great Depression was made severe by the failure of the Federal Reserve to prevent a collapse in the money supply. His 1968 address introduced the natural rate of unemployment, and argued that there is no long-run trade-off between inflation and unemployment. He advocated rules over discretion in monetary policy.
 
-## Legacy and relevance
+## Significant contributions
 
-The body of work is influential and easy to trace through primary sources. Read the original work where you can, then a modern critical introduction.
+Friedman's contributions include the permanent income theory, the monetary analysis of inflation and depressions, the natural rate hypothesis that reshaped macroeconomics, and the methodology of positive economics. His work paved the way for inflation targeting and central bank independence, and influenced policy on education vouchers and tax. He also promoted flexible exchange rates.
 
-## Balance
+## Why they still matter today
 
-Influence does not mean agreement. Read critics and the historical context next to the ideas.
+Central banks pay close attention to inflation expectations, a development that follows from his analysis of the natural rate. The permanent income idea is built into consumption models used in forecasting. The debate on the role of money growth returned with the inflation surge after 2021, and discussions of rules versus discretion continue in monetary policy design.
+
+## Using their ideas in economic analysis
+
+An analyst can apply permanent income logic to consumption forecasting. If households see an income change as temporary, as with one-off transfers, expect a smaller spending response, and if they see it as permanent, expect a larger one. The quantity theory framework, relating money growth, velocity, prices and output, is useful for diagnosing inflation episodes. In Indonesia, the crisis of 1997 to 1998 saw inflation rise above fifty percent following large currency depreciation and monetary expansion, and later stabilisation involved a shift to inflation targeting. Comparing the policies with the monetarist view provides a good case.
+
+## A worked case
+
+Decompose household consumption growth using survey and national accounts data, and test whether consumption responds more strongly to permanent income proxies, such as long moving averages of income, than to current income. Look at how consumption responded to temporary cash transfers in 2020 and 2022 compared with wage growth. If the marginal propensity to consume out of temporary transfers is below that of permanent changes, the evidence supports the hypothesis. The result informs the design of temporary versus permanent support measures.
+
+## A project you could run on Indonesian data
+
+A project could estimate a money demand function for Indonesia and examine the stability of velocity across regimes, and test the relationship between money growth and inflation at different horizons. Another could estimate the marginal propensity to consume from different income sources using household survey panel data. Both link Friedman's tools to current issues in forecasting and policy design.
+
+## A critical assessment
+
+The monetarist experiments of the early 1980s, which targeted money growth, ran into unstable velocity and were abandoned by most central banks. Critics argue that his diagnosis of the Depression was incomplete and gave too little weight to bank failures and credit channels. His advocacy of deregulation and of a minimal state is contested, and his connections to policy in Chile under Pinochet drew controversy. Some of his claims on the natural rate have been revised as evidence on the flatness of the Phillips curve developed.
+
+## Where to start reading
+
+Read The Role of Monetary Policy, his 1968 address, and chapter 7 of A Monetary History on the Great Contraction. For consumption, read the summary of the permanent income hypothesis in macroeconomic textbooks. Capitalism and Freedom gives his policy views, and Jennifer Burns's biography offers context.
+
+## Questions to carry away
+
+1. How would the permanent income hypothesis change the design of a transfer programme?
+2. Which conditions make money growth a reliable predictor of inflation?
+3. What are the advantages and risks of rules versus discretion in monetary policy?
+
+## Verdict
+
+A rigorous empiricist and a forceful advocate. Read his academic work to understand the evidence, and his public writing as argument.
 
 
 

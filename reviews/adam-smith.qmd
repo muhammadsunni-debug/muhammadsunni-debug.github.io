@@ -3,43 +3,73 @@ title: "Adam Smith"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t01.webp" alt="Adam Smith"></div><div><span class="rv-kick">Profile. Classical economics</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t01.webp" alt="Adam Smith"></div><div><span class="rv-kick">Thinker profile. Classical economics, 1723 to 1790</span></div></div>
 ```
 
 | | |
 |---|---|
 | **Name** | Adam Smith |
-| **Lived** | 1723 to 1790 |
+| **Years** | 1723 to 1790 |
 | **Tradition** | Classical economics |
 | **Signature work** | The Wealth of Nations, 1776 |
 
-## Angle of this review
+## Why they are famous
 
-Historical. The review places the thinker in their era and asks what still matters today.
+Adam Smith is remembered as the founding figure of modern economics, and the phrase invisible hand has become shorthand for the idea that markets coordinate self-interested people. His fame is partly deserved and partly a misreading. The Wealth of Nations, published in 1776, was the first systematic account of how a commercial economy creates wealth, and it gave later economists the questions they still ask about growth, trade, wages, prices and the proper role of government. It also appeared in the same year as the American Declaration of Independence, and its attack on monopoly and colonial trade restrictions was a direct challenge to the policy orthodoxy of its time.
 
-## Life and context
+## Angle of this profile
 
-Adam Smith belongs to the classical economics tradition. Division of labour, specialisation and the conditions under which self-interest supports prosperity.
+A biographical and critical profile. It covers the life and career, the major works, the core ideas and contributions, and then shows how to use the ideas in economic analysis today.
 
-## Main contribution
+## Career path and historical context
 
-The signature work is The Wealth of Nations, 1776. Division of labour, specialisation and the conditions under which self-interest supports prosperity.
+Smith was born in 1723 in Kirkcaldy, Scotland, and studied at the University of Glasgow and then at Balliol College, Oxford. He became a lecturer in Edinburgh and later professor of moral philosophy at Glasgow, where he published The Theory of Moral Sentiments in 1759, a study of how sympathy shapes ethics. He then left the university to tutor the young Duke of Buccleuch on a tour of France, where he met physiocrats such as Quesnay and Turgot. After returning he spent about ten years writing The Wealth of Nations in Kirkcaldy. In 1778 he was appointed a commissioner of customs in Edinburgh, a practical job that gave him close knowledge of trade rules. He died in 1790.
 
-## Values and ideas defended
+## What they wrote
 
-The work reflects the concerns of its time and the questions that the classical economics tradition put at the centre.
+Two books define his reputation. The Theory of Moral Sentiments argues that moral judgement arises from imagining how an impartial spectator would see our conduct. The Wealth of Nations, in five books, covers the division of labour, the nature of capital and wages, the historical development of economies, critiques of mercantilism and physiocracy, and the duties and finances of the state. He also left lectures on jurisprudence and essays on the history of science, and ordered most of his papers burned before his death.
 
-## Challenges and criticism
+## Core ideas
 
-Every major thinker has critics. Some assumptions have been revised or rejected by later research, which is part of how the field progresses.
+The pin factory example shows how dividing a task into steps raises output per worker enormously, and Smith links the extent of division to the size of the market. Prices are explained by the cost of wages, profit and rent, and market prices gravitate around natural prices. The invisible hand appears once in each of his major books and describes how individuals pursuing their own ends can promote the public good, but only within a framework of justice and competition. He favours free trade against the mercantile system, argues that monopolies and guild restrictions harm consumers, and lays out four canons of taxation: equity, certainty, convenience and economy.
 
-## Legacy and relevance
+## Significant contributions
 
-The body of work is influential and easy to trace through primary sources. Read the original work where you can, then a modern critical introduction.
+His lasting contributions are an integrated framework for studying growth, the emphasis on productivity and specialisation as the source of wealth rather than hoards of gold, the case against trade restrictions and privileges, and a typology of public goods that the state must provide, including defence, justice, infrastructure and education. He also pioneered a historical and institutional style of analysis, linking economic change to law, politics and morals. Later schools, from classical to neoclassical and institutional, all trace lines back to him.
 
-## Balance
+## Why they still matter today
 
-Influence does not mean agreement. Read critics and the historical context next to the ideas.
+Debates about globalisation, industrial policy, competition law and the moral limits of markets can all be read as arguments with Smith. Behavioural and moral economics have revived interest in The Theory of Moral Sentiments. The tax canons are still used in public finance to judge reforms, and the link between market size and specialisation underpins modern trade and value chain analysis.
+
+## Using their ideas in economic analysis
+
+Smith's tax canons give a practical evaluation checklist for any tax measure. Score a proposal on fairness, clarity to taxpayers, ease of payment and administrative cost. The link between the extent of the market and specialisation is a way to think about economic integration, such as how better logistics and a larger domestic market enable firms to specialise and raise productivity. For Indonesia, an archipelago with high logistics costs, this connects directly to the analysis of interisland shipping costs, regional price dispersion and the reach of manufacturing clusters.
+
+## A worked case
+
+Take regional price data for a staple such as rice or cooking oil across provinces, and compute the dispersion of prices and the gap between the highest and lowest. Compare with transport costs and market access measures. Smith would predict that high transport costs fragment markets and limit specialisation. If price gaps narrow after a major port or road investment, that supports the argument. The exercise also identifies where monopolistic practices or restrictions might contribute, which is his second concern.
+
+## A project you could run on Indonesian data
+
+A project for your own data could combine Smith's two concerns. First, measure market integration using price series from the statistical agency and test whether prices across provinces move together more closely over time. Second, examine concentration in key intermediate markets such as shipping, fertiliser or flour using company registry and customs data. Report whether integration has improved where competition is stronger. The study would show how classical ideas translate into present-day competition and infrastructure policy.
+
+## A critical assessment
+
+Smith is often presented as a simple champion of laissez-faire, which is inaccurate. He supported state provision of public goods, regulation of banking in some cases, and was sceptical of merchants' influence on policy. His value theory is inconsistent, and the labour theory appears alongside a cost of production theory. Scholars debate the so-called Adam Smith problem, the apparent tension between the sympathy of The Theory of Moral Sentiments and the self-interest in The Wealth of Nations, though most now see the books as complementary. Finally, his empirical claims reflect eighteenth century conditions, so they need adaptation.
+
+## Where to start reading
+
+Begin with the opening chapters of Book I on division of labour, the market and money, then Book IV on mercantilism, and the tax chapters in Book V. Read selected chapters of The Theory of Moral Sentiments to understand the moral foundation. For modern guidance, see Jesse Norman's biography and Amartya Sen's essays on Smith.
+
+## Questions to carry away
+
+1. Which of Smith's canons does a tax in your country fail most clearly?
+2. How does market size limit specialisation in the sector you study?
+3. Where would Smith argue that government is needed even in a competitive economy?
+
+## Verdict
+
+The source of the modern conversation. Read him directly, and you will find a more nuanced thinker than the slogans suggest.
 
 
 

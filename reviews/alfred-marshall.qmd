@@ -3,43 +3,73 @@ title: "Alfred Marshall"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t04.webp" alt="Alfred Marshall"></div><div><span class="rv-kick">Profile. Neoclassical economics</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t04.webp" alt="Alfred Marshall"></div><div><span class="rv-kick">Thinker profile. Neoclassical economics, 1842 to 1924</span></div></div>
 ```
 
 | | |
 |---|---|
 | **Name** | Alfred Marshall |
-| **Lived** | 1842 to 1924 |
+| **Years** | 1842 to 1924 |
 | **Tradition** | Neoclassical economics |
 | **Signature work** | Principles of Economics, 1890 |
 
-## Angle of this review
+## Why they are famous
 
-Historical. The review places the thinker in their era and asks what still matters today.
+Marshall turned economics into a discipline with its own university programme, and his Principles of Economics became the standard textbook for decades. The supply and demand diagram that students learn in their first lecture, with its crossing curves, is largely his creation. He shaped the tools of microeconomics, including elasticity, consumer surplus and the distinction between short and long run, and he trained a generation of economists at Cambridge who spread his ideas worldwide.
 
-## Life and context
+## Angle of this profile
 
-Alfred Marshall belongs to the neoclassical economics tradition. Supply and demand, elasticity and partial equilibrium, the base of modern microeconomics.
+A biographical and critical profile. It covers the life and career, the major works, the core ideas and contributions, and then shows how to use the ideas in economic analysis today.
 
-## Main contribution
+## Career path and historical context
 
-The signature work is Principles of Economics, 1890. Supply and demand, elasticity and partial equilibrium, the base of modern microeconomics.
+Born in 1842 in London, Marshall was intended for the clergy but chose mathematics, and placed second wrangler in the Cambridge Mathematical Tripos in 1865. He turned to moral sciences and then economics, partly out of concern for poverty. He taught at Bristol and Oxford, and in 1885 became professor of political economy at Cambridge, a post he held until 1908. He married Mary Paley, a former student and economist who co-wrote The Economics of Industry. He pushed successfully for the creation of an economics tripos in 1903 and trained students such as Keynes and Pigou.
 
-## Values and ideas defended
+## What they wrote
 
-The work reflects the concerns of its time and the questions that the neoclassical economics tradition put at the centre.
+The Principles of Economics, first published in 1890 and revised through eight editions, is his central work. Other works include The Economics of Industry with Mary Paley Marshall in 1879, Industry and Trade in 1919 and Money, Credit and Commerce in 1923. He also gave evidence to government commissions on currency and trade, and wrote influential essays.
 
-## Challenges and criticism
+## Core ideas
 
-Every major thinker has critics. Some assumptions have been revised or rejected by later research, which is part of how the field progresses.
+Marshall integrated supply and demand, explaining price as determined by both cost of production and marginal utility, like the two blades of a pair of scissors. He defined price elasticity of demand, consumer surplus and producer surplus, quasi-rent and the representative firm. He distinguished market periods, short run and long run, to show how adjustment depends on time. He introduced the idea of external economies, in which clusters of firms benefit from shared suppliers, labour and knowledge, and described industrial districts in England. He used partial equilibrium analysis, holding other things constant to study one market.
 
-## Legacy and relevance
+## Significant contributions
 
-The body of work is influential and easy to trace through primary sources. Read the original work where you can, then a modern critical introduction.
+Marshall's toolkit remains the foundation of applied microeconomics. Consumer surplus underlies cost-benefit analysis, elasticity underpins tax and pricing analysis, and external economies are the basis of agglomeration theory in urban and regional economics. He also set a standard for combining mathematics with institutional knowledge, keeping the mathematics in footnotes and appendices while explaining results in words.
 
-## Balance
+## Why they still matter today
 
-Influence does not mean agreement. Read critics and the historical context next to the ideas.
+Policy analysis still relies on elasticities to predict the effects of taxes, subsidies and price changes. Agglomeration economics, explaining why firms cluster in cities and regions, is a live field, and the concepts of industrial districts are used in cluster policy. Consumer surplus concepts are used in evaluating digital goods and infrastructure.
+
+## Using their ideas in economic analysis
+
+In practice, analysts estimate price and income elasticities to simulate the effects of tax changes, subsidy reforms and price controls. The Marshallian framework gives the logic for computing deadweight loss and the incidence of a tax. For Indonesia, the response of fuel or food demand to price changes, and the distribution of the burden between consumers and producers, are typical applications. The external economies idea helps interpret furniture, textile or electronics clusters, and evaluate proposals for industrial estates.
+
+## A worked case
+
+Suppose the government considers raising the excise on a product. Estimate the price elasticity of demand from household survey or scanner data, and the supply elasticity from industry evidence. Use a simple supply-demand diagram to show how much of the tax is passed through to consumers, how much revenue is raised and how large the deadweight loss is. Repeat the calculation for high and low elasticity scenarios. The exercise shows how the same tax can have very different effects depending on elasticity, and why evidence on elasticity matters.
+
+## A project you could run on Indonesian data
+
+A project could assemble consumption data from the national socioeconomic survey to estimate a demand system for staple foods across income groups, and produce elasticities that the government can use to design subsidies. Another project could map manufacturing clusters using establishment data and test whether firms in denser clusters show higher productivity, in line with Marshall's external economies. Both use modern data to test ideas from the 1890 text.
+
+## A critical assessment
+
+Partial equilibrium ignores interactions between markets, which can matter for large policy changes. Marshall's treatment of welfare relies on the constancy of the marginal utility of money, a simplification that has been debated. His analysis of increasing returns created tension with perfect competition, as Sraffa argued in the 1920s, and the later development of imperfect competition theory addressed this. His views on gender and on the working class reflect his era and draw modern criticism.
+
+## Where to start reading
+
+Read Book III on demand and Book V on the equilibrium of supply and demand, and the chapters on industrial organisation in Book IV. Mary Paley Marshall's work and Peter Groenewegen's biography are helpful. For modern use, consult a textbook treatment of elasticities and welfare analysis.
+
+## Questions to carry away
+
+1. Which market in your country has the most uncertainty about elasticities, and how would you estimate them?
+2. How would a tax change incidence if supply were very inelastic?
+3. What evidence would show that external economies are operating in a cluster?
+
+## Verdict
+
+The architect of practical microeconomics. His tools are used daily in policy analysis, often without acknowledgement.
 
 
 

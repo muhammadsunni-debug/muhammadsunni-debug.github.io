@@ -3,43 +3,73 @@ title: "Amartya Sen"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t09.webp" alt="Amartya Sen"></div><div><span class="rv-kick">Profile. Welfare and development</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t09.webp" alt="Amartya Sen"></div><div><span class="rv-kick">Thinker profile. Welfare and development, born 1933</span></div></div>
 ```
 
 | | |
 |---|---|
 | **Name** | Amartya Sen |
-| **Lived** | Born 1933 |
+| **Years** | born 1933 |
 | **Tradition** | Welfare and development |
 | **Signature work** | Development as Freedom, 1999 |
 
-## Angle of this review
+## Why they are famous
 
-Historical. The review places the thinker in their era and asks what still matters today.
+Sen is best known for redefining how the world measures development and for showing how famines are caused by failures of entitlement and politics, not only by shortage of food. He received the Nobel Memorial Prize in 1998 for his contributions to welfare economics, and his ideas helped inspire the Human Development Index. He is also respected as a philosopher, and for combining technical work in social choice theory with humane concern for the poor.
 
-## Life and context
+## Angle of this profile
 
-Amartya Sen belongs to the welfare and development tradition. Social choice, famine analysis and the capability approach, beyond income.
+A biographical and critical profile. It covers the life and career, the major works, the core ideas and contributions, and then shows how to use the ideas in economic analysis today.
 
-## Main contribution
+## Career path and historical context
 
-The signature work is Development as Freedom, 1999. Social choice, famine analysis and the capability approach, beyond income.
+Born in 1933 in Santiniketan, in Bengal, Sen witnessed as a child the Bengal famine of 1943, which left a lasting mark on his thinking. He studied at Presidency College in Calcutta and at Trinity College, Cambridge. He has taught at Jadavpur, Delhi, the London School of Economics, Oxford and Harvard, and served as Master of Trinity College, Cambridge. He collaborated with Mahbub ul Haq on human development and with many scholars on poverty and gender. He has advised international organisations and remains active as an author.
 
-## Values and ideas defended
+## What they wrote
 
-The work reflects the concerns of its time and the questions that the welfare and development tradition put at the centre.
+Important works include Collective Choice and Social Welfare in 1970, On Economic Inequality in 1973, Poverty and Famines in 1981, Commodities and Capabilities in 1985, Development as Freedom in 1999, Rationality and Freedom in 2002, and The Idea of Justice in 2009. He also wrote with Jean Dreze on hunger and public action in India.
 
-## Challenges and criticism
+## Core ideas
 
-Every major thinker has critics. Some assumptions have been revised or rejected by later research, which is part of how the field progresses.
+In social choice, he extended Arrow's impossibility theorem and showed the tensions between individual liberty and social welfare rules. In Poverty and Famines, he argued that famines occur when people lose their entitlements to food through unemployment, price changes or collapse of their income, even when food supply is adequate. The capability approach evaluates well-being by what people can do and be. He drew attention to the missing women, estimating that millions fewer women than expected are alive due to discrimination, and argued for the importance of agency and public reasoning.
 
-## Legacy and relevance
+## Significant contributions
 
-The body of work is influential and easy to trace through primary sources. Read the original work where you can, then a modern critical introduction.
+Sen's contributions include reshaping welfare economics to take account of rights and capabilities, creating tools for measuring poverty that look beyond income, analysing famine and hunger, and strengthening the link between economics and ethics. His work underlies the Human Development Index and multidimensional poverty measures, and it has influenced policy in health, education and gender.
 
-## Balance
+## Why they still matter today
 
-Influence does not mean agreement. Read critics and the historical context next to the ideas.
+Capability measures are used by governments and international organisations, and debates on universal basic income, social protection and gender equality often refer to his work. His analysis of entitlements is cited in discussions of food security, humanitarian crises and the role of markets and the state in protecting people from shocks.
+
+## Using their ideas in economic analysis
+
+The entitlement approach suggests a structured way to analyse food insecurity. Examine what determines each group's command over food, including employment, wages, prices, transfers and access to markets, and look at how shocks affect these. For Indonesia, this can be applied to the analysis of vulnerability to food price spikes, using survey data to identify which households are exposed through low wages or reliance on purchased food. The capability lens is also helpful in evaluating programmes such as health insurance or cash transfers by asking what freedoms they expand.
+
+## A worked case
+
+Choose a recent food price increase and use household survey data to estimate real income changes by decile, taking into account the share of food in spending and whether households are net buyers or sellers of food. Identify groups where entitlements fell, and examine which programmes reached them. The analysis shows that the impact depends on household position in the market and on the effectiveness of protection, which is the central lesson of the entitlement approach.
+
+## A project you could run on Indonesian data
+
+A project could build a multidimensional poverty index for Indonesian provinces using survey data on health, education and living standards, and compare rankings with income poverty. Differences would point to where capabilities lag income. It could also examine gender gaps in capabilities, such as schooling, health and labour force participation, following Sen's concern with agency.
+
+## A critical assessment
+
+Critics say the capability approach is hard to operationalise, since capabilities are not directly observable, and selection and weighting of dimensions are contested. Some argue that his analysis of famine underplays food availability in certain cases. His work on social choice is highly abstract, and the policy implications are not always clear. Some have questioned the claim about the protective role of democracy, citing counterexamples.
+
+## Where to start reading
+
+Read the early chapters of Development as Freedom, and the essay Poverty and Famines chapter on entitlement. For an accessible overview, see Sen's Nobel lecture, and the book with Dreze, An Uncertain Glory. For social choice, read a textbook introduction.
+
+## Questions to carry away
+
+1. Which groups lost entitlements in the last price shock you studied?
+2. What capabilities are missing for women in the labour market you follow?
+3. How would you weigh different dimensions in a poverty index?
+
+## Verdict
+
+A humane and rigorous thinker. His ideas changed both how economists measure progress and what they consider progress to be.
 
 
 

@@ -3,43 +3,73 @@ title: "Friedrich A. Hayek"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t07.webp" alt="Friedrich A. Hayek"></div><div><span class="rv-kick">Profile. Austrian economics</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t07.webp" alt="Friedrich A. Hayek"></div><div><span class="rv-kick">Thinker profile. Austrian economics, 1899 to 1992</span></div></div>
 ```
 
 | | |
 |---|---|
 | **Name** | Friedrich A. Hayek |
-| **Lived** | 1899 to 1992 |
+| **Years** | 1899 to 1992 |
 | **Tradition** | Austrian economics |
 | **Signature work** | The Use of Knowledge in Society, 1945 |
 
-## Angle of this review
+## Why they are famous
 
-Historical. The review places the thinker in their era and asks what still matters today.
+Hayek is the economist most associated with the defence of free markets on the grounds of knowledge, not only efficiency. His argument that no central authority can collect the scattered knowledge that prices communicate, and therefore that central planning is doomed to fail, became a cornerstone of the case against socialist planning. He won the Nobel Memorial Prize in 1974, shared with Gunnar Myrdal, and his popular book The Road to Serfdom brought him a wide readership beyond the academy.
 
-## Life and context
+## Angle of this profile
 
-Friedrich A. Hayek belongs to the austrian economics tradition. Dispersed knowledge, price signals and the limits of central planning.
+A biographical and critical profile. It covers the life and career, the major works, the core ideas and contributions, and then shows how to use the ideas in economic analysis today.
 
-## Main contribution
+## Career path and historical context
 
-The signature work is The Use of Knowledge in Society, 1945. Dispersed knowledge, price signals and the limits of central planning.
+Born in Vienna in 1899, Hayek served in the Austro-Hungarian army in the First World War, and studied law and political science in Vienna, where he became part of the circle around Ludwig von Mises. He directed the Austrian Institute for Business Cycle Research, and in 1931 moved to the London School of Economics, where he debated Keynes. He became a British citizen in 1938, and after the war moved to the University of Chicago in 1950, later to Freiburg and Salzburg. He founded the Mont Pelerin Society in 1947. His later decades were spent writing on law, liberty and the order of society, and he died in 1992.
 
-## Values and ideas defended
+## What they wrote
 
-The work reflects the concerns of its time and the questions that the austrian economics tradition put at the centre.
+Important works include Prices and Production in 1931, The Pure Theory of Capital in 1941, The Road to Serfdom in 1944, the essay The Use of Knowledge in Society in 1945, The Constitution of Liberty in 1960, and Law, Legislation and Liberty in three volumes between 1973 and 1979. The Denationalisation of Money in 1976 proposed competition among private currencies.
 
-## Challenges and criticism
+## Core ideas
 
-Every major thinker has critics. Some assumptions have been revised or rejected by later research, which is part of how the field progresses.
+In the knowledge problem, the relevant information about preferences, resources and opportunities is dispersed among millions of people and is often tacit. Market prices aggregate and transmit this knowledge, enabling coordination without a central planner. Competition is a discovery procedure. He argued that interventions in the economy have unintended consequences and can lead to growing state control. In business cycle theory, he attributed booms and busts to credit expansion that distorts the structure of production. Spontaneous order, the idea that complex social orders can arise without design, ties his economics to his legal and political thought.
 
-## Legacy and relevance
+## Significant contributions
 
-The body of work is influential and easy to trace through primary sources. Read the original work where you can, then a modern critical introduction.
+Hayek's main contributions are the knowledge critique of central planning, the theory of spontaneous order, the analysis of the role of prices as information, and a distinctive business cycle theory. His thinking influenced the economics of information, mechanism design, and the study of institutions. His policy influence was strong among those who favoured deregulation and limited government.
 
-## Balance
+## Why they still matter today
 
-Influence does not mean agreement. Read critics and the historical context next to the ideas.
+The knowledge problem arises in debates about data-driven planning, algorithmic pricing, digital platforms and the design of regulation. Discussions about central bank communication, price controls and subsidies often turn on how much information policymakers can gather. The idea of markets as information processors informs fields from auction design to prediction markets.
+
+## Using their ideas in economic analysis
+
+The Hayekian lens is useful for evaluating price controls and administered prices. Ask what information the price would have conveyed and what decisions are distorted when it is fixed. For Indonesia, the episode of cooking oil in early 2022 provides an instructive case. A retail price ceiling was introduced to contain rising prices, and shortages and queues followed, before the policy was revised. Analysing such a case involves looking at prices, stocks, distribution and the behaviour of producers and traders. The same logic applies to subsidies for fuel, fertiliser and electricity, where administered prices affect allocation.
+
+## A worked case
+
+Collect weekly price and availability data for a regulated commodity before and after a price ceiling, along with reports on stock levels and supply chain behaviour. Examine whether prices converged to the ceiling, whether quantities sold fell, and whether informal markets emerged. Compare with changes in international prices and exports. Assess whether the policy addressed the information and incentive problem or merely suppressed the signal. The results help in designing alternatives such as targeted transfers that leave prices free.
+
+## A project you could run on Indonesian data
+
+A project could examine the impact of administered prices across several commodities, using price monitoring data from the national food price information system and import data. Estimate how often price caps are binding and how distribution responds. Another option is to study the allocation efficiency of fuel subsidies by comparing consumption patterns across regions and income groups. These studies use modern data to test the knowledge and incentive arguments.
+
+## A critical assessment
+
+Critics say Hayek underestimated market failures, such as externalities, public goods and imperfect information, and that modern computing and data give planners more capacity than he thought possible. The Road to Serfdom is criticised for overstating the slope from welfare states to totalitarianism, and many societies have combined markets with extensive social programmes. His business cycle theory lost ground to Keynesian and monetarist accounts. Some of his legal writing on spontaneous order is considered vague.
+
+## Where to start reading
+
+Read The Use of Knowledge in Society, a short and accessible essay, then selected chapters of The Road to Serfdom. Bruce Caldwell's Hayek's Challenge is a scholarly introduction. To see the contrast with Keynes, read the Hayek and Keynes debate summarised in Nicholas Wapshott's Keynes Hayek.
+
+## Questions to carry away
+
+1. Which price controls in your country suppress information that policymakers need?
+2. Can modern data make centralised allocation work better than Hayek allowed?
+3. Where is market knowledge most tacit and hardest to capture in regulation?
+
+## Verdict
+
+A powerful critic of overconfident planning. Use his insight on knowledge alongside evidence on market failure.
 
 
 

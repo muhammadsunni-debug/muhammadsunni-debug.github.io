@@ -3,43 +3,73 @@ title: "David Ricardo"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t02.webp" alt="David Ricardo"></div><div><span class="rv-kick">Profile. Classical economics</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t02.webp" alt="David Ricardo"></div><div><span class="rv-kick">Thinker profile. Classical economics, 1772 to 1823</span></div></div>
 ```
 
 | | |
 |---|---|
 | **Name** | David Ricardo |
-| **Lived** | 1772 to 1823 |
+| **Years** | 1772 to 1823 |
 | **Tradition** | Classical economics |
 | **Signature work** | Principles of Political Economy and Taxation, 1817 |
 
-## Angle of this review
+## Why they are famous
 
-Historical. The review places the thinker in their era and asks what still matters today.
+Ricardo is the economist who gave trade theory its most famous insight, comparative advantage. The idea that two countries can both gain from trade even if one is more efficient at producing everything remains one of the most counterintuitive and powerful results in economics. He also founded the analytical style, based on abstract models and deductive reasoning, that later economists adopted. Among classical economists he was the great theorist, and his arguments shaped debates on the Corn Laws, rent, taxation and money.
 
-## Life and context
+## Angle of this profile
 
-David Ricardo belongs to the classical economics tradition. Comparative advantage and the gains from specialisation across countries.
+A biographical and critical profile. It covers the life and career, the major works, the core ideas and contributions, and then shows how to use the ideas in economic analysis today.
 
-## Main contribution
+## Career path and historical context
 
-The signature work is Principles of Political Economy and Taxation, 1817. Comparative advantage and the gains from specialisation across countries.
+Born in London in 1772 into a Sephardic Jewish family of stockbrokers, Ricardo started working with his father at 14. After marrying outside his faith he broke with his family, and established himself independently as a broker and loan contractor. He made a large fortune by the time he was in his early forties, helped by his skill in the government bond market around the Battle of Waterloo. He retired from business to read and write, was inspired by The Wealth of Nations, and joined debates on the bullion controversy. He became a member of Parliament in 1819 and died in 1823 at age 51.
 
-## Values and ideas defended
+## What they wrote
 
-The work reflects the concerns of its time and the questions that the classical economics tradition put at the centre.
+His major work is On the Principles of Political Economy and Taxation, published in 1817. Earlier he wrote The High Price of Bullion, which argued that inflation resulted from the over-issue of bank notes, and An Essay on the Influence of a Low Price of Corn on the Profits of Stock in 1815. He also wrote pamphlets on banking and funding, and extensive letters with Malthus, Say and others.
 
-## Challenges and criticism
+## Core ideas
 
-Every major thinker has critics. Some assumptions have been revised or rejected by later research, which is part of how the field progresses.
+Comparative advantage is the core. In his example, England and Portugal both produce cloth and wine. Portugal is better at both, but the relative costs differ, so it pays Portugal to specialise in wine and England in cloth, and both end up with more. His theory of rent says that rent arises because land varies in fertility, and the marginal land determines the price of corn. He argued that as population grows and cultivation extends to poorer land, landlords gain while profits fall. The labour theory of value, with some qualifications, underpinned his analysis of distribution among wages, profits and rent.
 
-## Legacy and relevance
+## Significant contributions
 
-The body of work is influential and easy to trace through primary sources. Read the original work where you can, then a modern critical introduction.
+Ricardo's contributions include the theory of comparative advantage, the marginal analysis of rent, the model of distribution among classes, and the argument for monetary discipline. His work also introduced the method of building a simplified model and drawing rigorous conclusions, which is how modern theory operates. The idea now known as Ricardian equivalence, that debt-financed tax cuts may not stimulate demand because households anticipate future taxes, is named after a passage he discussed though he doubted its practical force.
 
-## Balance
+## Why they still matter today
 
-Influence does not mean agreement. Read critics and the historical context next to the ideas.
+Comparative advantage remains the starting point of international trade analysis, and it is invoked in debates on tariffs, trade wars and supply chain relocation. Modern quantitative trade models, such as those of Eaton and Kortum, are Ricardian in structure. The rent concept also appears in natural resource economics and urban economics.
+
+## Using their ideas in economic analysis
+
+An analyst can turn comparative advantage into a measurable diagnostic. Revealed comparative advantage indices, such as Balassa's, compare a country's export share in a product with the world's. Tracking changes over time shows which sectors are gaining competitiveness. For Indonesia, analysis of revealed comparative advantage in palm oil, coal, nickel products, apparel and electronics can inform industrial strategy. The rent concept applies to resource sectors, where windfalls above the cost of extraction raise the question of who captures them and how they are taxed.
+
+## A worked case
+
+Calculate Balassa indices for Indonesia's main export categories over two decades using trade data at a detailed product level. Identify products whose index has risen above one, those that have fallen and those that are stable. Compare with wages and productivity. If a sector gains advantage as costs fall relative to partners, it follows the Ricardian logic. If advantage relies on natural resources, consider the rent perspective and how revenue is shared. The results can be presented in a chart that highlights shifts in the export structure.
+
+## A project you could run on Indonesian data
+
+A longer project could estimate a simple Ricardian model of trade using industry-level productivity data for Indonesia and its main partners, following the approach of Costinot, Donaldson and Komunjer. This requires productivity measures and trade flows by industry, and it lets you simulate how changes in tariffs or productivity would shift specialisation. Even a partial exercise that compares relative productivity with export shares would show whether patterns of specialisation are consistent with comparative advantage.
+
+## A critical assessment
+
+Critics note that Ricardo's model assumes full employment, fixed factors, no transport costs and the immobility of capital, which limit its realism. It ignores adjustment costs for workers and regions, economies of scale, and dynamic learning effects, which later trade theories and critics such as List and Chang emphasised. The labour theory of value was abandoned by later economists. Empirical tests find Ricardian patterns in the data but also show that factor endowments and scale matter.
+
+## Where to start reading
+
+Read chapter 7 of the Principles on foreign trade, where comparative advantage is presented, and chapter 2 on rent. For background, read the bullion essays. Modern expositions by Krugman and Obstfeld in trade textbooks and the paper by Eaton and Kortum give the contemporary version.
+
+## Questions to carry away
+
+1. Which sector in your country has a revealed comparative advantage that is rising, and why?
+2. Who gains and who loses when a country specialises according to comparative advantage?
+3. How would dynamic learning change the conclusion of the simple model?
+
+## Verdict
+
+A master of abstraction whose central insight endures. Read him for the logic, and pair him with modern evidence on adjustment costs.
 
 
 

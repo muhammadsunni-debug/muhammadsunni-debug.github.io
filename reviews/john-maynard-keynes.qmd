@@ -3,43 +3,73 @@ title: "John Maynard Keynes"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t05.webp" alt="John Maynard Keynes"></div><div><span class="rv-kick">Profile. Keynesian macroeconomics</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t05.webp" alt="John Maynard Keynes"></div><div><span class="rv-kick">Thinker profile. Keynesian macroeconomics, 1883 to 1946</span></div></div>
 ```
 
 | | |
 |---|---|
 | **Name** | John Maynard Keynes |
-| **Lived** | 1883 to 1946 |
+| **Years** | 1883 to 1946 |
 | **Tradition** | Keynesian macroeconomics |
 | **Signature work** | The General Theory, 1936 |
 
-## Angle of this review
+## Why they are famous
 
-Historical. The review places the thinker in their era and asks what still matters today.
+Keynes is the economist whose ideas changed how governments respond to recessions. Before him, the dominant view held that markets would restore full employment on their own. After the Great Depression, his argument that insufficient aggregate demand could leave an economy stuck far below capacity, and that government spending could help, shaped policy in much of the world and created modern macroeconomics. He was also a public figure, an adviser to governments, a negotiator at Bretton Woods and a member of the Bloomsbury circle.
 
-## Life and context
+## Angle of this profile
 
-John Maynard Keynes belongs to the keynesian macroeconomics tradition. Aggregate demand and the role of stabilisation policy.
+A biographical and critical profile. It covers the life and career, the major works, the core ideas and contributions, and then shows how to use the ideas in economic analysis today.
 
-## Main contribution
+## Career path and historical context
 
-The signature work is The General Theory, 1936. Aggregate demand and the role of stabilisation policy.
+Born in Cambridge in 1883, Keynes studied mathematics and then economics at King's College. He worked at the India Office and wrote Indian Currency and Finance in 1913. During the First World War he worked at the Treasury, and represented it at the Paris Peace Conference, resigning in protest at the terms and writing The Economic Consequences of the Peace in 1919, which made him famous. He returned to Cambridge, managed investments for his college, ran an insurance company and speculated in currencies. In the 1930s he developed his theory, and during the Second World War he advised the Treasury and led British negotiations at Bretton Woods in 1944. He died in 1946.
 
-## Values and ideas defended
+## What they wrote
 
-The work reflects the concerns of its time and the questions that the keynesian macroeconomics tradition put at the centre.
+Major works are The Economic Consequences of the Peace in 1919, A Tract on Monetary Reform in 1923, A Treatise on Probability in 1921, A Treatise on Money in 1930 and The General Theory of Employment, Interest and Money in 1936. He also wrote essays, including Economic Possibilities for our Grandchildren and The End of Laissez-Faire, and many articles and memoranda on policy.
 
-## Challenges and criticism
+## Core ideas
 
-Every major thinker has critics. Some assumptions have been revised or rejected by later research, which is part of how the field progresses.
+The General Theory argues that output and employment are determined by effective demand, the total spending in the economy. Consumption depends on income, investment depends on expectations and the interest rate, and expectations are subject to animal spirits. Because saving and investment are done by different people, the economy can settle at an equilibrium with involuntary unemployment. The multiplier shows how an initial change in spending leads to a larger change in income. Liquidity preference explains interest rates as the price of giving up liquidity. The paradox of thrift says that if everyone saves more, total income falls.
 
-## Legacy and relevance
+## Significant contributions
 
-The body of work is influential and easy to trace through primary sources. Read the original work where you can, then a modern critical introduction.
+Keynes established macroeconomics as the study of aggregate demand and unemployment, and justified counter-cyclical fiscal policy. His influence shaped national accounts, since the framework needed data on aggregate components, and it influenced the Bretton Woods system. He also contributed to probability theory and to the understanding of uncertainty, which he distinguished from measurable risk.
 
-## Balance
+## Why they still matter today
 
-Influence does not mean agreement. Read critics and the historical context next to the ideas.
+The responses to the 2008 financial crisis and the 2020 pandemic used Keynesian reasoning, with large fiscal and monetary support. Debates continue on fiscal multipliers, the limits of monetary policy near the zero lower bound, the role of uncertainty, and whether large debt constrains stabilisation. Post-Keynesian and New Keynesian economists continue to develop his ideas.
+
+## Using their ideas in economic analysis
+
+Analysts use the multiplier concept to estimate the effect of fiscal measures on output, for example by calibrating with national data or by using results from empirical studies. The idea of an output gap, the difference between actual and potential output, helps judge whether demand support is warranted. For Indonesia, stimulus packages in 2009 and 2020 provide cases for examining how spending and tax measures translated into output. Liquidity preference is relevant for understanding how interest rates and risk premia affect investment and the transmission of monetary policy.
+
+## A worked case
+
+Gather data on a stimulus episode, including the size and composition of fiscal measures and their timing. Compare the path of GDP, consumption and investment with a counterfactual from a forecast made before the episode or with a comparison group of countries. Estimate implied multipliers for different types of spending, such as social assistance and infrastructure. Discuss why estimates differ, including slack, import leakage, crowding out and implementation lags. The analysis shows how theory guides empirical evaluation.
+
+## A project you could run on Indonesian data
+
+A useful project is to estimate fiscal multipliers for Indonesia using a structural VAR or local projections with quarterly data on spending, revenue and output, and compare results across spending categories. Another is to build an output gap series using a production function approach and a filter, and relate it to inflation and the policy rate. Both connect Keynes's framework to the data analysis of fiscal and monetary policy.
+
+## A critical assessment
+
+Critics from the monetarist and rational expectations schools argued that Keynesian models could not explain the stagflation of the 1970s and that agents anticipate policy. The Lucas critique challenged the stability of the estimated relationships. Concerns about debt, political bias toward deficits and implementation lags limit the practical use of discretionary fiscal policy. Some scholars argue that later Keynesian synthesis models, such as IS-LM, lost important elements of his work on uncertainty and expectations.
+
+## Where to start reading
+
+Read the short essay Economic Possibilities for our Grandchildren, then chapters 3, 8 to 10 and 12 and 24 of The General Theory. Robert Skidelsky's biography and Axel Leijonhufvud's essays help in interpretation. For modern evidence on multipliers, read work by Ramey and by Blanchard and Leigh.
+
+## Questions to carry away
+
+1. What evidence would show that a fiscal stimulus was too small or too large?
+2. How should policymakers weigh demand support against debt sustainability?
+3. Where do animal spirits appear in the investment data you follow?
+
+## Verdict
+
+The founder of macroeconomics as we know it. Read him for the framework and for the reminder that uncertainty matters.
 
 
 

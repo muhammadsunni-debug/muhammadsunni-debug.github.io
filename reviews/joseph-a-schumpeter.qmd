@@ -3,43 +3,73 @@ title: "Joseph A. Schumpeter"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t06.webp" alt="Joseph A. Schumpeter"></div><div><span class="rv-kick">Profile. Evolutionary economics</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t06.webp" alt="Joseph A. Schumpeter"></div><div><span class="rv-kick">Thinker profile. Evolutionary economics, 1883 to 1950</span></div></div>
 ```
 
 | | |
 |---|---|
 | **Name** | Joseph A. Schumpeter |
-| **Lived** | 1883 to 1950 |
+| **Years** | 1883 to 1950 |
 | **Tradition** | Evolutionary economics |
 | **Signature work** | Capitalism, Socialism and Democracy, 1942 |
 
-## Angle of this review
+## Why they are famous
 
-Historical. The review places the thinker in their era and asks what still matters today.
+Schumpeter is the economist of innovation. While most of his contemporaries analysed how economies settle into equilibrium, he insisted that the essence of capitalism is change, driven by entrepreneurs who introduce new products, methods and organisations and destroy old ones. The phrase creative destruction, which he made famous, has become part of the language of business and policy, and it frames debates about start-ups, disruption and the future of work.
 
-## Life and context
+## Angle of this profile
 
-Joseph A. Schumpeter belongs to the evolutionary economics tradition. Creative destruction, entrepreneurship and innovation-driven growth.
+A biographical and critical profile. It covers the life and career, the major works, the core ideas and contributions, and then shows how to use the ideas in economic analysis today.
 
-## Main contribution
+## Career path and historical context
 
-The signature work is Capitalism, Socialism and Democracy, 1942. Creative destruction, entrepreneurship and innovation-driven growth.
+Born in 1883 in Triesch, in what is now the Czech Republic, Schumpeter studied law and economics in Vienna and was part of the circle around the Austrian school. He held professorships in Czernowitz and Graz, served briefly as finance minister of Austria in 1919 and 1920, and worked as a bank president in Vienna until the bank failed in 1924. He then taught at Bonn, and from 1932 at Harvard, where he remained until his death in 1950. He was a flamboyant figure who wanted to be known as the best horseman, lover and economist in Vienna, although he joked that he had only achieved two of these.
 
-## Values and ideas defended
+## What they wrote
 
-The work reflects the concerns of its time and the questions that the evolutionary economics tradition put at the centre.
+His major works include The Theory of Economic Development in 1911, Business Cycles in 1939, Capitalism, Socialism and Democracy in 1942 and the posthumous History of Economic Analysis in 1954. Capitalism, Socialism and Democracy was his most widely read book and includes the chapter on creative destruction and his prediction that capitalism would decay because of its own success.
 
-## Challenges and criticism
+## Core ideas
 
-Every major thinker has critics. Some assumptions have been revised or rejected by later research, which is part of how the field progresses.
+In a static circular flow, an economy repeats itself. Development arises when entrepreneurs break the circle by introducing innovations, financed by credit. He identified five forms of innovation, namely new products, new production methods, new markets, new sources of supply and new forms of organisation. Profits reward innovators temporarily until imitators compete them away, which generates waves of investment and cycles. Creative destruction is the process by which new firms displace old ones. He also argued that large firms with market power could be engines of innovation, because they have the resources and the incentive to invest in research.
 
-## Legacy and relevance
+## Significant contributions
 
-The body of work is influential and easy to trace through primary sources. Read the original work where you can, then a modern critical introduction.
+Schumpeter put innovation and entrepreneurship at the centre of economic analysis, and created the basis for modern growth theory driven by research and development. His ideas on long waves of technological change influenced studies of industrial revolutions. He also offered an early analysis of the relationship between competition and innovation, a theme still central in industrial organisation and in antitrust debates.
 
-## Balance
+## Why they still matter today
 
-Influence does not mean agreement. Read critics and the historical context next to the ideas.
+Schumpeterian growth theory, developed by Aghion and Howitt, formalises creative destruction and explains how competition, entry and exit shape productivity. The 2025 Nobel Memorial Prize in economics recognised work on innovation-driven growth, including the contributions of Aghion and Howitt together with Mokyr. Policy discussions on start-ups, venture capital, digital platforms and the effects of artificial intelligence draw on his concepts.
+
+## Using their ideas in economic analysis
+
+An analyst can use Schumpeterian concepts to examine firm dynamics. Measure entry and exit rates, the reallocation of employment between firms, and the productivity gap between leaders and laggards. Assess whether policies such as subsidies for incumbent firms or barriers to entry slow creative destruction. In Indonesia, the rise of digital platforms and start-ups provides a live case of entrepreneurial entry, and the decline of some traditional retail or transport firms shows displacement. Evaluating regulation of platforms through this lens means asking whether it protects competition and innovation or shields incumbents.
+
+## A worked case
+
+Use firm registry or economic census data to compute the annual rates of firm entry and exit by sector, and the share of employment in new firms. Compare with productivity growth in the sector. If sectors with high churn show faster productivity growth, it supports the Schumpeterian account. Investigate sectors with low churn and high concentration, and examine whether barriers such as licensing, or preferential access to credit, are involved. The results can guide regulatory reform priorities.
+
+## A project you could run on Indonesian data
+
+A project could analyse the economic census and company registry to build a panel of firms, and estimate the contribution of entry, exit and reallocation to aggregate productivity growth using a standard decomposition. Another could examine the innovation output of start-ups by region and the availability of venture finance. Both link Schumpeter's ideas to measurable indicators of dynamism.
+
+## A critical assessment
+
+Critics note that his claim that large monopolistic firms are more innovative has mixed empirical support, with evidence of an inverted U relation between competition and innovation. His prediction that capitalism would be overtaken by socialism as bureaucratised firms replaced entrepreneurs did not come to pass. His writing is less formal than the mainstream, and some ideas, such as long wave cycles, lack robust statistical support. Creative destruction also has costs for displaced workers and regions, which he acknowledged but did not analyse in detail.
+
+## Where to start reading
+
+Start with chapters 7 and 8 of Capitalism, Socialism and Democracy on creative destruction and monopolistic practices, and then the first chapter of The Theory of Economic Development. Thomas McCraw's biography Prophet of Innovation gives an engaging overview, and Aghion, Antonin and Bunel's book The Power of Creative Destruction presents the modern view.
+
+## Questions to carry away
+
+1. Which industries in your country are undergoing creative destruction, and who are the losers?
+2. How should policy help displaced workers without slowing innovation?
+3. What data would show whether incumbents block entry?
+
+## Verdict
+
+The great theorist of dynamism. His work is essential for anyone studying growth as a process of change.
 
 
 

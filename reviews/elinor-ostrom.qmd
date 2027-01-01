@@ -3,43 +3,73 @@ title: "Elinor Ostrom"
 ---
 
 ```{=html}
-<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t10.webp" alt="Elinor Ostrom"></div><div><span class="rv-kick">Profile. Institutional economics</span></div></div>
+<div class="rv-head"><div class="rv-hero-img"><img src="../images/lib/t10.webp" alt="Elinor Ostrom"></div><div><span class="rv-kick">Thinker profile. Institutional economics, 1933 to 2012</span></div></div>
 ```
 
 | | |
 |---|---|
 | **Name** | Elinor Ostrom |
-| **Lived** | 1933 to 2012 |
+| **Years** | 1933 to 2012 |
 | **Tradition** | Institutional economics |
 | **Signature work** | Governing the Commons, 1990 |
 
-## Angle of this review
+## Why they are famous
 
-Historical. The review places the thinker in their era and asks what still matters today.
+Ostrom was the first woman to win the Nobel Memorial Prize in economics, in 2009, which she shared with Oliver Williamson. She received it for showing, through decades of field and comparative research, that communities can manage shared resources such as fisheries, forests and irrigation systems without either privatisation or central control. Her work overturned the belief that the tragedy of the commons is inevitable, and gave policymakers a practical evidence base for community governance.
 
-## Life and context
+## Angle of this profile
 
-Elinor Ostrom belongs to the institutional economics tradition. How communities govern shared resources through effective institutions.
+A biographical and critical profile. It covers the life and career, the major works, the core ideas and contributions, and then shows how to use the ideas in economic analysis today.
 
-## Main contribution
+## Career path and historical context
 
-The signature work is Governing the Commons, 1990. How communities govern shared resources through effective institutions.
+Born in Los Angeles in 1933, Ostrom studied political science at UCLA and received her doctorate in 1965, at a time when few women entered the field. With her husband Vincent Ostrom she joined Indiana University, where they founded the Workshop in Political Theory and Policy Analysis. Her early research studied police services and water governance in California. She later led comparative studies of common pool resources around the world, and helped build databases of case studies. She continued to work until her death in 2012.
 
-## Values and ideas defended
+## What they wrote
 
-The work reflects the concerns of its time and the questions that the institutional economics tradition put at the centre.
+Her main book is Governing the Commons: The Evolution of Institutions for Collective Action, published in 1990. Other works include Rules, Games and Common-Pool Resources in 1994 with Gardner and Walker, Understanding Institutional Diversity in 2005, and many articles, including a 2009 Science paper on a general framework for analysing sustainability of social-ecological systems.
 
-## Challenges and criticism
+## Core ideas
 
-Every major thinker has critics. Some assumptions have been revised or rejected by later research, which is part of how the field progresses.
+Against Garrett Hardin's tragedy of the commons and the prisoner's dilemma models, she showed empirically that many communities have sustained shared resources for centuries through rules they designed, using cases such as Swiss alpine meadows, Japanese mountain commons, Spanish irrigation systems and Philippine irrigation communities. She identified design principles that characterise successful arrangements, including clearly defined boundaries, rules matched to local conditions, participation of users in rule-making, monitoring, graduated sanctions, accessible conflict resolution, recognition of rights to organise, and nested governance for larger systems.
 
-## Legacy and relevance
+## Significant contributions
 
-The body of work is influential and easy to trace through primary sources. Read the original work where you can, then a modern critical introduction.
+Ostrom's contributions include the empirical study of collective action, the design principles for commons, the institutional analysis and development framework, and the concept of polycentric governance, in which multiple overlapping centres of decision making interact. Her work bridged economics, political science and anthropology, and expanded the range of institutions that economics takes seriously beyond markets and states.
 
-## Balance
+## Why they still matter today
 
-Influence does not mean agreement. Read critics and the historical context next to the ideas.
+Her ideas inform community forestry, fisheries management, water user associations, and discussions of digital commons and climate governance. Debates on how to manage global commons, such as the atmosphere, use her insights on trust, monitoring and nested institutions.
+
+## Using their ideas in economic analysis
+
+Analysts can use her design principles as an assessment checklist for community-based natural resource programmes. Score each programme on boundaries, participation, monitoring, sanctions and conflict resolution, and compare with outcomes such as resource condition and compliance. Indonesia offers rich cases, including the Balinese subak irrigation systems, customary forest governance under adat arrangements, and traditional marine management such as sasi in Maluku. Evaluating programmes such as village forest and social forestry schemes with this framework can identify which features are missing.
+
+## A worked case
+
+Select several social forestry or village forest groups and collect data on their rules, membership, monitoring arrangements and enforcement, along with satellite measures of forest cover or local reports. Score each group against the design principles and test whether higher scores correlate with better forest outcomes and with lower conflict. Interpret cautiously, since selection and local conditions matter. The results can guide support to groups, such as strengthening monitoring where it is weak.
+
+## A project you could run on Indonesian data
+
+A more ambitious project could compile a database of community-managed irrigation or forest groups from government and NGO records, code institutional features using the design principles, and relate them to outcomes measured by remote sensing and survey data. It could also compare governance arrangements before and after land tenure reforms. The work would contribute evidence on what makes community management effective in the Indonesian context.
+
+## A critical assessment
+
+Critics point out that the design principles are not a guaranteed recipe, since success also depends on resource characteristics, group size, markets and political context. Many of the case studies come from small, stable communities, and it is less clear that the lessons scale to large, heterogeneous groups or to global problems. Some argue that external pressures, such as commercial markets, can overwhelm local institutions. Ostrom herself stressed that there are no panaceas, and advocated diagnosis of each case.
+
+## Where to start reading
+
+Read the first three chapters of Governing the Commons for the argument and design principles, and her Nobel lecture Beyond Markets and States. For a modern framework, read the 2009 Science paper. Michael McGinnis's edited volumes and the Bloomington school literature give further depth.
+
+## Questions to carry away
+
+1. Which community-managed resource in your country is best governed, and what rules explain it?
+2. What is the role of the state in supporting, not replacing, local institutions?
+3. How would you measure whether monitoring and sanctions are effective?
+
+## Verdict
+
+A pioneering empirical institutionalist. She showed that cooperation is not a miracle but a problem that communities can solve with good design.
 
 
 
