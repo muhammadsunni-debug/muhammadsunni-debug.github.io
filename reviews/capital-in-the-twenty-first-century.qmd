@@ -30,6 +30,10 @@ The book argues that when the rate of return on capital, r, exceeds the growth r
 
 The book is organised into parts on income and capital, the dynamics of the capital-income ratio, the structure of inequality, and proposals for regulating capital. It presents large amounts of data through simple charts and supplements them with literary references from Austen and Balzac that illustrate what wealth meant in the past. The online data appendix and the World Inequality Database that grew from this work are valuable resources.
 
+## Key ideas to know
+
+Crucial concepts are the capital-to-income ratio, often denoted beta, which measures the stock of wealth relative to annual national income. The return on capital, r, and the growth rate, g, are the two rates whose relation drives the argument. Top income shares measure the fraction of income going to groups such as the top 1 percent. The labour share is the portion of national income paid to labour. Inheritance flows describe the amount of wealth received through bequests. Understanding these concepts lets you follow the data and evaluate the critiques.
+
 ## Why it still matters today
 
 Inequality, taxation of high wealth and inheritance, and the labour share of income remain prominent topics. The data infrastructure the project created is widely used for cross-country comparison. The book also informs debates on automation, market power and the distribution of gains from growth.
@@ -42,9 +46,17 @@ Analysts can use the framework in several ways. First, use top income share and 
 
 Construct a simple comparison. Gather recent average returns on a broad asset class, such as equities or bonds, and the growth rate of nominal GDP over the same period. Compare the gap with the book's claim, and consider that returns are taxed and that returns to small savers differ from returns to large ones. Then gather data on wealth concentration from whatever sources exist, such as property records or rich lists, and ask how the gap might translate into shares over time. The exercise reveals how sensitive the conclusion is to assumptions, which is itself a central part of the debate.
 
+## A project you could run on Indonesian data
+
+An Indonesian exercise is to triangulate inequality measures. Compare survey-based Gini coefficients and decile shares with estimates that adjust for the top using tax or rich list data, as done by the World Inequality Database and by academic studies. Document the differences, and explain the sources of gaps. Then examine the structure of taxation on capital, property and inheritance, and estimate the potential revenue from reforms using available data on asset values. Present the result as a range, with explicit assumptions, and identify the data improvements that would narrow the range, such as better linking of tax and property records.
+
 ## A critical assessment
 
 Critics raise several points. Matthew Rognlie argued that much of the rise in capital's share reflects housing and depreciation, so net returns are less striking. Acemoglu and Robinson criticise the lack of an institutional mechanism, and others note that r greater than g is not a law. Data for many countries are sparse, and the proposal for a global wealth tax is seen as politically unrealistic. Some economists also argue that the savings and growth response of the economy is more complex than the simple dynamics suggest.
+
+## What research since then has shown
+
+The book has been examined closely. Rognlie's analysis suggests that the rise in capital's share after 1970 is concentrated in housing and partly reflects depreciation, so net returns have not risen as claimed. Studies by Gabaix, Lasry, Lions and Moll on the dynamics of the income distribution emphasise shocks to returns and the speed of transition. Evidence on wealth inequality has been expanded by the World Inequality Database and by new administrative studies, with Saez and Zucman estimating high concentration in the United States. Other scholars dispute the reliability of tax data in some countries. The debate has refined understanding of mechanisms even where the headline law has been questioned.
 
 ## Who should read it and what to read next
 

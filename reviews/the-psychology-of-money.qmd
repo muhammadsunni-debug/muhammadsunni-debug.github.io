@@ -30,6 +30,10 @@ The main claim is that financial outcomes depend less on intelligence than on be
 
 The book has about twenty short chapters, each centred on a theme and illustrated with anecdotes from finance and history. It is not a technical book and does not give investment recommendations. Its tone is reflective, and the chapters can be read in any order.
 
+## Key ideas to know
+
+The recurring ideas include compounding, in which returns generate further returns over long horizons. Survivorship bias means we see the winners and forget the many who failed. Tail events are rare outcomes that account for a large share of results. Margin of safety means leaving room for error. Reasonable versus rational distinguishes choices that fit a person's circumstances from those that maximise expected value in a model. Enough refers to knowing when additional risk is not worth taking. These ideas align with behavioural research, though presented in everyday language.
+
 ## Why it still matters today
 
 The book resonates in an era of easy retail trading, social media finance and volatile assets. Many new investors entered markets in recent years, and the book's warnings about overconfidence, herd behaviour and the role of luck are timely.
@@ -42,9 +46,17 @@ For economists, it offers a bridge between behavioural finance research and prac
 
 Consider using transaction data on retail investors if accessible, or survey evidence. Look at how trading frequency, holding periods and asset choices change after large market moves, and whether newer investors behave differently from experienced ones. Compare with the book's claims on patience and risk. A finding that trading spikes after sharp rises and that returns are lower for frequent traders would match the behavioural account and could motivate disclosure or education measures.
 
+## A project you could run on Indonesian data
+
+For Indonesian analysis, examine the growth of retail participation in capital markets. Collect data on the number of investors by age and region, average account size, trading frequency and product mix, and compare with market returns over the same period. Examine whether participation is concentrated among young investors and whether inflows respond to momentum. Then look at the design of products and platforms, including default settings, risk warnings and minimum investment sizes. Use the behavioural concepts in the book to propose safeguards, such as cooling-off features, that could protect new investors without limiting access.
+
 ## A critical assessment
 
 The book is anecdotal, based on a few well-known examples, and it mostly reflects the American context and experience of a long bull market. It lacks systematic evidence and does not address structural issues such as inequality of access to financial products. Some advice, such as focusing on savings rates, is easier for those with higher incomes. Readers should treat it as a source of hypotheses and reflection, not as a scientific study.
+
+## What research since then has shown
+
+The behavioural finance literature supports many of the book's themes. Barber and Odean found that individual investors who trade frequently earn lower returns, and Benartzi and Thaler documented myopic loss aversion. Studies show that personal experience with inflation and market returns shapes risk taking decades later, as in work by Malmendier and Nagel, which supports Housel's point about life history. Research on financial literacy finds that knowledge matters but behaviour is influenced by defaults and frictions. Consequently, policy relies on design, such as automatic enrolment, as much as on education.
 
 ## Who should read it and what to read next
 

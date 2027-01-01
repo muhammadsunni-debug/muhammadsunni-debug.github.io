@@ -30,6 +30,10 @@ Collier argues that these countries are caught in one or more traps. The conflic
 
 After diagnosing the traps, the book proposes a set of instruments that go beyond aid. They include targeted military intervention in extreme cases, international charters and laws to improve governance and resource transparency, and trade policies that help the poorest countries enter global markets. The style is direct, with data-driven claims and short case studies, and it is written to be read by policymakers and general readers.
 
+## Key ideas to know
+
+Learn four terms. Conflict trap refers to the way civil war raises the likelihood of further war by destroying institutions and incomes. Resource curse is the tendency for resource-rich countries to grow slowly or to suffer weak institutions, though the evidence is mixed. Dutch disease describes how a resource boom appreciates the real exchange rate and hurts other tradable sectors. Governance trap covers a persistent failure of public institutions that sustains itself because elites benefit. These terms connect the book to a broad literature and to everyday policy discussion.
+
 ## Why it still matters today
 
 The traps framework remains a useful starting point for thinking about fragile states, commodity dependence and conflict-affected economies. Current debates about critical minerals, resource nationalism and transparency initiatives are modern versions of the questions Collier raised.
@@ -42,9 +46,17 @@ In analysis, the book offers a classification tool. Before studying a low-income
 
 Try the framework on a resource-exporting economy. Begin with the trap checklist. Is there a history of conflict or elevated political risk. How large are resource rents as a share of government revenue and exports. Are trade routes dependent on neighbours. How strong are budget institutions and the rule of law. Next, examine how the government used windfalls. Did it save part through a fund, invest in infrastructure and human capital, or increase recurrent spending that became hard to reverse. Finally, look at diversification indicators over time, such as the share of non-resource exports and the growth of manufacturing. A comparison of Indonesia's use of the 1970s oil windfall with a resource-dependent fragile state shows how policy choices, not just resource endowments, shape outcomes. It also gives a benchmark for evaluating modern resource policies.
 
+## A project you could run on Indonesian data
+
+For Indonesia the book is best used as a comparative lens on resource policy. Gather a timeline of major resource windfalls, including the oil boom of the 1970s, the coal and palm oil booms of the 2000s and the recent nickel expansion. For each, record what happened to the real exchange rate, the share of resource revenue in the budget, spending composition, and the growth of non-resource tradables. Compare with the outcomes described in the book for fragile states. Then examine the governance safeguards, such as revenue sharing rules, transparency initiatives and audit arrangements, and ask whether they match the policies Collier recommends. The result is a structured comparison that informs current debates on mineral policy.
+
 ## A critical assessment
 
 The book has been criticised for grouping very different countries under one label, since the bottom billion changes over time and many of the countries have since grown. Critics also question some causal claims, such as the extent to which resource wealth causes conflict, and the recommendation for military intervention is controversial. The policy proposals lean on the perspective of external actors and can underweight local agency. Since publication, several African economies have grown strongly, which complicates the picture of a permanently trapped group.
+
+## What research since then has shown
+
+Research after 2007 has refined the picture. Studies of the resource curse find that institutional quality before discovery conditions the outcome, so the curse is not inevitable. Work on conflict shows that commodity price shocks can raise or lower violence depending on whether they raise the value of captured resources or the opportunity cost of fighting. Many of the countries in the original group have grown faster since the early 2000s, and the composition of the poorest group has changed as some countries graduated and others became fragile. The literature on state capacity, including work by Besley and Persson, adds a fiscal dimension that complements Collier's typology.
 
 ## Who should read it and what to read next
 

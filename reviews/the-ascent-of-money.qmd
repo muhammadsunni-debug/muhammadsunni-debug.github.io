@@ -30,6 +30,10 @@ The book follows the main building blocks of finance. Credit and debt began with
 
 Each chapter takes one financial instrument, traces its origin, and follows it to a recent crisis. The book was written just before the global financial crisis and finished as it unfolded, so it reads as both a history and a prelude. The style is journalistic, with vivid anecdotes, which helps retention but requires caution on details.
 
+## Key ideas to know
+
+Key terms include moral hazard, the incentive to take risks when someone else bears the cost. Leverage means financing assets with borrowed money. Securitisation is the bundling of loans into tradable securities. Sovereign debt is borrowing by governments. Chimerica is Ferguson's term for the symbiotic relationship between Chinese saving and American consumption. Bubble describes a rise in asset prices beyond what fundamentals justify. A vocabulary of this sort helps in reading both history and current market commentary.
+
 ## Why it still matters today
 
 The recurring themes of leverage, asset bubbles, moral hazard and regulatory lag remain central. The book also provides context for current discussions of digital assets, shadow banking, sovereign debt and financial stability.
@@ -42,9 +46,17 @@ For an economist, the book offers a repertoire of historical analogies. When you
 
 Use the book's structure to audit a financial system. For each of the five building blocks, ask how developed it is, who provides it, and where the vulnerabilities lie. For credit, examine household and corporate leverage and the share of lending to risky segments. For bonds, examine the investor base, foreign ownership and the maturity structure. For equities, look at market depth and the role of retail investors. For insurance, check coverage and the strength of insurers. For property, examine price trends and the link to bank balance sheets. An analyst who compiles these indicators for Indonesia can draw a map of strengths and weak points, and compare it with the historical episodes in the book to judge which vulnerabilities seem most relevant today.
 
+## A project you could run on Indonesian data
+
+An Indonesian application is to build a timeline of financial deepening and stress. Gather data on credit to GDP, the development of the government bond market, equity market capitalisation, insurance penetration and foreign ownership of government securities over the past three decades. Mark the episodes of stress, including 1997 to 1998, 2008, 2013 and 2020, and record the policy responses. Compare the pattern with the historical stages in the book, and identify which building blocks remain underdeveloped. The resulting chart book is a useful reference for briefings on financial stability and market development.
+
 ## A critical assessment
 
 Historians and economists criticise the book for simplification, for pushing a narrative of cyclical recurrence, and for glossing over details on some episodes. Some arguments, such as those on Chimerica, were influential but later debated. It is a narrative introduction, not a rigorous treatment, so it should be supplemented with academic sources like Kindleberger's work on manias and crashes.
+
+## What research since then has shown
+
+The book was written as the global financial crisis began, and later research has added detail. Studies of financial crises, including Reinhart and Rogoff's long historical dataset, confirm the recurrence of banking and sovereign debt crises, and indicate that recoveries after financial crises are usually slow. The Chimerica thesis has been reassessed, as global imbalances narrowed after 2008 but other imbalances emerged. Research on household debt and housing booms by Mian and Sufi shows how credit expansion to households can drive crises, which supports Ferguson's emphasis on property. The book's view that finance is central to historical progress is shared by many, though some criticise a lack of attention to inequality.
 
 ## Who should read it and what to read next
 

@@ -30,6 +30,10 @@ The authors build on selectorate theory. Any leader depends on a small group tha
 
 Chapters apply the logic to leaders in business, ancient kingdoms, modern states and international organisations. Examples include the Roman emperors, Louis XIV, recent dictators, foreign aid allocations and the International Monetary Fund. The style is vivid and provocative, and the chapters are short and self-contained.
 
+## Key ideas to know
+
+The central terms are selectorate, the set of people who have a formal say in choosing leaders, winning coalition, the subset whose support is necessary to hold power, and influentials, those with actual sway. Private goods are benefits given to coalition members, and public goods benefit everyone. The loyalty norm is the degree to which coalition members are committed to a leader because replacing the leader is costly. Revenue independence refers to the leader's ability to collect revenue without the citizens' consent, such as from natural resources or aid. These concepts are precise enough to guide data collection.
+
 ## Why it still matters today
 
 The framework appears in discussions on aid conditionality, sanction effects, election-year budgets and institutional reform. It also helps explain why incremental governance reforms often meet resistance and why transitions toward broader coalitions are slow.
@@ -42,9 +46,17 @@ Economic analysts can use the model as a lens on fiscal behaviour. Ask who the w
 
 Compile data on a class of discretionary transfers, such as regional grants or social assistance, over an electoral cycle. Check whether disbursements rise before elections, and whether they are concentrated in swing districts. Compare with an explanation based purely on need. If the data show targeting to politically pivotal groups, it supports the coalition logic. Then discuss reforms, such as rules-based formulas and transparent reporting, that would widen the effective coalition that benefits.
 
+## A project you could run on Indonesian data
+
+For applied work, construct a district-level dataset on discretionary transfers, including social assistance top-ups, infrastructure grants and local procurement. Add political variables such as the margin of victory in the last election and the alignment between local and central governments. Test whether transfers rise with electoral competitiveness and alignment, controlling for need. If suitable data are not available, use budget documents to classify spending types. Interpret results carefully, since both need and politics may drive patterns. This provides a concrete way to study the role of coalitions in public finance.
+
 ## A critical assessment
 
 Political scientists criticise the reliance on rational leaders, the coding of coalitions and selectorates, and the tendency to explain all behaviour by survival. The theory may underplay ideology, norms and institutions, and its empirical support is contested. The popular presentation sacrifices nuance and overstates the generality of some anecdotes. Readers should treat it as an instructive model, not a complete account of politics.
+
+## What research since then has shown
+
+Selectorate theory has been tested in many studies, including on aid allocation, leadership survival and war. Results generally support the prediction that leaders with large coalitions provide more public goods, though measurement of coalition size is contested and results depend on coding. Research on political budget cycles has found evidence of pre-election spending in many countries, but the effects are larger in new democracies and weaker where institutions are strong. Other research stresses ideology, institutions and information as additional drivers of policy. The approach remains influential as a unifying framework, even where specific claims are debated.
 
 ## Who should read it and what to read next
 

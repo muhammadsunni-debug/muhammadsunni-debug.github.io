@@ -30,6 +30,10 @@ The author contends that the suppression of interest rates to very low or negati
 
 The book begins with the history of interest, then examines the classical and neoclassical theories, and turns to episodes such as Japan's lost decades, the railway mania, the dot-com bubble and the post-2008 period. It ends with a critique of contemporary monetary policy and a call for normalisation. The presentation is narrative and opinionated.
 
+## Key ideas to know
+
+Important concepts include the natural rate of interest, the rate consistent with stable inflation and full employment, and the policy rate set by the central bank. Zombie firms are firms that survive only because cheap credit covers their interest bills. Quantitative easing is large-scale asset purchases by a central bank. Financial repression refers to policies that keep rates low to ease government debt burdens. The Cantillon effect is the idea that new money benefits those closest to its source first. Secular stagnation is the hypothesis of persistently weak demand. Understanding these terms is essential for evaluating the book's thesis.
+
 ## Why it still matters today
 
 The debates on the natural rate of interest, zombie firms, the effects of quantitative easing and the risk of financial instability when rates rise are central to current monetary economics. The book offers one influential side of those debates.
@@ -42,9 +46,17 @@ To use the book well, treat it as a structured set of hypotheses to test. For ex
 
 Construct a simple dashboard. Include the policy rate, inflation, a proxy for the neutral rate, credit growth and a measure of corporate interest coverage. Track them through a cycle of rate changes, and consider how each moved. Compare the outcomes with the book's predictions about the build-up of fragilities during low rates and their exposure when rates rise. This provides a structured way to evaluate the thesis with local data instead of relying on narrative.
 
+## A project you could run on Indonesian data
+
+An Indonesian version of the analysis would look at firm-level financial statements of listed companies. Compute interest coverage ratios, debt to earnings and the share of firms with low coverage over time, and compare with the policy rate and with global rates. Examine bank credit quality and the behaviour of lending rates. Study how capital flows and the exchange rate responded to global tightening, and how Bank Indonesia's policy decisions reacted. Summarise the findings in a financial stability dashboard. This approach uses the book as a source of hypotheses and the data as the test.
+
 ## A critical assessment
 
 Economists criticise the book for one-sided arguments. Other explanations for low rates, such as ageing, high savings and lower productivity growth, suggest that central banks followed rather than caused the decline in the natural rate. The link between low rates and specific harms is debated, and the evidence on zombie firms and misallocation is mixed. The post-2021 inflation also showed that policy can be too loose in another sense. Read the book as a strong argument, not as a consensus.
+
+## What research since then has shown
+
+Empirical research gives mixed support. Studies of zombie firms, such as those by Banerjee and Hofmann at the Bank for International Settlements, find rising shares of firms with weak interest coverage, but others argue that lower rates explain only part of this. Evidence on misallocation from low rates is contested, with some work finding positive effects from cheaper credit on investment and employment. The rate increases of 2022 and 2023 tested the fragility thesis, with stress in some financial institutions but no broad crisis in most economies. The inflation surge also highlighted the risk of policy that remains accommodative too long, which partly supports the book's concerns.
 
 ## Who should read it and what to read next
 

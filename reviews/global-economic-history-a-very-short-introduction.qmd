@@ -30,6 +30,10 @@ The thesis is that the modern income gap emerged because the Industrial Revoluti
 
 The book follows a chronological arc. It starts with the divergence between Europe and Asia, moves to the British industrial breakthrough, and then to the spread of industrialisation to Germany, the United States, Japan and beyond. The final chapters discuss why some poor countries grew rapidly after the Second World War and why others stagnated, including the effects of the Washington Consensus in the 1980s and 1990s. The clear structure and use of data charts make it easy to follow.
 
+## Key ideas to know
+
+Key concepts include the Great Divergence, meaning the rise of Western Europe's income relative to Asia after about 1800. The high-wage, cheap-energy hypothesis is Allen's explanation for why the Industrial Revolution began in Britain. Import substitution and export promotion are the two main strategies discussed for later industrialisers. The Washington Consensus refers to the market-oriented reform package of the late twentieth century. Catch-up growth describes the faster expansion that late industrialisers can achieve by adopting existing technology. These ideas supply a vocabulary for comparing national development paths.
+
 ## Why it still matters today
 
 The book remains highly relevant for industrial policy debates. The question of whether a country can skip stages, how much protection is appropriate, and how to build capabilities reappears in discussions of electric vehicles, semiconductors and green manufacturing. The role of energy prices and wages in technology adoption is also central to present debates on automation and the energy transition.
@@ -42,9 +46,17 @@ As an analytical tool, the book suggests comparing relative factor prices when s
 
 Apply Allen's logic to a technology decision. A manufacturer in a lower-wage economy considers installing robots. If wages are low relative to the cost of capital and energy, the payback period may be long, so adoption is unattractive even if the technology is excellent. The book's argument suggests that policymakers wanting faster adoption can raise the return by reducing the cost of capital, improving energy supply, training workers or increasing market size through trade. An analyst can estimate factor price ratios, compare them with those in countries where adoption is widespread, and calculate the subsidy or infrastructure improvement needed to make adoption profitable. The historical analogy is Britain's mechanised cotton industry, which depended on a particular wage and coal price structure.
 
+## A project you could run on Indonesian data
+
+One Indonesian application is to examine the country's own industrial episodes through factor prices. Compile series for wages, electricity prices, the cost of capital and import duties across major phases, including import substitution in the 1960s and 1970s, the oil-funded expansion, the export-oriented manufacturing push of the 1980s and the recent downstream policies. For each phase, identify which sectors expanded and whether relative prices made them profitable without support. Then extend the analysis to current proposals, asking which price or infrastructure gaps, such as energy cost or logistics, would need to close to make target industries competitive. The result is a factor-price diagnostic that complements sector-level studies.
+
 ## A critical assessment
 
 Because it is a short introduction, it simplifies. Allen's high-wage thesis is influential but contested, with other historians emphasising institutions, science and culture. The account of the standard recipe may understate the role of diffusion and trade, and some of the later chapters treat complex recent policy debates briefly. The bibliography points to deeper work and should be used.
+
+## What research since then has shown
+
+Allen's thesis has generated a productive debate. Supporters point to detailed real wage series for European and Asian cities. Critics, including Mokyr and others, argue that the knowledge culture and institutions of the Enlightenment were essential, and that prices alone do not explain inventions. Recent work on global wage comparisons, including data on Asian cities, has both challenged and supported parts of the argument. On catch-up, research on East Asia emphasises the role of export discipline and learning, while evidence from Latin America shows the costs of prolonged protection without competition. The book's policy conclusions therefore rest on contested but serious evidence.
 
 ## Who should read it and what to read next
 

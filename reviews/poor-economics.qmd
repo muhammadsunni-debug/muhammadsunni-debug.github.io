@@ -30,6 +30,10 @@ The central claim is that the poor are not a puzzle to be solved by one big idea
 
 Each chapter pairs a puzzle with field evidence, often from randomised trials the authors or their colleagues ran in India, Kenya, Indonesia and elsewhere. Examples include whether free or subsidised bed nets get used, why immunisation camps with a small incentive raise coverage, and how remedial teaching that focuses on what children actually know can lift learning. The prose is narrative and humane, with vivid households and vendors. The structure is deliberately modular, so you can read the chapter on health or on microfinance alone and still follow the logic.
 
+## Key ideas to know
+
+Four ideas carry most of the book. Take-up is the share of eligible people who actually use a service, and it is often low because of small costs and confusion. Targeting error means a programme misses intended beneficiaries or reaches the wrong ones. Poverty trap describes a situation where low income prevents the investment needed to escape, and the authors ask honestly whether such traps are common. Scale-up refers to the difficult step from a successful pilot to a national programme, where administration, politics and general equilibrium effects change the result. Keeping these four terms in mind makes the rest of the book easier to follow and gives you a checklist for any evaluation report.
+
 ## Why it still matters today
 
 The book matters more, not less, with time. Governments now routinely ask whether a cash transfer, a school programme or a digital platform has been tested, and many evaluation units and research labs exist because of this tradition. The same questions arise in current debates on conditional cash transfers, food assistance targeting, digital payments and learning loss after the pandemic. It also set the language of a broader field, with terms such as nudges, take-up, targeting errors and scale-up now standard in policy memos.
@@ -42,9 +46,17 @@ For an economic analyst the practical gain is a disciplined way to read policy c
 
 Consider a worked example an analyst could run today. Suppose a ministry wants to raise immunisation coverage in remote districts. The book's lesson is to start with the friction, not the slogan. Survey evidence may show that parents value vaccination but face long travel, unreliable clinics and uncertain schedules. The Rajasthan immunisation experiment described in the book found that reliable camps plus a small gift of lentils raised full immunisation sharply, at a modest cost per additional child. An analyst would then compute cost per additional fully immunised child, compare it with alternatives such as training nurses or improving supply, and check whether effects persisted after the incentive ended. Doing this teaches three habits at once. Define the outcome precisely, compare against a credible counterfactual, and express results as cost-effectiveness so that a finance ministry can rank options. The same template applies to school feeding, digital cash transfers and job training.
 
+## A project you could run on Indonesian data
+
+Indonesia is unusually well represented in this literature, which makes it a good place to apply the book. A practical plan would be to take a national programme, such as conditional cash transfers or food assistance, and list the design choices that the evidence speaks to, including the targeting method, the information given to recipients, the payment channel and the conditions. For each, find the relevant study and record the effect size, cost and context. Then ask which conditions differ in the current programme, and what monitoring data would reveal whether the same mechanism is at work. This converts reading into a structured evidence review that a ministry can use.
+
 ## A critical assessment
 
 The approach has serious critics, and a thorough reader should know them. Angus Deaton and others argue that a randomised trial tells you about a particular place and time, so external validity is never guaranteed. Dani Rodrik and Lant Pritchett have argued that a focus on small, testable interventions can distract from growth, industrial policy and state capacity, which determine most long-run change. Others point to general equilibrium effects, since a programme that works at pilot scale can behave differently when a whole economy adopts it. The authors are aware of some of this, but the book's tone can make micro-level findings sound more portable than they are. Treat it as a method for asking better questions, not as a complete theory of development.
+
+## What research since then has shown
+
+Since publication the field has moved in several directions. Meta-analyses of microfinance trials, including six studies published together in 2015, found modest average effects on business profits and little effect on poverty, which tempered early enthusiasm. Cash transfer evidence has grown strongly, with long-run studies in several countries suggesting durable benefits, and the evidence on graduation programmes that combine assets, training and coaching found persistent gains in a multi-country trial. At the same time, work on heterogeneity and on replication has made researchers more cautious about generalising from one setting. The debate between the experimental approach and structural or macro approaches is ongoing, and a good reader follows both.
 
 ## Who should read it and what to read next
 

@@ -30,6 +30,10 @@ The book's organising idea is that development is shaped by multiple equilibria,
 
 The text is organised in parts covering growth, distribution, and the micro foundations of household and market behaviour in poor economies. It combines formal models with empirical evidence and historical illustrations. The treatment of inequality and poverty measurement is especially thorough, and the chapters on market imperfections explain why credit, insurance and land markets behave differently in developing economies.
 
+## Key ideas to know
+
+The core technical ideas are worth listing. Multiple equilibria arise when expectations can sustain either a good or a bad outcome. Coordination failure occurs when individually rational choices leave everyone worse off. The big push is the argument that simultaneous investment in complementary sectors can shift an economy to a higher equilibrium. The Kuznets curve describes a hypothesised inverted U relationship between income and inequality. Market imperfections, such as interlinked credit and land contracts, explain why rural markets in poor economies behave differently from textbook markets. Mastering these concepts is the best way to get value from a theory-heavy text.
+
 ## Why it still matters today
 
 The ideas are still central. Poverty traps, coordination failures and the big push remain live topics in debates on industrial policy, infrastructure clusters and technology adoption. The section on inequality and poverty measures is directly relevant to work on the poverty line, the Gini coefficient and decile analysis.
@@ -42,9 +46,17 @@ Use the book as a theoretical backbone when you need to build or interpret a mod
 
 Use the book to analyse a coordination problem. Imagine a province where a new port would be profitable only if nearby firms invest in processing and a road network is built at the same time. Each firm waits for the others, so none invests. Ray's treatment of multiple equilibria explains why both a low investment outcome and a high investment outcome can be self-confirming. The policy implication is to coordinate, for example through a cluster strategy, guarantees or a temporary subsidy that shifts expectations. An analyst can translate this into an empirical check. Look for evidence of complementarities, such as whether firm productivity rises when more firms locate nearby, and estimate how large a subsidy or guarantee would be needed to move the economy to the better equilibrium. The exercise shows how theory directs which data to collect.
 
+## A project you could run on Indonesian data
+
+A hands-on application is to design a small analysis of coordination in a regional economy. Select a region planning a new port, industrial area or special economic zone. List the complementary investments required, such as power, roads, skills and finance, and find data on their current status. Estimate, using whatever input-output or survey data are available, how the returns to each investment depend on the others. If returns are strongly interdependent, simulate a simple two-period model in which firms invest only if they expect others to do so, and identify the guarantee or subsidy that would make investment the best response. The exercise connects theory to an actual planning decision.
+
 ## A critical assessment
 
 The book is demanding and assumes comfort with formal economic theory, so it can feel remote for practitioners. It was published in 1998 and therefore predates most of the randomised evaluation literature and the recent empirical work on firms and global value chains. Readers need supplementary sources for the latest evidence. The emphasis on theory is also a limitation if you want policy guidance, since it explains possibilities more than it ranks solutions.
+
+## What research since then has shown
+
+Several of the book's themes have been revisited empirically. Evidence for poverty traps at the household level is weaker than theory suggested, as shown in work on asset dynamics, though spatial and geographic traps appear more robust. Modern research on the big push uses quasi-experimental studies of large investments, such as rural roads and electrification, and finds positive but varied effects. The Kuznets curve has little support as a general law. Development theory has also incorporated behavioural elements, firm dynamics and global value chains that the 1998 text barely touched. Readers should therefore treat the book as a foundation, not as a summary of current evidence.
 
 ## Who should read it and what to read next
 

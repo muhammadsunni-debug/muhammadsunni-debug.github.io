@@ -30,6 +30,10 @@ The book argues that many puzzles of daily life, such as why coffee costs what i
 
 Chapters cover scarcity and rents, supermarkets and pricing, information problems such as adverse selection, the economics of cities and traffic, strategy and auctions, trade and development, and the nature of economic growth. The approach is narrative, using short case studies, and ends with a discussion of global inequality and institutions.
 
+## Key ideas to know
+
+Core ideas are scarcity, opportunity cost, price discrimination, which is charging different prices to different customers for the same product, asymmetric information, externalities, and game theory. Rents are payments above the minimum needed to supply a resource, and Harford uses them to explain land and location values. Auction design concerns how rules determine bidding behaviour and revenue. Comparative advantage explains why trade benefits partners. The concepts fit together into a simple picture of how markets allocate scarce resources.
+
 ## Why it still matters today
 
 The book's topics remain live. Dynamic pricing in ride-hailing, congestion charging, platform markets and the design of spectrum auctions all draw on the same concepts. It also helps readers interpret policy claims about markets, subsidies and regulation.
@@ -42,9 +46,17 @@ For analysts, the book is a communication tool. It provides analogies and exampl
 
 Take congestion in a large city. Describe road space as a scarce resource and ask who pays the cost of an extra vehicle. Show how the private cost of a trip is below the social cost, and illustrate how a charge could align the two. Then gather data on travel times, vehicle counts and alternatives, and estimate how a modest charge might change behaviour. Consider distributional effects and how revenue might be used. This is a typical way of applying the book's reasoning to a live policy question.
 
+## A project you could run on Indonesian data
+
+One local exercise is to analyse a pricing or allocation problem in an Indonesian city. For example, examine parking, public transport fares, electricity tariffs or the allocation of permits. Describe the scarce resource, who pays, who benefits and what information each side has. Estimate, with available data, the quantity demanded at different prices, and consider distributional effects. Propose a design change, such as differentiated prices by time of day, and predict its effects. Presenting the analysis in plain language, as Harford does, is also good practice for communicating with decision makers.
+
 ## A critical assessment
 
 As an introduction, the book simplifies. It leans toward a market-friendly view and does not deeply examine critiques of markets or of the methods used. The chapter on development is brief, and some arguments are stylised. The examples are largely from the United Kingdom and United States, so readers need to adapt them to local contexts.
+
+## What research since then has shown
+
+Since the book appeared, market design has become a major field, with Nobel recognition for Milgrom and Wilson on auctions in 2020 and for Roth on matching markets in 2012. Congestion pricing has been adopted in cities such as London, Stockholm and Singapore with measurable effects on traffic and emissions, which supports the book's arguments. Research on behavioural economics has also qualified the assumptions of rational choice that underlie many of the examples. The book remains a reliable introduction, but readers should supplement it with behavioural and institutional perspectives.
 
 ## Who should read it and what to read next
 

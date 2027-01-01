@@ -30,6 +30,10 @@ The authors argue that economics is the study of incentives, and that most behav
 
 The book is a collection of loosely linked stories. Each starts with a puzzle, introduces the data and reasoning, and ends with a surprising conclusion. It is light and journalistic, with brief academic background on the researchers. It is divided into chapters rather than a single argument, so readers can sample.
 
+## Key ideas to know
+
+The concepts that matter are incentive, including economic, social and moral types, and information asymmetry, when one party knows more than another. Conventional wisdom is the unexamined assumption that the book sets out to test. Natural experiment is a situation where nature or policy creates quasi-random variation. Correlation versus causation is the recurring warning. Selection bias arises when the people observed differ systematically from those not observed. Mastery of these terms turns a collection of stories into a method.
+
 ## Why it still matters today
 
 The style created a genre of popular economics and influenced how media and policymakers talk about evidence. The spirit lives on in the use of administrative data, randomised trials and natural experiments in policy research, and in the behavioural insights movement.
@@ -42,9 +46,17 @@ The practical value is as training in empirical thinking. When you see a claim, 
 
 Try a small exercise inspired by the book. Choose a performance indicator used by an agency, such as reported completion rates or reported project progress. Think about what behaviour the indicator rewards, and what manipulation it invites. Look at the distribution of reported values for suspicious heaping at thresholds, or for implausible regularities. If there is bunching just above a threshold, it suggests gaming. This kind of forensic check is cheap and often revealing, and it is a direct application of the book's approach.
 
+## A project you could run on Indonesian data
+
+An exercise with local relevance is to hunt for anomalies in administrative data. Take a public dataset, such as school examination results, project completion reports or regional statistics, and look for unusual patterns like clustering at thresholds, identical values across units or sudden jumps after rule changes. Formulate an incentive-based explanation, and then consider alternative explanations such as measurement change. If you have access to the underlying records, test whether the pattern disappears after the rule changes. This builds the habit of scepticism that the book promotes and is useful for data quality review.
+
 ## A critical assessment
 
 The book is a product of popularisation and has been criticised on several grounds. The abortion and crime argument has been challenged by studies that found coding errors and alternative explanations. Some findings have not replicated, and the book sometimes draws strong conclusions from single studies. The stories are entertaining, but they can leave the impression that cleverness alone is enough, when credible inference requires careful design and sometimes luck.
+
+## What research since then has shown
+
+Some claims in the book have held up and others have not. The finding of teacher cheating in Chicago has been supported by later studies of test score manipulation. The abortion and crime hypothesis has been contested, with replication attempts finding coding errors and sensitivity to specification. The book helped to popularise work on incentives, but the replication crisis in social science has led to more demanding standards. Modern economics has moved toward pre-registration, larger samples and transparent data. Reading the book today is best done with that context in mind, as a lesson in both the power and the fragility of clever empirical work.
 
 ## Who should read it and what to read next
 

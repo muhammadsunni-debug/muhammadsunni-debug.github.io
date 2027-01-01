@@ -30,6 +30,10 @@ The novel follows a tenant farming family that loses its land and travels to Cal
 
 The book alternates between the narrative of the Joads and short general chapters that describe the landscape, the markets and the social forces. The narrative builds from departure to arrival and then to the disappointing conditions in the labour camps, ending with a famous and ambiguous final scene. The language is direct and the scenes are vivid.
 
+## Key ideas to know
+
+The economic content can be expressed in a few concepts. Labour oversupply occurs when more workers seek jobs than exist, which depresses wages. Monopsony power is the ability of a few employers to set wages below competitive levels. Mechanisation and displacement describe how tractors replaced tenant farmers. Rural debt and foreclosure explain how farmers lost land. Migration as adjustment is the movement of people toward perceived opportunities, even when information is imperfect. Collective action, as seen in the strike and the camp, is the response to weak bargaining power. The novel dramatises each of these.
+
 ## Why it still matters today
 
 Themes of migration, precarious work, housing insecurity and technological displacement remain current. Readers may think of gig workers, informal labour migration, land consolidation or climate-driven displacement. The novel is a reminder that aggregate indicators can hide human costs.
@@ -42,9 +46,17 @@ Economists can use the book as a qualitative counterpart to data. The scenes ill
 
 Choose a labour market episode, such as a large closure or a shift in agricultural technology, and write two accounts. The first uses official statistics on employment, wages and migration. The second uses interviews, reports or literature to describe the lived experience, following the novel's approach. Compare the two and note which issues, such as wage penalties for newcomers or reliance on informal credit, appear only in the second account. The comparison helps design better surveys and policy responses.
 
+## A project you could run on Indonesian data
+
+A practical project is to pair narrative and data on a contemporary labour dislocation in Indonesia. Choose a case such as the decline of a plantation or mining area, or a major shift in agricultural technology. Assemble data on employment, wages, land holdings, credit and migration, and supplement with interviews or published case studies. Map where the novel's mechanisms appear, including labour oversupply, debt and displacement. Use the combined evidence to recommend policies, such as targeted training, social assistance and land governance improvements. The exercise shows how qualitative and quantitative evidence complement each other.
+
 ## A critical assessment
 
 As fiction the novel is selective and partisan, and it simplifies the causes of the Dust Bowl migration, which included drought, prices and policy. Historians note that many migrants were not tenant farmers and that the labour camps were more varied. The book should not be treated as a data source, and its portrayal of growers has been contested. Its value lies in raising questions and empathy, not in measurement.
+
+## What research since then has shown
+
+Historians and economists have studied the real events behind the book. Hornbeck's work on the Dust Bowl finds that land values fell and that migration out of affected counties was substantial but that some adjustment occurred through changes in farming. Research on the New Deal, including relief and agricultural programmes, shows mixed effects on migrants and tenants, with some programmes benefiting landowners more than workers. Studies of labour camps and farm labour organising illustrate how institutions shaped outcomes. The novel's picture is therefore broadly supported but simplified, and combining it with historical data gives a more complete view.
 
 ## Who should read it and what to read next
 

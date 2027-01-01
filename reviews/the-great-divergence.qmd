@@ -30,6 +30,10 @@ Pomeranz contends that the Yangzi Delta and England had comparable living standa
 
 The book begins with careful comparisons of consumption, demography, capital markets and technology, then turns to ecological limits and the role of coal and the New World. It engages deeply with the data and with earlier interpretations, and it is detailed, so it is best read selectively. The later chapters discuss why China's core regions did not follow the same path.
 
+## Key ideas to know
+
+The essential terms are few. The Great Divergence is the widening gap in income between Europe and Asia. Ghost acres are the land-intensive resources, such as cotton and sugar, that the New World provided to Europe. Smithian growth is growth from specialisation and market integration, which Pomeranz argues occurred in both regions, as distinct from growth based on energy and technology. The proto-industrial economy refers to widespread rural manufacturing before factories. Reading with these terms in mind helps in following the comparative argument.
+
 ## Why it still matters today
 
 The approach is especially relevant to Asia-focused work. It supports a view of global economic history as connected, in which the rise of one region depends on resource flows and coercion elsewhere. It also informs current debates on resource constraints, the energy transition and the conditions under which countries can sustain growth.
@@ -42,9 +46,17 @@ For an economic analyst, the book teaches how to compare regions carefully rathe
 
 Use the comparison method on a modern regional question. Suppose you want to understand why one region of a country industrialised faster than another. Pomeranz's approach would begin by comparing the regions on the basis of basic conditions, including income, market integration, demographics and ecological constraints, and then look for the shocks or resources that distinguished them. An analyst could gather historical data on wages, land productivity, proximity to energy sources and trade routes, and examine whether differences in early outcomes were small before divergence. The lesson is to avoid explaining divergence with variables that were themselves results of growth. The method applies to Java and the Outer Islands, coastal and inland provinces, or any pair of regions with similar starts and different paths.
 
+## A project you could run on Indonesian data
+
+A modern application is to use the comparative method on regions within Asia. For example, compare Java and a comparable densely populated region elsewhere in Asia over the nineteenth and twentieth centuries. Gather historical series on population, land productivity, export crops, transport infrastructure and fiscal systems. Identify which constraints, such as land scarcity or fiscal extraction, operated similarly and which diverged. Then consider how colonial commodity systems affected local industrial development. Even a qualitative comparison supported by published historical statistics will clarify which explanations fit the evidence and which do not.
+
 ## A critical assessment
 
 The core claim about comparable living standards has been challenged, notably by Robert Allen and Stephen Broadberry using wage and productivity data that suggest England was already richer. Critics also say Pomeranz underplays internal European factors, such as institutions and innovation. The thesis on ghost acres is imaginative, but some historians question its magnitude. Nevertheless, the book succeeded in forcing a re-examination of assumptions, which is the mark of an important work.
+
+## What research since then has shown
+
+The California School has sparked a rich debate. Allen's wage data and Broadberry's national income estimates suggest that England pulled ahead earlier than Pomeranz thought, possibly by the seventeenth century. Studies of Chinese living standards, including work on Yangzi Delta real wages, also yield mixed results depending on assumptions about consumption and family labour. The role of coal is widely accepted as important, but scholars disagree on whether its location was luck or whether institutions and technology made its exploitation possible. The role of colonial extraction has received support from work on cotton and slavery, though its quantitative size is debated.
 
 ## Who should read it and what to read next
 

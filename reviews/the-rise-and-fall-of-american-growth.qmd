@@ -30,6 +30,10 @@ Gordon argues that the second industrial revolution, based on electricity, the i
 
 The first part describes how life changed, with chapters on food, clothing, housing, transport, communication, health and work. The second part discusses the causes and the slowdown, and the last part considers the future and the headwinds. The household-level detail, such as the end of hauling water or the change in the daily routine of housework, makes the economic data vivid.
 
+## Key ideas to know
+
+Important concepts include total factor productivity, the portion of output growth not explained by inputs. The second industrial revolution refers to electricity, internal combustion, chemicals and communications. The special century is the period from 1870 to 1970 of exceptionally rapid improvement. Headwinds are the forces that Gordon expects to slow growth. One-time events describes innovations such as electrification that cannot be repeated. Measurement error is the possibility that statistics miss gains from new products and quality changes. Each of these is central to the current productivity debate.
+
 ## Why it still matters today
 
 The book anchors the debate about whether new technology, especially artificial intelligence, will revive productivity growth. Gordon is the leading sceptic, and optimists such as Brynjolfsson and Mokyr argue that measurement problems and delayed adoption hide gains. The headwinds framework is also relevant to discussion of ageing societies and high debt.
@@ -42,9 +46,17 @@ The book is a practical guide to thinking about productivity. It reminds analyst
 
 Apply Gordon's headwinds to a country projection. Take a medium-term growth forecast and decompose it into labour input, capital and productivity. Then ask how each of the headwinds affects each component. Ageing reduces labour force growth, education gains may be slowing, inequality may reduce human capital accumulation for lower-income groups, debt limits fiscal space, and energy and environmental costs may raise the price of production. An analyst can test the forecast's assumptions against historical productivity growth rates and ask whether the assumed rebound in productivity is consistent with past experience. The result is a more transparent forecast with clearly stated assumptions, and a discussion of which policies, such as education reform or investment in diffusion of basic infrastructure, could offset the headwinds.
 
+## A project you could run on Indonesian data
+
+A useful Indonesian exercise is a growth accounting decomposition. Using national accounts, labour force data and capital stock estimates, decompose output growth into labour quantity, labour quality, capital and total factor productivity over several decades. Then review the headwinds for Indonesia, such as the future trajectory of the working-age population, the quality of schooling, urbanisation and infrastructure gaps. Estimate scenarios in which productivity growth returns to past levels or remains lower, and show what each implies for income per capita in 2045. This turns the book's abstract argument into a planning tool.
+
 ## A critical assessment
 
 Critics argue that Gordon underestimates the consumer benefits of digital goods that are hard to measure, and that the timing of general purpose technologies makes predictions uncertain. The book focuses on the United States, so its lessons for emerging economies need translation. At over seven hundred pages it is also long, and many readers will prefer the summary chapters.
+
+## What research since then has shown
+
+The book sparked a debate that has continued. Evidence since 2016 shows weak productivity growth in many advanced economies, consistent with Gordon, though the rapid advances in artificial intelligence have revived optimism. Studies of the value of free digital services suggest that measured GDP understates welfare gains, but most estimates do not close the productivity gap. Research on the diffusion of general purpose technologies, such as work by Brynjolfsson, Rock and Syverson, argues that large gains require complementary investments and organisational change that take time. The debate is therefore about timing as much as magnitude.
 
 ## Who should read it and what to read next
 

@@ -30,6 +30,10 @@ The book distinguishes between the policies and the institutions of developed co
 
 The chapters cover trade and industrial policy, foreign investment, intellectual property, and institutions such as democracy, bureaucracy, and the financial system. Each compares past and present rules with historical evidence from Britain, the United States, Germany, Japan and East Asia. The later sections discuss the politics of the international economic order.
 
+## Key ideas to know
+
+Key terms include infant industry protection, the argument that new industries need temporary shelter from foreign competition. Policy space is the freedom of governments to use trade, industrial and financial policies. Good governance agenda means the set of institutional standards promoted by international agencies. Intellectual property regimes refer to patent and copyright rules, which Chang says were weak in early developers. The concept of late development describes the situation of countries industrialising in the presence of more advanced competitors. These ideas frame the book's historical comparisons.
+
 ## Why it still matters today
 
 Debates on industrial policy have returned in force, with tariffs, subsidies and local content requirements appearing in major economies. The book offers historical context for arguments on green subsidies, semiconductor support and reshoring. It also informs discussions about the rules of the World Trade Organization and trade agreements.
@@ -42,9 +46,17 @@ In analysis, the book is a reminder to examine claimed best practices with histo
 
 Assess a local content requirement by gathering data on the value added of the protected sector, the price of inputs for downstream users and exports over time. Compare with the historical criteria of the book, namely whether protection was time-limited, whether firms faced competition abroad and whether support was conditional on performance. If protection persists without export discipline, the historical record suggests higher risk of entrenched inefficiency. If the sector gains export share and technology, it resembles the successful cases.
 
+## A project you could run on Indonesian data
+
+A practical Indonesian study would evaluate a specific industrial policy with a structured checklist. Define the objective, the beneficiaries, the instruments, the duration and the performance conditions. Collect firm-level data on output, exports, employment and productivity before and after the policy, and build a comparison group of similar firms or regions that were not covered. Estimate effects using difference-in-differences where possible, and compute the fiscal and consumer costs. Compare the findings with the historical criteria in the book. The approach gives policymakers an evidence-based view of whether protection is building capability or only transferring income.
+
 ## A critical assessment
 
 Critics say the history is selective. Some argue that protection often hurt growth and that countries grew despite tariffs, not because of them, and that modern global value chains change the calculus. Studies of openness and growth suggest benefits from trade that Chang downplays. The book also does not provide a detailed manual on how to design good industrial policy or avoid capture, which is where many failures occur.
+
+## What research since then has shown
+
+Economic historians have checked the book's factual claims. Bairoch's work on tariffs supports the claim that the United States was highly protectionist in the nineteenth century, though the effect on growth is disputed. Research by Irwin and others argues that protection was costly in many cases and that growth occurred despite it. Modern empirical studies of industrial policy, such as those using firm-level data on subsidies and zoning, find mixed results, with successes where policy is disciplined and failures where it is captured. The evidence therefore supports a qualified version of Chang's thesis, in which design and institutions matter more than the choice of tools.
 
 ## Who should read it and what to read next
 

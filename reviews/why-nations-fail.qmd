@@ -30,6 +30,10 @@ The argument separates inclusive from extractive institutions. Inclusive economi
 
 The book moves through history and regions in short, story-driven chapters. It covers the Roman Empire, Venice, the Spanish colonies, Botswana, the Congo, North and South Korea, China and the Soviet Union, and shows how small early differences became large through feedback loops they call virtuous and vicious circles. It builds on academic work, including the well-known paper on settler mortality and colonial institutions, but avoids equations and is written for a general audience.
 
+## Key ideas to know
+
+Several concepts are worth mastering. Extractive institutions concentrate power and channel benefits to a narrow elite. Inclusive institutions distribute power and protect broad economic participation. Creative destruction, borrowed from Schumpeter, describes how new firms and technologies displace old ones, which elites may resist. Critical junctures are moments when events disrupt existing arrangements and create openings for change. The iron law of oligarchy is the tendency for new elites to reproduce extractive behaviour. The virtuous and vicious circles are the feedback loops that perpetuate institutional patterns.
+
 ## Why it still matters today
 
 Institutions remain at the centre of development policy. Debates on anti-corruption agencies, judicial independence, competitive politics, data transparency and the rule of law all draw on this framework. It also feeds into current arguments about whether technological change will concentrate or spread power, a theme the authors pursued in later work.
@@ -42,9 +46,17 @@ As an analytical tool the book encourages you to ask, for any reform proposal, w
 
 A practical exercise is to evaluate a resource-sector reform through the extractive-inclusive lens. List the decision rights, such as who grants licences, who collects revenue and who audits. Identify the beneficiaries of the current arrangement and the groups that could gain from reform. Check whether the reform widens or narrows access, for example by making licensing transparent or by keeping it discretionary. Then look for observable implications, such as changes in the number of new entrants, in concentration ratios and in the share of revenue reaching public budgets. If indicators show concentrated control even after the reform, the framework would predict limited gains.
 
+## A project you could run on Indonesian data
+
+A hands-on application for Indonesia is to compare subnational jurisdictions. Assemble indicators of institutional inclusiveness, such as competitive local elections, audit findings, public procurement transparency and the ease of starting a business. Link them to outcomes such as new firm entry, infrastructure quality, and public service delivery. Look for natural experiments, such as the timing of decentralisation or the creation of new districts. Report results with caution about causality. Even a descriptive comparison can reveal clusters of high and low performance and guide reform priorities.
+
 ## A critical assessment
 
 The book has drawn serious criticism. Jeffrey Sachs argues that geography, disease and technology diffusion matter more than the authors allow. Francis Fukuyama and others say that state capacity and the sequencing of institutions are underplayed, since strong states preceded democracy in successful cases. China's rapid growth under limited political openness is the standard challenge, and the authors respond that it is not sustainable without change, a prediction that remains open. Empirical work by Glaeser and coauthors questions whether institutions cause growth or reflect it. The book's simple dichotomy also leaves a lot of variation unexplained.
+
+## What research since then has shown
+
+The empirical core of the theory is the research on colonial origins, which uses the mortality of early settlers as an instrument for institutional quality. That strategy has been challenged on data grounds by Albouy and others, and the authors have responded with updated evidence. Later work by Acemoglu and coauthors finds that democracy has a positive effect on long-run GDP per capita. Comparative studies show that state capacity and political settlements interact with inclusiveness, as argued by Fukuyama and by North, Wallis and Weingast. China's trajectory remains the main test, and research on whether its growth is sustainable without political change is ongoing.
 
 ## Who should read it and what to read next
 

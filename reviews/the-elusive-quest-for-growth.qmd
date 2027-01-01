@@ -30,6 +30,10 @@ The core argument is that people respond to incentives, and most development str
 
 The book alternates between theory and country stories. It explains simple growth models, including the Solow and Harrod-Domar frameworks, and then tests their predictions against data, finding that the predicted effects of investment, education or aid are weak or absent in many cases. The chapters on policy and on the political economy of growth argue that bad policy, such as high inflation, overvalued exchange rates and repressed finance, is a better predictor of stagnation than any missing input.
 
+## Key ideas to know
+
+Three concepts recur. The financing gap is the idea that poor countries lack savings to fund the investment needed for growth, and that aid can fill it. Incremental capital output ratio measures how much extra capital is needed per unit of extra output, and Easterly shows how unstable it is. Policy distortions, such as black market exchange rate premia and negative real interest rates, are treated as the main signals of an environment that punishes productive activity. Knowing these terms lets you read growth policy documents with a sceptical eye.
+
 ## Why it still matters today
 
 The ideas remain relevant. Modern debates about industrial policy, green transition finance and large infrastructure lending often echo the same assumptions, namely that a financing gap or a missing input is the bottleneck. Easterly's later work contrasted top-down planners with bottom-up searchers, and the same question applies to current schemes that promise rapid transformation through public investment alone.
@@ -42,9 +46,17 @@ The book gives a checklist for diagnosing a growth story. Ask what the binding c
 
 Here is a diagnostic exercise in the book's spirit. Suppose a government proposes a large programme of public investment to lift growth, arguing that the country has an investment gap. Easterly's framework suggests four questions. First, is investment actually the binding constraint, or do returns to private investment look low because of policy and regulatory risks. Second, what happened to earlier investment surges in comparable countries, and did growth follow. Third, what incentives will project selection and maintenance face, and who will monitor them. Fourth, does the financing structure create the right incentives for efficiency. An analyst can gather evidence on incremental capital output ratios, project completion rates and the cost overruns typical in the sector. If the evidence shows weak returns, the recommendation would shift toward removing constraints and improving governance before scaling spending.
 
+## A project you could run on Indonesian data
+
+For an Indonesian application, study episodes of acceleration and slowdown in the national growth record and ask what changed in incentives. The stabilisation and liberalisation steps of the 1980s and the banking reforms after 1998 are obvious candidates. Compile indicators of the policy environment, such as inflation, real exchange rate misalignment, trade openness, financial depth and regulatory burden, and plot them against growth and investment. Then ask how a proposed infrastructure or industrial programme would alter the incentives of private investors, rather than only whether it raises the capital stock. The exercise yields a narrative grounded in data and a clear list of indicators to monitor.
+
 ## A critical assessment
 
 Critics say Easterly overstates the failure of aid and underplays success stories in health, vaccination and some country programmes. His reliance on cross-country regressions, common in that era, has well-known problems of endogeneity and heterogeneity, so the evidence for some claims is weaker than the confident tone suggests. The book also offers more diagnosis than prescription. It tells you what failed and why incentives matter, but gives less guidance on how to create good incentives in weak institutional settings.
+
+## What research since then has shown
+
+The book belongs to a period of growth empirics built on cross-country regressions, and the field has since changed. Researchers now emphasise growth accelerations and collapses rather than averages, as in work by Hausmann, Pritchett and Rodrik, and they use diagnostics to find country-specific constraints. Evidence on aid has become more nuanced, with strong results for health and humanitarian programmes and weaker results for general budget support in weak governance settings. The role of human capital has been reassessed, with quality of schooling and test scores, not years of schooling, predicting growth better in work by Hanushek and Woessmann. These updates both support and complicate Easterly's central message about incentives.
 
 ## Who should read it and what to read next
 

@@ -30,6 +30,10 @@ Landes argues that Europe's rise resulted from a mix of climate, institutions an
 
 The book proceeds through thematic and regional chapters. It begins with the impact of climate and geography, then moves through Europe's intellectual and technical history, the industrial revolution, imperialism and the later experience of Asia, Latin America and Africa. The prose is lively and argumentative, and it uses anecdotes freely, which makes it readable but requires checking.
 
+## Key ideas to know
+
+Terms to track include the Weber thesis, which links Protestant values to capitalism and which Landes endorses in modified form. Geographic determinism refers to explanations that rely on climate and resources, and Landes uses it selectively. Institutional explanations focus on property rights and political structure. Technological paths describes the cumulative nature of invention, with examples such as the clock and the printing press. The Needham question asks why China, with early technology, did not industrialise first. These are the anchors of the book's argument.
+
 ## Why it still matters today
 
 The culture-versus-institutions debate is still active. Work by Acemoglu and Robinson stresses institutions, while others return to culture, trust and norms as drivers of development. Landes is a useful representative of one side, and the book is a reminder that large narratives about national character deserve scrutiny.
@@ -42,9 +46,17 @@ The book is valuable as a source of hypotheses. Each claim about values, institu
 
 Turn one of Landes's cultural claims into a research design. He argues that attitudes toward time and work mattered for industrial success. An analyst could operationalise this by using survey measures of trust and time preference, and relating them to investment rates or firm productivity across regions. The design would need to address reverse causation, since wealth can shape values, and omitted variables, since institutions and culture are correlated. Natural experiments such as historical boundaries that divide similar groups under different institutions could help. Even if the analysis does not settle the matter, it shows how to convert a grand narrative into testable propositions, which is a core skill of the applied economist.
 
+## A project you could run on Indonesian data
+
+To apply the book in a disciplined way, choose one claim and design an empirical test. For example, examine whether regions of Indonesia with historically stronger trading cultures, or with different colonial institutions, show differences in firm formation or trust today. Use survey data on trust, data on business registrations and historical information on administrative systems. Be explicit about the risk that correlation reflects other factors such as geography or migration. The lesson is to keep the book's imaginative hypotheses but subject them to the evidence standards of modern empirical economics.
+
 ## A critical assessment
 
 The book is criticised for Eurocentrism, for deterministic arguments about culture and for selective use of examples. Pomeranz and Allen present alternative explanations, and many economists find cultural explanations hard to test and prone to circular reasoning. The treatment of non-European societies is sometimes dismissive. These criticisms are part of why reading the book alongside contrasting work is so instructive.
+
+## What research since then has shown
+
+The culture-versus-institutions debate has been sharpened by empirical research. Studies of trust, such as those by Algan and Cahuc and by Guiso, Sapienza and Zingales, find that inherited cultural traits can influence economic outcomes. Natural experiments, such as comparisons across historical borders, often show that institutions have strong effects even among populations with similar cultures. Work on the persistence of historical traits suggests that both culture and institutions matter and interact. The question of the Needham puzzle has been reinterpreted in light of evidence of early Chinese commercial sophistication, which undermines the strict Eurocentric narrative.
 
 ## Who should read it and what to read next
 

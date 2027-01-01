@@ -30,6 +30,10 @@ The key concept is the fictitious commodity. Land, labour and money are not prod
 
 The book is organised in three parts. The first analyses the international system, including the gold standard, the balance of power and liberal finance. The second describes the rise of the market economy in England, including the enclosure movement and the Poor Law debates. The third examines the protective counter-movement. The argument is historical and interpretive, with extensive use of English social history.
 
+## Key ideas to know
+
+The main concepts are the fictitious commodity, the double movement and embeddedness. Also important are the self-regulating market, which Polanyi considers a utopian project, and the gold standard, which he sees as the institutional backbone of nineteenth century liberal order. The idea of protective counter-movement covers factory legislation, social insurance, tariffs and central banking. Once these terms are clear, the historical narrative reads as an argument about the limits of market society.
+
 ## Why it still matters today
 
 The ideas reappear in discussions of globalisation backlash, labour market flexibility, climate transitions and the politics of debt. The concept of embeddedness, the idea that markets are shaped by social institutions, is used in sociology and economics alike. The double movement is a useful frame for understanding why populist movements arise when change is rapid and protections are weak.
@@ -42,9 +46,17 @@ For economic analysis the book offers a way to think about the social limits of 
 
 Take a fuel subsidy reform. List the channels of impact, including prices, transport costs, food prices and wages. Identify protected groups and the existing safety nets, and examine whether cash transfers or other compensation were announced and implemented before prices changed. Record the timeline of public reaction, and compare with the policy design. The framework predicts that reforms that expose households to price risk without protection are more likely to be reversed or diluted. Compare episodes with different sequencing to see whether the predictions hold.
 
+## A project you could run on Indonesian data
+
+For analysis, build a reform sequencing matrix. List a set of major economic reforms in Indonesia over recent decades, such as subsidy changes, labour regulation, trade liberalisation and land titling. For each, record the adjustment costs, the compensation measures announced and delivered, and the social response in terms of protests, legal challenges or political changes. Compare the cases to see whether reforms accompanied by credible protection were more durable. This approach gives a systematic way to apply Polanyi's framework to policy design and to anticipate the politics of the next reform.
+
 ## A critical assessment
 
 Historians have challenged some of the book's factual claims, notably the account of the Speenhamland system and the claim that markets were largely absent before the nineteenth century. Economists note that the book gives little formal analysis and that some protective measures, such as tariffs, may have harmed growth. Polanyi's characterisation of classical liberalism is also seen as a caricature by defenders of market economies. Nonetheless, the central insight about the social embedding of markets has aged well.
+
+## What research since then has shown
+
+Modern scholarship has both extended and challenged Polanyi. Historians have shown that the Speenhamland system operated differently from his description, and that markets existed long before the nineteenth century. Economists and political scientists have revived the concept of embeddedness, with Rodrik's work on globalisation and the trilemma echoing Polanyi's themes. Empirical studies of the globalisation backlash, for example those linking import competition to political polarisation, provide evidence for a double movement in practice. The literature on social protection and the political feasibility of reform draws on the same intuition.
 
 ## Who should read it and what to read next
 
