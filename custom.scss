@@ -755,3 +755,12 @@ main.content a.lr-card, main.content a.lr-card:hover { border-bottom:1px solid v
   .wrap.lib .ball, .wrap.lib .ball * { animation:none !important; }
   .dock, .totop { -webkit-backdrop-filter:none !important; backdrop-filter:none !important; }
 }
+
+/* CV card on the Contact page */
+.vx-btn.gold { background:linear-gradient(180deg,#E9C48A,#D4A060); border-color:#C8860D; color:#3D2B1F!important; }
+.vx-cv { display:flex; gap:1.3rem; align-items:flex-start; padding:1.6rem 1.7rem; border-radius:20px; background:linear-gradient(135deg,var(--card),var(--paper)); border:1px solid var(--line); box-shadow:0 10px 30px rgba(61,43,31,.08); margin:1rem 0 1.2rem; }
+.vx-cvi { flex:0 0 54px; height:54px; border-radius:16px; display:grid; place-items:center; background:linear-gradient(135deg,#D9A441,#C8860D); }
+.vx-cvi svg { width:26px; height:26px; fill:none; stroke:#fff; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+.vx-cvt { min-width:0; } .vx-cvt h3 { margin:0 0 .4rem; font-family:"Newsreader",serif; color:var(--cocoa); font-size:1.35rem; }
+.vx-cvt p { margin:.2rem 0 .8rem; } .vx-cvt .vx-fine { margin:.8rem 0 0; font-size:.85rem; color:var(--muted); }
+@media (max-width:560px){ .vx-cv { flex-direction:column; } }
