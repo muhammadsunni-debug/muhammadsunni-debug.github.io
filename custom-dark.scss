@@ -64,3 +64,8 @@ main.content table, main.content table.rv, .table { background-color:transparent
 .lc-txt h4 { color:#F2EBDD; }
 .lc-no { color:rgba(242,235,221,.09); }
 .ie-img { box-shadow:0 14px 28px rgba(0,0,0,.5); }
+
+/*-- scss:rules --*/
+.dock { background:rgba(33,23,15,.5); border-color:rgba(255,255,255,.12); box-shadow:0 18px 50px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.12); }
+.dock a { background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(224,166,58,.1)); border-color:rgba(255,255,255,.14); color:#E8D5B0; box-shadow:0 3px 10px rgba(0,0,0,.35); }
+.dock a.on { background:var(--gold); color:#17100a; }
