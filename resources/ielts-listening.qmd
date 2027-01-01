@@ -4,35 +4,25 @@ title: "IELTS Listening: Five Recommended Resources"
 
 Build listening accuracy before moving to authentic timed tests. The selection below comes from my January 2027 reading and learning guide. Band ranges are suggested learning levels and not guaranteed outcomes.
 
-## Get Ready for IELTS Listening
+```{=html}
+<div class="ie-item"><div class="ie-img"><img src="../images/lib/ie-l01.webp" alt="Get Ready for IELTS Listening" loading="lazy"></div><div class="ie-txt"><span class="ie-no">01</span><h2>Get Ready for IELTS Listening</h2><p class="ie-by"><em>Jane Short, 2012, Collins</em>. Foundation, approx. Band 4 to 5.</p><p>A gentle route into forms, maps, numbers and everyday conversations. The graded audio exercises build confidence before full-length tests.</p></div></div>
+```
 
-*Jane Short, 2012, Collins*. Foundation, approx. Band 4 to 5.
+```{=html}
+<div class="ie-item"><div class="ie-img"><img src="../images/lib/ie-l02.webp" alt="Listening for IELTS" loading="lazy"></div><div class="ie-txt"><span class="ie-no">02</span><h2>Listening for IELTS</h2><p class="ie-by"><em>Fiona Aish and Jo Tomlinson, 2019, Collins, 2nd ed.</em>. Skill-building, approx. Band 5 to 6+.</p><p>Targets common question types, distractors and spelling mistakes systematically. Review the transcripts after every session to see exactly why an answer was missed.</p></div></div>
+```
 
-A gentle route into forms, maps, numbers and everyday conversations. The graded audio exercises build confidence before full-length tests.
+```{=html}
+<div class="ie-item"><div class="ie-img"><img src="../images/lib/ie-l03.webp" alt="Improve Your Skills: Listening &amp; Speaking for IELTS 6.0 to 7.5" loading="lazy"></div><div class="ie-txt"><span class="ie-no">03</span><h2>Improve Your Skills: Listening &amp; Speaking for IELTS 6.0 to 7.5</h2><p class="ie-by"><em>Joanna Preshous, 2014, Macmillan Education</em>. Intermediate to advanced.</p><p>Bridges general listening ability and exam technique by combining focused listening tasks with vocabulary and pronunciation practice. Useful for learners aiming beyond Band 6.</p></div></div>
+```
 
-## Listening for IELTS
+```{=html}
+<div class="ie-item"><div class="ie-img"><img src="../images/lib/ie-l04.webp" alt="IELTS Trainer 2 Academic" loading="lazy"></div><div class="ie-txt"><span class="ie-no">04</span><h2>IELTS Trainer 2 Academic</h2><p class="ie-by"><em>Anthea Bazin, Amanda French, Miles Hordern and Katy Salisbury, 2019, Cambridge University Press</em>. Guided and timed practice, all skills.</p><p>Six tests with guided support on the early ones, so strategies can be practised before moving to independent exam conditions. Especially useful for reviewing difficult listening items.</p></div></div>
+```
 
-*Fiona Aish and Jo Tomlinson, 2019, Collins, 2nd ed.*. Skill-building, approx. Band 5 to 6+.
-
-Targets common question types, distractors and spelling mistakes systematically. Review the transcripts after every session to see exactly why an answer was missed.
-
-## Improve Your Skills: Listening & Speaking for IELTS 6.0 to 7.5
-
-*Joanna Preshous, 2014, Macmillan Education*. Intermediate to advanced.
-
-Bridges general listening ability and exam technique by combining focused listening tasks with vocabulary and pronunciation practice. Useful for learners aiming beyond Band 6.
-
-## IELTS Trainer 2 Academic
-
-*Anthea Bazin, Amanda French, Miles Hordern and Katy Salisbury, 2019, Cambridge University Press*. Guided and timed practice, all skills.
-
-Six tests with guided support on the early ones, so strategies can be practised before moving to independent exam conditions. Especially useful for reviewing difficult listening items.
-
-## IELTS 20 Academic: Authentic Practice Tests
-
-*Cambridge University Press and Assessment, 2025, Cambridge*. Authentic exam practice, all skills.
-
-A dependable benchmark for test readiness. Use the four official practice papers under time limits, then classify errors by question type, attention, vocabulary or spelling.
+```{=html}
+<div class="ie-item"><div class="ie-img"><img src="../images/lib/ie-l05.webp" alt="IELTS 20 Academic: Authentic Practice Tests" loading="lazy"></div><div class="ie-txt"><span class="ie-no">05</span><h2>IELTS 20 Academic: Authentic Practice Tests</h2><p class="ie-by"><em>Cambridge University Press and Assessment, 2025, Cambridge</em>. Authentic exam practice, all skills.</p><p>A dependable benchmark for test readiness. Use the four official practice papers under time limits, then classify errors by question type, attention, vocabulary or spelling.</p></div></div>
+```
 
 ## Practical note
 

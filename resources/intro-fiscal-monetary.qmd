@@ -1,0 +1,48 @@
+---
+title: "Introduction to Fiscal and Monetary Policy"
+---
+
+Governments and central banks influence demand, prices and stability through two main sets of tools. This note introduces both, shows how they interact and lists the questions an analyst should ask.
+
+## Fiscal policy
+
+Fiscal policy is the use of government revenue and spending to influence the economy.
+
+- **Instruments.** Taxes, transfers, subsidies, public investment and the financing of the budget deficit.
+- **Stance.** An expansionary stance raises spending or cuts taxes. A contractionary stance does the opposite.
+- **Multipliers.** A change in spending can raise output by more or less than the initial amount. The size depends on slack in the economy, leakages to imports and how the spending is financed.
+- **Automatic stabilisers.** Progressive taxes and unemployment transfers cushion downturns without new decisions.
+- **Debt sustainability.** Whether debt can be serviced depends on the interest rate, growth and the primary balance. In Indonesia, state finance law sets a deficit ceiling of 3 percent of GDP and a debt ceiling of 60 percent of GDP.
+- **Quality of spending.** Composition matters. Productive investment, social protection and subsidies have different effects on growth and distribution.
+
+## Monetary policy
+
+Monetary policy is the management of money, credit and interest rates by the central bank.
+
+- **Objectives.** Price stability is central. Many central banks, including Bank Indonesia, also consider the exchange rate and financial stability.
+- **Instruments.** The policy rate, reserve requirements, open market operations, liquidity facilities and foreign-exchange intervention.
+- **Transmission.** Policy rates affect market rates, credit, asset prices, the exchange rate and expectations, and through these reach consumption, investment and inflation, usually with a lag.
+- **Credibility.** Anchored expectations make disinflation cheaper. Independence and clear communication support credibility.
+- **Open economy constraints.** Capital flows and the exchange rate limit how far domestic rates can depart from global conditions.
+
+## How they interact
+
+| Question | Fiscal policy | Monetary policy |
+|---|---|---|
+| Who decides | Government and parliament | Central bank |
+| Main tools | Taxes, spending, borrowing | Policy rate, liquidity, reserves |
+| Speed | Often slower to legislate, faster to reach targeted groups | Fast to announce, slow to transmit |
+| Main risk | Debt sustainability and crowding out | Inflation, capital-flow reversals |
+
+The policy mix matters. Large deficits financed at high rates can complicate disinflation, while coordinated but independent decisions can support stability and growth.
+
+## Questions for an analyst
+
+1. Is the fiscal stance consistent with the current output gap and with financing conditions?
+2. Is the policy rate high enough, relative to inflation expectations, to keep inflation on target?
+3. How do exchange-rate moves change the effect of the policy mix?
+4. Which groups carry the costs and benefits of the policy change?
+
+## Where to go next
+
+Read the [introduction to macroeconomics and microeconomics](intro-macro-micro.qmd) first if these ideas are new. The [Library](../library.qmd#toolkit) lists time-series methods such as VAR and ECM that are commonly used to study policy transmission.

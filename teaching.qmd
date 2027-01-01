@@ -25,6 +25,8 @@ The following notes are introductory, personal learning materials for students a
 
 ### Applied economics and data analysis
 
+- [Introduction to Macroeconomics and Microeconomics](resources/intro-macro-micro.qmd). A short orientation to how households, firms, markets and whole economies behave.
+- [Introduction to Fiscal and Monetary Policy](resources/intro-fiscal-monetary.qmd). The main stabilisation tools, how they work and how they interact.
 - [Reading High-Frequency Economic Indicators](resources/macro-indicators.qmd). A practical framework for interpreting indicators of household demand, investment and economic activity.
 - [Measuring Import Concentration and Supplier Dependence](resources/trade-concentration.qmd). A short guide to product-level trade shares, concentration measures and their limitations.
 - [Excel for Economic Data Analysis](resources/excel-economic-data.qmd). A workflow for cleaning, transforming and visualising economic datasets.

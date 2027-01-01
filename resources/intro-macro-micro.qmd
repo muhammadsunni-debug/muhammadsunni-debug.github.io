@@ -1,0 +1,37 @@
+---
+title: "Introduction to Macroeconomics and Microeconomics"
+---
+
+A short orientation for students and practitioners. Microeconomics asks how individual households and firms decide, and how markets bring their decisions together. Macroeconomics asks how the economy behaves as a whole, including output, prices, jobs and the external accounts. Good policy analysis moves between the two.
+
+## Microeconomics: decisions and markets
+
+- **Scarcity and opportunity cost.** Resources are limited, so every choice gives up the next best alternative.
+- **Demand and supply.** Prices coordinate buyers and sellers. Shifts in demand or supply change the equilibrium price and quantity.
+- **Elasticity.** It measures how strongly quantities respond to price or income changes. It matters for taxes, subsidies and pricing policy.
+- **Consumer and producer theory.** Households maximise welfare under a budget. Firms choose inputs and output given costs and technology.
+- **Market structure.** Perfect competition, monopoly and oligopoly shape prices, entry and efficiency.
+- **Market failure.** Externalities, public goods, information problems and market power explain why governments intervene.
+
+## Macroeconomics: the economy as a whole
+
+- **GDP and growth.** Output can be measured by production, expenditure and income. Long-run growth depends on capital, labour and productivity.
+- **Inflation.** A sustained rise in the general price level. Read headline and core measures together.
+- **Unemployment and labour markets.** Include participation, informality and underemployment, which matter greatly in Indonesia.
+- **Aggregate demand and supply.** Explain why output and prices move together or apart over the cycle.
+- **Open economy.** Exchange rates, trade and capital flows link a country to global conditions. The balance of payments records these links.
+- **Policy.** Fiscal and monetary policy are the main stabilisation tools. See the [introduction to fiscal and monetary policy](intro-fiscal-monetary.qmd).
+
+## How the two connect
+
+Macro outcomes are the sum of many micro decisions. Modern macroeconomics builds aggregate models from household and firm behaviour, which is why the microfoundations of consumption, investment and pricing matter. In the other direction, a national shock such as a currency depreciation changes relative prices and therefore individual decisions.
+
+## Questions to test your understanding
+
+1. If the price of a staple food rises, why might households with lower incomes adjust differently from higher-income households?
+2. Why can GDP growth be strong while many workers remain informal and underemployed?
+3. How does a weaker currency affect import-dependent firms and exporters differently?
+
+## Where to go next
+
+Start with the accessible titles in the [Library](../library.qmd#reading), then practise with public data. The [high-frequency indicators note](macro-indicators.qmd) shows how to read household demand, investment and activity data.
