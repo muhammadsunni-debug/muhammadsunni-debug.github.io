@@ -21,9 +21,17 @@ Historical and biographical, with a critical reading. It places the figure in In
 
 Born in Malang in 1927, Widjojo studied economics at the University of Indonesia and earned his doctorate at the University of California, Berkeley in 1961. He taught at the University of Indonesia and was an adviser to the army's staff college in the 1960s. He headed the National Development Planning Agency (Bappenas) from 1967 to 1983, and was then Coordinating Minister for Economy, Finance and Industry until 1988, followed by an advisory role. He died in 2012.
 
+## Historical context
+
+When Widjojo's team took charge, the economy was in severe distress. Inflation exceeded 600 percent in 1966, the budget was financed by printing money, exports had stagnated, infrastructure was decayed and foreign debt was unpaid. Political change in 1965 and 1966 opened the way for a reorientation. The new government sought help from the International Monetary Fund and creditor countries, and the technocrats drew up a programme to stabilise prices and rehabilitate the economy before moving to longer term planning.
+
 ## Why this figure is remembered
 
 He led the technocrats who stabilised the economy after the high inflation of the mid 1960s, and designed the five-year development plans (Repelita) beginning in 1969. He is often described as the leader of the Berkeley Mafia.
+
+## Key episodes
+
+Key episodes include the 1966 stabilisation programme and the debt rescheduling in Paris in 1966 and 1970, the launch of the first five-year plan in 1969, the response to the oil windfall of the 1970s including the rice and fertiliser programmes, the devaluations of 1978 and 1983, and the reforms of the mid 1980s after the oil price collapse. In each case the team combined macroeconomic caution with selective public investment.
 
 ## Core ideas and values
 
@@ -33,6 +41,14 @@ The approach combined stabilisation, a balanced budget, rehabilitation of infras
 
 He designed the stabilisation programme that cut inflation from above 600 percent in 1966 to much lower levels within a few years, established the planning system and the aid coordination group, and shaped policy during the oil boom.
 
+## Terms to know
+
+Terms to know: stabilisation, rehabilitation, Repelita, Bappenas, balanced budget principle, Berkeley Mafia and trilogy of development (stability, growth and equity). The trilogy became a popular slogan of the New Order, and its three elements are still used to frame development goals.
+
+## How this figure compares with others
+
+Compared with Sumitro, his teacher, Widjojo was more cautious about industrial intervention and more focused on macro stability. Compared with Mubyarto and other critics, he gave more weight to growth and poverty reduction through aggregate policy than to questions of cultural or moral fit. His role in building an economic team that worked across ministries is regarded as a distinct institutional innovation.
+
 ## Legacy and relevance today
 
 The period from 1967 to 1997 saw rapid growth and a large fall in poverty, which is often credited to his team, although it also produced centralisation and dependence on patronage. The technocratic style influences the institutions of economic management today.
@@ -41,9 +57,17 @@ The period from 1967 to 1997 saw rapid growth and a large fall in poverty, which
 
 His stabilisation case is a template for studying disinflation. Track inflation, the fiscal balance, money growth and the exchange rate in 1966 to 1970 and ask which measures mattered most.
 
+## Applying the legacy as a lens
+
+Widjojo's work is a reminder that stabilisation and planning require institutional capacity. Analysts can study how a central planning agency, a finance ministry and a central bank coordinate, and what rules keep budgets credible. The lessons feed into present questions on fiscal rules, the independence of institutions and the quality of long-term plans.
+
 ## A worked case
 
 Assemble annual data on inflation, money supply, fiscal deficit and rice prices for 1965 to 1972. Show how the balanced budget rule and foreign assistance reduced monetary financing, and how inflation followed. Compare with other stabilisation episodes such as Bolivia in 1985.
+
+## Data sources and indicators
+
+Sources include historical national accounts, the consumer price index series from the 1960s, government finance statistics, the plan documents themselves and poverty estimates from the national surveys starting in 1976. Useful indicators are inflation, the fiscal balance as a share of GDP, rice production, the poverty rate and the ratio of investment to GDP.
 
 ## A project you could run on Indonesian data
 
@@ -52,6 +76,8 @@ A project could measure poverty reduction by province during the Repelita years,
 ## A critical assessment
 
 Critics claim that the technocrats tolerated cronyism, centralised control and resource dependence, and that the approach left the economy fragile to the 1997 crisis. Defenders note the record on stability and poverty reduction and the political constraints of the time.
+
+Historians remain divided. One view sees technocrats who rescued the economy and delivered lasting growth. Another sees advisers who served an authoritarian regime and neglected political participation and environmental costs. A careful analyst can accept that the macro record was strong while also recognising the governance problems that accompanied it.
 
 ## Where to start reading
 

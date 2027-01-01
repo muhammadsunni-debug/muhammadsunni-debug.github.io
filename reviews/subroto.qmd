@@ -21,9 +21,17 @@ Historical and biographical, with a critical reading. It places the figure in In
 
 Born in 1923 in Central Java, Subroto studied at the University of Indonesia and trained in economics and politics. He served as Minister of Manpower and then, from 1978 to 1988, as Minister of Mines and Energy, and was Secretary General of OPEC from 1988 to 1994. He later led organisations dealing with energy and education and lived to 2022, aged 99.
 
+## Historical context
+
+Subroto led energy policy during a dramatic period. The oil price shock of 1973 and 1974 and the second shock of 1979 delivered large windfalls to Indonesia, which was a member of OPEC and an exporter of crude. Oil and gas provided the majority of government revenue and export earnings for much of the late 1970s and early 1980s. The price collapse in 1986 then forced a painful adjustment. Managing this cycle was one of the central tasks of economic policy.
+
 ## Why this figure is remembered
 
 His decade as energy minister covered the oil boom and the price shocks of the early 1980s, and his term at OPEC fell during the period of low prices and the Gulf War. He became a respected voice on energy policy.
+
+## Key episodes
+
+Important points in his career include the expansion of production sharing contracts, the development of liquefied natural gas exports from Arun and Bontang, the domestic fuel pricing policy that kept retail prices below market, and the role he played as OPEC Secretary General in balancing member interests during a period of weak prices. He also advised later on energy security and served in academic and civic organisations.
 
 ## Core ideas and values
 
@@ -33,6 +41,14 @@ Subroto argued for managing oil wealth prudently, developing domestic energy inf
 
 His work shaped production sharing arrangements, domestic fuel supply policies and Indonesia's role in OPEC diplomacy. He helped build state energy institutions.
 
+## Terms to know
+
+Terms to know: production sharing contract, cost recovery, liquefied natural gas, OPEC quota, fuel subsidy and the national oil company Pertamina. Cost recovery, the mechanism by which contractors recoup costs before profit is shared, is often at the centre of debates on how the state captures resource rents.
+
+## How this figure compares with others
+
+Compared with the finance ministers of his time, he was closer to the operational side of the resource sector, with responsibility for companies such as Pertamina and for contracts with foreign oil firms. Compared with Widjojo, who managed the macroeconomic use of oil revenue, Subroto shaped the sector that produced it. Together they form a picture of how the oil economy worked.
+
 ## Legacy and relevance today
 
 Indonesia left OPEC and later rejoined and withdrew again, and is now a net oil importer. His term is studied as the high point of the oil era, and the lessons about windfalls remain relevant for the energy transition.
@@ -41,9 +57,17 @@ Indonesia left OPEC and later rejoined and withdrew again, and is now a net oil 
 
 Use his era as a case in resource revenue management. Track the share of oil and gas in government revenue and exports, and examine how windfalls were used for investment and subsidies.
 
+## Applying the legacy as a lens
+
+His period is a standard case for thinking about commodity dependence. Analysts can examine the share of resource revenue in the budget, the existence of stabilisation mechanisms, the link between subsidies and consumption, and the success of diversification. Present questions about coal, nickel and palm oil windfalls echo the same challenges.
+
 ## A worked case
 
 Compile oil revenue, fuel subsidy spending and public investment over 1970 to 2020. Show that subsidy costs grew as production fell and consumption rose, and relate the trajectory to policy choices. The case illustrates the need for stabilisation funds and for pricing reform.
+
+## Data sources and indicators
+
+Sources include the energy ministry's production and lifting data, budget documents on oil and gas revenue and fuel subsidies, the BP Statistical Review and OPEC bulletins, and customs data on energy trade. Useful indicators are the oil and gas share of government revenue, net oil trade balance, reserve replacement ratio and subsidy spending as a share of GDP.
 
 ## A project you could run on Indonesian data
 
@@ -52,6 +76,8 @@ A project could model the fiscal cost of fuel subsidies under different oil pric
 ## A critical assessment
 
 The oil era left Indonesia with entrenched fuel subsidies and weak incentives for diversification. Critics say that windfall revenue was not saved enough and that energy governance was opaque. Supporters note that oil revenue financed important development spending.
+
+Arguments continue over whether Indonesia managed the oil era well. Supporters point to investment in infrastructure and rural development funded by oil. Critics point to limited saving, persistent subsidies and weak diversification. Comparison with Norway's sovereign wealth fund or Malaysia's handling of oil revenue helps to put these views in perspective.
 
 ## Where to start reading
 

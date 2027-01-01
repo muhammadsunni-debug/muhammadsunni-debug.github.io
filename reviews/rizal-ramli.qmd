@@ -21,9 +21,17 @@ Historical and biographical, with a critical reading. It places the figure in In
 
 Born in Padang in 1954, Rizal Ramli studied engineering at the Bandung Institute of Technology and earned a doctorate in economics at Boston University. He became a well known activist and was imprisoned in the late 1970s for student protests. He later headed the national logistics agency Bulog, served as Coordinating Minister for Economic Affairs under Abdurrahman Wahid, Minister of Finance and later Coordinating Minister for Maritime Affairs under Joko Widodo. He died in 2024.
 
+## Historical context
+
+Rizal Ramli emerged in a later generation shaped by the political and economic upheavals of the late New Order and the reform era. The 1997 to 1998 crisis, the intervention of the International Monetary Fund and the restructuring of banks and debt were central experiences. Many economists reassessed the orthodox programmes, and some argued that they deepened the recession. His voice belonged to this reassessment.
+
 ## Why this figure is remembered
 
 He advised on debt and restructuring, was outspoken in criticism of economic policy and the role of international institutions, and became a public commentator.
+
+## Key episodes
+
+His career included activism in the 1970s, research and advocacy through economic think tanks in the 1990s, a period as head of Bulog and minister in the Wahid government, when he dealt with debt and state-owned enterprise issues, and a return to government in 2015 as a coordinating minister, where he pushed for large infrastructure and energy projects while criticising some plans. He remained outspoken after leaving office.
 
 ## Core ideas and values
 
@@ -33,6 +41,14 @@ He argued against strict austerity and for policies to expand domestic demand an
 
 His contributions lie in his public advocacy, his policy stints, and his role in shaping debates on debt, state enterprise governance and the maritime economy.
 
+## Terms to know
+
+Terms to know: austerity, fiscal stimulus, debt restructuring, Bulog, contingent liability, state-owned enterprise leverage and the maritime axis. Contingent liabilities are obligations that arise only if certain events occur, such as guarantees of enterprise debt, and are often underestimated in official debt figures.
+
+## How this figure compares with others
+
+Compared with the technocrats of the New Order, he was more sceptical of international lenders and more willing to advocate expansion and nationalist policy. Compared with Faisal Basri, with whom he shared concerns about rent-seeking and dependence on external actors, he was more involved in direct political roles. Both show that public economic debate in the reform era included strong critical voices.
+
 ## Legacy and relevance today
 
 He remains a reference for those who favour a more state-led, nationalist economic strategy, and his statements influenced public discussion of debt and foreign borrowing.
@@ -41,9 +57,17 @@ He remains a reference for those who favour a more state-led, nationalist econom
 
 Use his positions as hypotheses to test. For instance, compare growth, inflation and debt dynamics under austerity and stimulus episodes, and examine how debt structure affects vulnerability.
 
+## Applying the legacy as a lens
+
+Reading him usefully means separating claims that can be tested from those that are political. Statements about the effect of austerity, the structure of debt or the efficiency of public projects can be examined with data. Assessing them carefully, and not accepting or dismissing them on political grounds, is the analytical way to use a critic's argument.
+
 ## A worked case
 
 Select an episode of debt restructuring or fiscal stimulus and compare outcomes with a control group of similar countries using synthetic control. Check whether expansion supported recovery without unsustainable debt.
+
+## Data sources and indicators
+
+Sources include the finance ministry's debt statistics, state enterprise financial reports, IMF and World Bank debt sustainability analyses, the national accounts and balance of payments. Useful indicators are public debt to GDP, interest to revenue, the ratio of enterprise debt to equity, external debt composition and the share of short-term foreign debt.
 
 ## A project you could run on Indonesian data
 
@@ -52,6 +76,8 @@ A project could assess the sustainability of state enterprise debt and its conti
 ## A critical assessment
 
 Critics judged some of his proposals as populist or lacking in fiscal detail, and his periods in office were short and contentious. Supporters praise his independence and focus on inequality.
+
+His strongest arguments concern the risks of dependence on external finance and the importance of domestic demand. His weaker points are where proposals lacked costing or clear mechanisms. A fair reader tests each proposal on its own merits, using data and comparative experience.
 
 ## Where to start reading
 

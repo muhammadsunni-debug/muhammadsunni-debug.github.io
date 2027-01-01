@@ -21,9 +21,17 @@ Historical and biographical, with a critical reading. It places the figure in In
 
 Born in Surakarta in 1928, Wardhana studied at the University of Indonesia and received his doctorate at Berkeley in 1962. He was a member of the economic team from the 1960s, served as Minister of Finance from 1968 to 1983, and then as Coordinating Minister for Economy, Finance and Industry from 1983 to 1988. He died in 2015.
 
+## Historical context
+
+Wardhana's tenure covered a period of great changes in the global economy: the collapse of Bretton Woods, two oil shocks, the global recession of the early 1980s and the fall in oil prices in 1986. Each required a response in fiscal and exchange rate policy. Indonesia relied on oil for about two-thirds of government revenue in the early 1980s, so the price fall threatened the budget and the balance of payments. The government needed to raise non-oil revenue and promote non-oil exports quickly.
+
 ## Why this figure is remembered
 
 He presided over the devaluation of 1978 and of 1983 and the 1983 tax reform, which replaced the old tax system with a modern one, and he oversaw the 1986 devaluation and deregulation measures.
+
+## Key episodes
+
+The important episodes are the 1971 exchange rate policy and the devaluation of 1978, the postponement of large projects in 1983, the tax reform of 1983 to 1985, the devaluation of 1986, and the customs and port reform that replaced the state inspection system with private surveyors. He also worked on debt management, and later served on international bodies, and as an adviser.
 
 ## Core ideas and values
 
@@ -33,6 +41,14 @@ Wardhana emphasised a balanced budget, exchange rate flexibility when needed and
 
 The 1983 tax reform created income tax and value added tax based on self-assessment, and the customs reform of the late 1980s reduced the role of the inspection agency. These measures broadened the non-oil revenue base.
 
+## Terms to know
+
+Terms to know: self-assessment, value added tax, non-oil revenue, devaluation, pre-shipment inspection and the tax holiday. Self-assessment, introduced in 1983, shifted the burden of computing tax to the taxpayer and was a major institutional change.
+
+## How this figure compares with others
+
+Compared with Radius Prawiro, who concentrated on finance and trade promotion, Wardhana was more focused on budget discipline and revenue. Compared with Widjojo, he was closer to the daily management of public finance. The three together formed the core of economic policymaking for nearly two decades.
+
 ## Legacy and relevance today
 
 Indonesia's tax system still rests on the 1983 framework, and the tax ratio remains low, so debates on reform continue. His approach to adjusting to oil price falls is often cited as an example of timely policy.
@@ -41,9 +57,17 @@ Indonesia's tax system still rests on the 1983 framework, and the tax ratio rema
 
 His record offers a way to study tax reform. Compare revenue, tax ratio and compliance before and after the 1983 reform, and the response to later reforms.
 
+## Applying the legacy as a lens
+
+For analysis, Wardhana's record shows the value of acting early on revenue. The ratio of tax to GDP, the share of non-oil revenue and the compliance rate are the measures to follow. The present debates on tax ratio targets, the reform of the tax administration and the scope of incentives all relate to the framework he put in place.
+
 ## A worked case
 
 Construct the time series of non-oil tax revenue as a share of GDP from 1980 to 2000, and identify the breaks around 1983 and 1985. Compare with reform episodes in other countries. The exercise shows both the achievement and the persistent low ratio.
+
+## Data sources and indicators
+
+Sources include the budget outturn series of the finance ministry, tax revenue statistics by type, the tax office's compliance reports, exchange rate series and the national accounts. Useful indicators are the tax ratio, the value added tax productivity ratio, the share of non-oil exports in total exports, and the real effective exchange rate.
 
 ## A project you could run on Indonesian data
 
@@ -52,6 +76,8 @@ A project could estimate the tax gap for value added tax using input-output tabl
 ## A critical assessment
 
 Critics point to the low tax ratio that persists, the reliance on oil revenue that delayed reform, and the weak enforcement. Supporters say the reform was a foundation that later governments did not build upon enough.
+
+The low tax ratio, which remains around a tenth of GDP, invites two explanations. One stresses weak administration and politically protected exemptions. The other stresses a large informal sector and the structure of the economy. Studies of countries at a similar income level can help to judge how much is attributable to each factor.
 
 ## Where to start reading
 

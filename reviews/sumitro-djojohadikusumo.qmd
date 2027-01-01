@@ -21,9 +21,17 @@ Historical and biographical, with a critical reading. It places the figure in In
 
 Born in Kebumen in 1917, Sumitro studied economics at the Netherlands School of Economics in Rotterdam and received his doctorate there in 1943. He returned to take part in the independence struggle, served as an envoy abroad, and later as Minister of Trade and Industry and Minister of Finance in the 1950s. Involved in the regional rebellion of the late 1950s, he spent years in exile, and returned in the late 1960s to serve as Minister of Trade and later Minister of Research. He taught at the University of Indonesia and died in 2001.
 
+## Historical context
+
+Sumitro came of age when Indonesia had almost no indigenous industrial base and very few trained economists. After independence the new government had to build institutions for trade, money and planning with limited expertise, and it faced a large trade sector dominated by foreign and ethnic Chinese firms. His early policies responded to this structure. The aim was to widen the participation of indigenous entrepreneurs, to encourage manufacturing and to create a planning capacity that could guide investment.
+
 ## Why this figure is remembered
 
 He is regarded as the founder of modern economics education in Indonesia, and a mentor to the group of economists later known as the Berkeley Mafia. He designed the Benteng programme to nurture indigenous importers, a policy whose record was mixed.
+
+## Key episodes
+
+Important episodes include the Benteng programme of the early 1950s, his tenure as finance minister and the design of early development plans, his departure into exile after the regional rebellion of 1958, and his return in the late 1960s as Minister of Trade and later Minister of Research. During the New Order he promoted export diversification, and in later years he wrote on the need to reduce the high cost economy. He also trained students at the University of Indonesia who later became central in policymaking.
 
 ## Core ideas and values
 
@@ -33,6 +41,14 @@ Sumitro stressed industrialisation and planning to transform an agrarian economy
 
 He shaped the early development plans, trained a generation of economists, and helped establish research institutions. His work on trade and industry policy and on the economic history of Indonesia influenced policy debate for decades.
 
+## Terms to know
+
+Terms to know: Benteng (the fortress programme for indigenous importers), import substitution, high cost economy, planning and the Repelita five-year plans. The phrase high cost economy, which he used for the burden of leakage and inefficiency on investment, remains common in policy debate and is a useful shorthand for transaction costs.
+
+## How this figure compares with others
+
+Compared with Hatta, Sumitro was more oriented to industrial planning and to the integration of the economy with global markets. Compared with Widjojo, who was his student and who focused on stabilisation and orderly planning, Sumitro was more willing to intervene to build specific sectors. Their differences show that the technocrats were not uniform in their views.
+
 ## Legacy and relevance today
 
 His students led economic management under the New Order, and his family remained prominent in politics and business. Debates on industrial policy, domestic entrepreneurs and the quality of investment still echo his themes.
@@ -41,9 +57,17 @@ His students led economic management under the New Order, and his family remaine
 
 His concerns suggest a set of indicators: the structure of output, the depth of domestic value added, the share of manufacturing in exports and the level of leakage in public projects. An analyst can track these over time to judge whether industrialisation is progressing.
 
+## Applying the legacy as a lens
+
+Sumitro's questions remain useful for assessing industrial policy. Does support go to firms with a path to competitiveness, is it time-limited, is performance monitored, and is there a strategy for linking local firms to export markets? Applying these questions to current programmes such as downstreaming of minerals and support for small firms helps to separate policies that build capability from those that create dependence.
+
 ## A worked case
 
 Use input-output tables over several decades to compute the share of domestic value added in manufacturing exports, and compare with Vietnam or Thailand. If the domestic share is falling while exports rise, growth reflects assembly more than deep industrialisation. The finding connects to his call for broader national participation.
+
+## Data sources and indicators
+
+Sources include historical trade statistics, import licence records where archived, input-output tables from the statistical agency, the economic census and company registry data, and the incremental capital-output ratio calculated from the national accounts. Useful indicators are the manufacturing share of GDP, the domestic content of exports, firm entry and survival rates and the share of investment financed by credit.
 
 ## A project you could run on Indonesian data
 
@@ -52,6 +76,8 @@ A project could evaluate the Benteng episode with archival data on import licenc
 ## A critical assessment
 
 The Benteng programme is often criticised for creating rent-seeking licence holders who did not develop into competitive firms. His involvement in the regional rebellion remains contested. Some assess his planning approach as too state-centred, while others consider it ahead of its time.
+
+A balanced reading recognises both the intellectual contribution and the weaknesses of the policy tools of the period. Licensing and preferential treatment often produce rents, so the real question is how to design support that is conditional and temporary. Modern studies of industrial policy in East Asia offer comparison points.
 
 ## Where to start reading
 

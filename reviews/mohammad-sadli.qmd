@@ -21,9 +21,17 @@ Historical and biographical, with a critical reading. It places the figure in In
 
 Born in Sumatra in 1922, Sadli studied in Jakarta and then at the University of Indonesia, and later trained in the United States at Harvard and Berkeley. He joined the academics who advised the government in the 1960s and belonged to the Berkeley Mafia circle. He chaired the Investment Coordinating Board, served as Minister of Manpower and then Minister of Mining in the 1970s and 1980s, and remained an active commentator until his death in 2008.
 
+## Historical context
+
+Sadli's career covered the shift from a closed, inflation-ridden economy in the mid 1960s to an open, export-oriented one by the 1980s. In 1966 and 1967 the new government needed foreign capital and technology, and it had little access to commercial finance. Investment laws were seen as a way to signal that the country was open for business, particularly in mining, forestry and manufacturing. Later the end of the oil boom in the early 1980s pushed policymakers to look for non-oil exports, which required deregulation.
+
 ## Why this figure is remembered
 
 He helped shape the 1967 Foreign Investment Law, and later policies on mining contracts and deregulation. He was known for plainspoken public commentary and for advising business associations.
+
+## Key episodes
+
+The key episodes were the preparation of the 1967 foreign investment law, the contracts of work in mining that set the terms for foreign miners, the deregulation packages from 1983 to 1988 that eased import and investment rules, and his years at the Investment Coordinating Board. After leaving government he remained a public figure, advising business groups, and he commented on crises, including 1997 to 1998, with characteristic bluntness.
 
 ## Core ideas and values
 
@@ -33,6 +41,14 @@ Sadli favoured opening the economy to investment and trade, deregulation and com
 
 His contributions lie in investment policy design, mining sector governance and the deregulation packages of the 1980s. He also contributed to public understanding of economics through columns and speeches.
 
+## Terms to know
+
+Terms to know: contract of work, production sharing, investment coordination, deregulation package (Pakto, Paknov and similar) and negative investment list. These describe the instruments through which investment rules were set. The negative list, which specifies sectors closed or restricted to foreign investors, still exists in a revised form.
+
+## How this figure compares with others
+
+Sadli and Radius Prawiro worked on related reforms from different angles, one through investment and industry rules and the other through finance and trade. Compared with Subroto, who handled the resource sector from the energy side, Sadli focused on the framework that attracted investors. The combination shows how reforms in the 1980s built on each other.
+
 ## Legacy and relevance today
 
 The investment and mining frameworks he helped create evolved through later laws, but debates on foreign ownership, resource nationalism and investment facilitation follow the same themes.
@@ -41,9 +57,17 @@ The investment and mining frameworks he helped create evolved through later laws
 
 His work is useful in assessing investment climate reforms. Compare foreign investment approvals with realisation, track the number of regulations and licences, and relate to sector growth.
 
+## Applying the legacy as a lens
+
+His record suggests focusing on the implementation of reform. An investment rule matters only if approvals turn into actual projects, so analysts should track realisation rates, the time taken to obtain licences and the share of investment going to new sectors. Current debates on omnibus laws, online licensing and investment facilitation can be assessed against these practical indicators.
+
 ## A worked case
 
 Gather investment approval and realisation data by sector over two decades, and relate changes to major deregulation packages and to commodity cycles. Look for whether realisation rates improved after reforms. The analysis shows how policy design, not only announcements, determines investment.
+
+## Data sources and indicators
+
+Sources include the investment board's approval and realisation statistics, the balance of payments data on foreign direct investment, enterprise surveys and the World Bank's ease of doing business archive where available. Useful indicators are realised investment as a share of approvals, the number of licences per business, the time to start a firm and the share of exports from foreign-invested firms.
 
 ## A project you could run on Indonesian data
 
@@ -52,6 +76,8 @@ A project could assemble licensing data and firm surveys to measure time and cos
 ## A critical assessment
 
 The policies that he supported promoted growth but also created concentration and dependence on natural resources, and critics point to the social and environmental costs of resource extraction. Some argue that deregulation benefited connected firms more than new entrants.
+
+Reasonable people disagree on the weight to place on foreign investment as a driver of growth. Some stress technology transfer and market access, others stress profit repatriation and limited local linkages. Evidence from sectors such as automotive and mining suggests that outcomes depend on local content rules, training and the strength of domestic suppliers.
 
 ## Where to start reading
 

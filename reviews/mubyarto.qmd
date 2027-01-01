@@ -21,9 +21,17 @@ Historical and biographical, with a critical reading. It places the figure in In
 
 Born in Yogyakarta in 1938, Mubyarto studied economics at Gadjah Mada University and trained in the United States, receiving his doctorate at Iowa State University. He spent his career at Gadjah Mada, led the Centre for Pancasila Economics Studies, and served as an adviser on rural development and poverty. He died in 2005.
 
+## Historical context
+
+Mubyarto worked in an academic environment that was strongly shaped by the need to relate economics to local conditions. At Gadjah Mada University, scholars were engaged in rural research, and the development programme of the New Order produced both benefits and questions. The Green Revolution raised rice output, but debates emerged about who benefited, how village institutions changed and whether inequality was widening. His work grew out of these debates.
+
 ## Why this figure is remembered
 
 He was a prominent critic of mainstream growth strategy, and a proponent of an economy rooted in Pancasila values, with emphasis on cooperatives, rural livelihoods and fairness. He also led research on village poverty and the Inpres Desa Tertinggal programme evaluation.
+
+## Key episodes
+
+Notable episodes in his career include his studies of rural poverty and of the Inpres Desa Tertinggal programme, his advocacy of Pancasila economics from the 1980s onward, his role as an adviser in the late 1990s, when he proposed people-based economic approaches after the crisis, and his leadership of the Pancasila Economics Study Centre. He wrote widely in Indonesian, and published on agricultural development, poverty and cooperatives.
 
 ## Core ideas and values
 
@@ -33,6 +41,14 @@ Mubyarto argued that Western economic theory did not fit Indonesian social value
 
 He built an academic community around rural development research, wrote on agriculture, cooperatives and poverty, and raised questions about the social effects of development that influenced debates after the 1997 crisis.
 
+## Terms to know
+
+Terms to know: Pancasila economics, ekonomi kerakyatan, Green Revolution, Inpres programmes, village institutions and gotong royong (mutual help). Gotong royong describes reciprocal labour and support in communities, which he considered a foundation of local economic life.
+
+## How this figure compares with others
+
+Mubyarto differed from the Berkeley-trained technocrats in method and emphasis. Where they stressed macroeconomic stability and market reform, he stressed local institutions and equity. Compared with Hatta, he shared the concern with cooperatives and the Constitution, but his approach was more explicitly a critique of mainstream theory. The debate between these views remains a feature of Indonesian economic thought.
+
 ## Legacy and relevance today
 
 The Pancasila economics idea remains a reference for those who favour people-based economic policy, and the Centre he founded continues. His poverty research fed into the design of village programmes.
@@ -41,9 +57,17 @@ The Pancasila economics idea remains a reference for those who favour people-bas
 
 Use his approach to design evaluations that capture social and distributional effects, such as changes in village inequality, food security and community participation, alongside income.
 
+## Applying the legacy as a lens
+
+His approach helps analysts ask what standard indicators miss. If a programme raises average income but weakens village solidarity or worsens inequality, a narrow measure will not show it. Combining quantitative indicators with qualitative fieldwork, as he did, gives a fuller picture of programme effects and can reveal why policies succeed or fail at the local level.
+
 ## A worked case
 
 Evaluate a village programme with household panel data. Measure income, food consumption and participation, and compare beneficiaries with similar non-beneficiaries. Assess whether benefits reached the poorest households, which is central to his concerns.
+
+## Data sources and indicators
+
+Sources include the agricultural census, village potential census, the national socioeconomic survey, the Indonesia Family Life Survey and village fund reports. Useful indicators are landholding distribution, rural wages, food insecurity, the poverty gap index and the share of farm households with access to credit.
 
 ## A project you could run on Indonesian data
 
@@ -52,6 +76,8 @@ A project could examine how village fund allocations affect poverty and inequali
 ## A critical assessment
 
 Critics say that Pancasila economics lacks a precise analytical framework and testable claims, and that its rejection of mainstream methods limits its policy usefulness. Supporters value its focus on fairness and cultural context.
+
+A constructive critique asks which parts of his programme can be turned into testable hypotheses. For example, one can test whether communities with stronger mutual help institutions perform better in managing shared resources or in weathering shocks, a line of research that links to the work of Elinor Ostrom.
 
 ## Where to start reading
 

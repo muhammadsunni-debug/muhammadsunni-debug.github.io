@@ -21,9 +21,17 @@ Historical and biographical, with a critical reading. It places the figure in In
 
 Born in Yogyakarta in 1928, Radius Prawiro studied in Jakarta and the Netherlands. He was Governor of Bank Indonesia from 1966 to 1973, Minister of Trade from 1973 to 1978, Minister of Finance from 1983 to 1988 and Coordinating Minister for Economy, Finance and Industry from 1988 to 1993. He died in 2005.
 
+## Historical context
+
+By the mid 1980s the state-led model supported by oil revenue was reaching its limits. Growth slowed after the oil price fall, debt service rose as the dollar strengthened against the yen, and the financial system was dominated by state banks with limited competition. Policymakers believed that financial deepening and private sector development were needed to replace oil as the driver of growth, and that required deregulation of banks and capital markets.
+
 ## Why this figure is remembered
 
 His central role was in the financial sector reforms of the late 1980s, including the deregulation of banking in October 1988 (Pakto 88), the development of the stock exchange and the opening of capital markets.
+
+## Key episodes
+
+His career offers several stages. As Governor of Bank Indonesia he dealt with the early stabilisation years. As Minister of Trade he oversaw import and export regulation. As Minister of Finance from 1983 to 1988 he worked on the tax reform, debt management and the reopening of the stock exchange. As Coordinating Minister he led the package of October 1988 and related reforms in the early 1990s, and later reflected on these years in a memoir.
 
 ## Core ideas and values
 
@@ -33,6 +41,14 @@ He supported a market-based financial system, lower entry barriers for banks, an
 
 Pakto 88 allowed many new banks and branches, and the capital market reform of 1987 and 1988 revived the Jakarta Stock Exchange. He also led the export promotion measures of the mid 1980s.
 
+## Terms to know
+
+Terms to know: Pakto 88, banking deregulation, capital market reform, prudential supervision, non-performing loans, legal lending limit and connected lending. The legal lending limit, which restricts lending to a single borrower or group, is a key prudential rule and was often breached in the lead-up to the crisis.
+
+## How this figure compares with others
+
+Compared with Ali Wardhana, whose focus was fiscal adjustment, Prawiro's signature was financial reform. Compared with later reformers after 1998, who had to deal with a collapsed banking sector, his generation built the system that was tested by the crisis. This link makes his record central to the history of Indonesian finance.
+
 ## Legacy and relevance today
 
 The financial liberalisation widened access but also left weak supervision, and the risks played out in the 1997 to 1998 crisis. The reforms remain a key case on the sequencing of liberalisation and regulation.
@@ -41,9 +57,17 @@ The financial liberalisation widened access but also left weak supervision, and 
 
 His reforms illustrate the need to pair liberalisation with supervision. Analyse the growth of banks, credit and non-performing loans after 1988 alongside the strength of prudential rules.
 
+## Applying the legacy as a lens
+
+Prawiro's experience suggests that reform should be judged on outcomes and safeguards. Analysts can compare the speed of credit growth with supervisory capacity, track connected lending and examine how quickly problems were detected. These lessons are applied today in macroprudential policy, stress tests and the design of deposit insurance.
+
 ## A worked case
 
 Collect the number of banks, credit growth and the ratio of non-performing loans from 1985 to 1998. Show how rapid credit growth with weak supervision preceded the crisis, and compare with the Thai experience. The lesson is about sequencing.
+
+## Data sources and indicators
+
+Sources include Bank Indonesia and financial authority statistics on banks, loans, capital and problem loans, stock exchange listings and market capitalisation, the IMF's financial soundness indicators, and studies of the 1997 to 1998 banking crisis. Useful indicators are credit to GDP, the loan to deposit ratio, capital adequacy, the share of foreign currency debt and market capitalisation relative to GDP.
 
 ## A project you could run on Indonesian data
 
@@ -52,6 +76,8 @@ A project could compare the 1988 deregulation with recent financial reforms such
 ## A critical assessment
 
 Critics link Pakto 88 to the excessive credit growth and connected lending that weakened banks. Supporters argue that the reforms were necessary for growth and that supervisory failures came later.
+
+Whether liberalisation caused the crisis is disputed. Some argue that the reforms created moral hazard and weak oversight, while others argue that the decisive factors were the fixed exchange rate, short-term foreign borrowing and regional contagion. Most accounts combine these elements, which is a useful reminder that crises have several causes.
 
 ## Where to start reading
 

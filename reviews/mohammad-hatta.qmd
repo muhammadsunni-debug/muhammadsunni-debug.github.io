@@ -21,9 +21,17 @@ Historical and biographical, with a critical reading. It places the figure in In
 
 Born in Bukittinggi, West Sumatra, in 1902, Hatta studied economics at the Rotterdam School of Commerce in the Netherlands from 1921 and led the Indonesian students' association there. He was tried in The Hague in 1928 for his nationalist activity, and gave the defence speech Indonesia Free. Back in the Indies he was exiled to Boven Digoel and Banda Neira in the 1930s. He became Indonesia's first Vice President in 1945, served as prime minister from 1948 to 1950, and resigned as vice president in 1956 after disagreements with President Sukarno. He died in 1980.
 
+## Historical context
+
+Hatta's thinking took shape in the last decades of Dutch colonial rule, when the colonial economy was organised around export crops, plantations and a small group of foreign trading houses, while most Indonesians worked as smallholders or wage labourers with little access to credit. The Great Depression hit commodity prices hard and exposed how vulnerable such an economy was. His concern for cooperatives should be read against this background. Credit and marketing through member-owned institutions were seen as a way for ordinary people to escape dependence on moneylenders and middlemen, and to build economic strength without relying on foreign capital.
+
 ## Why this figure is remembered
 
 He is remembered as a proclaimer of independence alongside Sukarno and as the founding thinker of the cooperative movement, which is why he is called the Father of Indonesian Cooperatives. He led the delegation at the Round Table Conference in 1949 that secured Dutch recognition of sovereignty.
+
+## Key episodes
+
+Three episodes help in understanding him. The first is the 1928 trial in The Hague, where his defence speech set out a vision of an independent Indonesia built on self-reliance. The second is the 1945 to 1949 period, when he helped proclaim independence, served as prime minister and negotiated the transfer of sovereignty, including the debt settlement that Indonesia accepted at the Round Table Conference. The third is the 1956 resignation, which he explained by his disagreement with the turn towards Guided Democracy. In the 1950s and after, he wrote many essays on the economy, warning against inflation financed by money printing and arguing for orderly public finance.
 
 ## Core ideas and values
 
@@ -33,6 +41,14 @@ Hatta argued that an economy built on the family principle should rest on cooper
 
 His main contributions are the intellectual basis of Article 33, the cooperative model, and a moral standard for public office marked by personal frugality. His writings include Indonesia Free, essays on cooperatives, and a well known memoir. He shaped the early debate on how a postcolonial state should organise its economy.
 
+## Terms to know
+
+Terms to know: koperasi (cooperative), kekeluargaan (the family principle in Article 33), kedaulatan rakyat (people's sovereignty) and ekonomi kerakyatan (people-based economy). The cooperative principles usually cited are voluntary membership, democratic control, distribution of surplus by member participation and education of members. Knowing these terms makes it easier to read legal texts and policy speeches that invoke him.
+
+## How this figure compares with others
+
+Compared with Sumitro, who stressed industrialisation and modern entrepreneurship, Hatta emphasised broad ownership and mutual help. Compared with Sukarno, who favoured mass mobilisation and grand projects, he was cautious about budgets and institutions. These differences show that the early debate on the economy was not a simple contest between state and market but between several visions of how to build national economic strength.
+
 ## Legacy and relevance today
 
 Cooperatives and Article 33 are still invoked in debates on natural resources, state enterprises and village economies. The Ministry of Cooperatives and the cooperative law trace their lineage to his thinking, and recent village cooperative initiatives revive the theme.
@@ -41,9 +57,17 @@ Cooperatives and Article 33 are still invoked in debates on natural resources, s
 
 Hatta gives a normative yardstick for evaluating institutions. Ask whether an arrangement spreads ownership and benefits broadly, whether members really control it, and whether it is financially sound. These questions apply to village-owned enterprises, credit cooperatives, farmer groups and state enterprises that manage natural resources.
 
+## Applying the legacy as a lens
+
+A useful way to apply Hatta is to treat his principles as an audit list for any programme that claims to serve the people. Does it widen ownership, is it governed by its members, does it keep its books in order, and does it reduce dependence on a few powerful intermediaries? Programmes that meet these tests deserve support. Those that only use the language of cooperation while concentrating control fail the test that he set.
+
 ## A worked case
 
 Compare a set of cooperatives using their annual reports and the cooperative ministry's data. Measure membership growth, savings and loan volumes, non-performing loans and the share of members who participate in annual meetings. Cooperatives with active governance and prudent lending should outperform those that are cooperatives in name only. The exercise tests Hatta's ideal against practice.
+
+## Data sources and indicators
+
+Data sources for testing his ideas include the cooperative ministry's annual statistics, the national cooperative census, financial reports of savings and loan cooperatives, village potential surveys and the national socioeconomic survey, which records household membership of cooperatives. Useful indicators are membership per capita, assets per member, the share of active cooperatives, loan repayment rates and the proportion of cooperatives that hold annual member meetings.
 
 ## A project you could run on Indonesian data
 
@@ -52,6 +76,8 @@ A project could build a panel of savings and loan cooperatives, or of village en
 ## A critical assessment
 
 Critics note that many cooperatives have suffered from weak governance, dependence on government support, and capture by managers or local elites, which is the opposite of his ideal. Some observers say his economic democracy was hard to operationalise in a large, diverse economy, and that Article 33 has been read in conflicting ways. Supporters reply that the failures show the need for better institutions, not that the idea is wrong.
+
+A fair discussion should separate three questions. Is the cooperative ideal sound, are the legal and supervisory frameworks adequate, and did specific programmes give cooperatives the room to operate independently? Many disappointing results come from the second and third questions, which bear on the design of institutions and not on the idea itself.
 
 ## Where to start reading
 

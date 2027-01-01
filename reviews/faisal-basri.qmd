@@ -21,9 +21,17 @@ Historical and biographical, with a critical reading. It places the figure in In
 
 Born in Bandung in 1959, Faisal Basri studied at the University of Indonesia and received a master's degree in the United States, and taught economics at the University of Indonesia. He was active in public policy debate, served on the team that reviewed the national electricity and oil governance, chaired a government anti-mafia task force on oil and gas and ran for public office. He died in 2024.
 
+## Historical context
+
+Faisal Basri's career unfolded in the reform era, when Indonesia was a democracy with a large, diverse and increasingly concentrated economy. Commodity booms and busts, the rise of digital platforms, the growth of large business groups and the central role of state enterprises raised questions about competition and the distribution of gains. As an academic and commentator he connected these questions to the history of industrial policy and the structure of the economy.
+
 ## Why this figure is remembered
 
 He was known as a commentator, a columnist and a critic of monopoly and rent-seeking, and worked on the reform of state enterprises and competition. He was also a board member of several organisations.
+
+## Key episodes
+
+His major public roles include teaching at the University of Indonesia, leading the team that reviewed oil and gas governance in 2014 and 2015, a term as commissioner at a state company, political candidacy, and regular participation in public forums. He wrote textbooks and many columns, and was a frequent critic of policy on subsidies, state enterprise governance and the decline of manufacturing.
 
 ## Core ideas and values
 
@@ -33,6 +41,14 @@ Basri argued that Indonesia's economic problems rest on concentrated power, rent
 
 His contributions include textbooks and columns on the Indonesian economy, public advocacy on oil and gas governance, and a steady critique of early deindustrialisation.
 
+## Terms to know
+
+Terms to know: premature deindustrialisation, rent-seeking, market concentration, competition law, state capture and downstreaming. Premature deindustrialisation, a term popularised by Dani Rodrik, refers to manufacturing peaking at lower income levels than in earlier developers, and he applied it to Indonesia.
+
+## How this figure compares with others
+
+Compared with Mubyarto, he shared a concern with fairness but used the tools of mainstream economics to argue his case. Compared with Widjojo's generation, he was more focused on competition and institutions than on macroeconomic management. He represents a generation of economists who act as public intellectuals.
+
 ## Legacy and relevance today
 
 The debate on premature deindustrialisation, competition policy and state enterprise governance that he helped popularise continues in policy discussions.
@@ -41,9 +57,17 @@ The debate on premature deindustrialisation, competition policy and state enterp
 
 His themes suggest measurable questions. Track the manufacturing share of GDP and employment against income levels, and measure concentration in key markets.
 
+## Applying the legacy as a lens
+
+Basri's agenda points to measurable checks. Analysts can compute concentration ratios, examine barriers to entry, follow the sectoral composition of output and test whether reforms change the rate of new firm formation. Using his questions with transparent data is a productive way to move the public debate from opinion to evidence.
+
 ## A worked case
 
 Compare Indonesia's manufacturing share with peers at similar income per capita, using World Bank and national data, to test the claim of premature deindustrialisation. Identify sectors that lost share, and relate to trade and commodity booms.
+
+## Data sources and indicators
+
+Sources include national accounts by industry, labour force surveys by sector, the economic census, the competition authority's case records, and World Development Indicators for cross-country comparison. Useful indicators are the manufacturing share of GDP and employment, concentration ratios, markups from firm data and the number of new firms per year.
 
 ## A project you could run on Indonesian data
 
@@ -52,6 +76,8 @@ A project could measure market concentration in selected industries using econom
 ## A critical assessment
 
 Some economists think deindustrialisation is partly a natural result of rising incomes and technology, and that his diagnosis understates other factors. Critics also point to disagreements over state enterprise policy.
+
+Scholars debate how far deindustrialisation is harmful. Some argue that services can be a growth engine, while others argue that manufacturing offers unique productivity gains and scale. The evidence for Indonesia suggests a mixed picture, with strong commodity-related manufacturing and weaker labour-intensive sectors.
 
 ## Where to start reading
 
