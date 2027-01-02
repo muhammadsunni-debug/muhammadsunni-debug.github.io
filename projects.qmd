@@ -1,4 +1,15 @@
 ---
+include-in-header:
+  - text: |
+      <meta name="description" content="Current policy work at Indonesia&#x27;s National Economic Council, working papers in preparation and past professional projects, with status, data, methods and findings.">
+      <link rel="canonical" href="https://muhammadsunni-debug.github.io/projects.html">
+      <meta property="og:type" content="website">
+      <meta property="og:site_name" content="Muhammad Ismail Sunni">
+      <meta property="og:title" content="Projects &amp; Ongoing Research">
+      <meta property="og:description" content="Current policy work at Indonesia&#x27;s National Economic Council, working papers in preparation and past professional projects, with status, data, methods and findings.">
+      <meta property="og:url" content="https://muhammadsunni-debug.github.io/projects.html">
+      <meta property="og:image" content="https://muhammadsunni-debug.github.io/images/profile-color.jpg">
+      <meta name="twitter:card" content="summary_large_image">
 pagetitle: "Projects & Ongoing Research"
 ---
 
@@ -15,6 +26,11 @@ pagetitle: "Projects & Ongoing Research"
 
 ::: {.pf .pf-p}
 My work combines applied economic analysis, policy research and independent academic projects. This page separates institutional work from personal research manuscripts and past professional projects.
+
+::: {.pm}
+**How to read the findings.** The summaries use these terms precisely. A *statistical association* is a significant co-movement. A *long-run relationship* is a cointegrating relation in ARDL or VECM models. A *predictive relationship* means the variable improves a forecast. *Granger causality* means lagged values help predict another series. An *identified causal effect* needs a design that rules out confounding, and none of the summaries below claim one unless they say so. Findings from unpublished manuscripts are preliminary and dated December 2026.
+:::
+
 
 ## Current applied policy work {#current}
 
@@ -50,9 +66,9 @@ I completed the BREAD–IGC–LSE virtual PhD-level course on political economy,
 This paper examines how household consumption and investment relate to employment, distinguishing formal and informal segments of Indonesia’s labour market. The study explores the implications of the composition of aggregate demand for employment outcomes.
 
 ::: {.pm}
-**Key findings.** Using quarterly data for 2005 to 2026 and ARDL bounds tests, formal employment moves with consumption indicators in the long run (elasticities of 0.51 for real retail sales, 0.19 for motorcycle sales and 0.13 for consumption goods imports) but not with any investment indicator. Informal employment is not tied to market demand. The pandemic cut formal employment growth by 4.5 to 8.2 percentage points and had no significant effect on informal employment.
+**Key findings.** Using quarterly data for 2005 to 2026 and ARDL bounds tests, formal employment moves with consumption indicators in the long run (elasticities of 0.51 for real retail sales, 0.19 for motorcycle sales and 0.13 for consumption goods imports) but not with any investment indicator. Informal employment is not significantly related to market demand. The pandemic period coincides with formal employment growth lower by 4.5 to 8.2 percentage points, with no significant association for informal employment.
 
-**Policy implication.** Demand support reaches formal jobs mainly through household consumption, while informal employment responds to fiscal transfers rather than market demand.
+**Policy implication.** The long-run association suggests demand support is linked to formal jobs mainly through household consumption, while informal employment is associated with fiscal transfers rather than market demand. Causal channels are not identified.
 :::
 
 **Buried in Concrete: How Aggregation Hides Monetary Transmission to Indonesian Investment**
@@ -62,9 +78,9 @@ This paper examines how household consumption and investment relate to employmen
 The research considers whether an aggregate measure of investment obscures differences in the way monetary conditions affect its underlying components.
 
 ::: {.pm}
-**Key findings.** Using national accounts by asset type for 2011Q1 to 2026Q2, non-buildings investment responds to the user cost of capital (long-run elasticity of −0.18) and to the real effective exchange rate (0.83). Buildings, 74 per cent of the total, respond to output but not to the user cost. Aggregation reverses the sign: the share-weighted component effect is −0.04 while the aggregate equation gives +0.06.
+**Key findings.** Using national accounts by asset type for 2011Q1 to 2026Q2, non-buildings investment is significantly related to the user cost of capital (long-run elasticity of −0.18) and to the real effective exchange rate (0.83). Buildings, 74 per cent of the total, are related to output but not to the user cost. Aggregation reverses the sign: the share-weighted component effect is −0.04 while the aggregate equation gives +0.06.
 
-**Policy implication.** The interest-rate channel to investment is real but narrow, working through the import-intensive quarter of capital formation. Headline investment understates transmission, and real depreciation raises the cost of the capital goods that productivity growth depends on.
+**Policy implication.** The estimates point to an interest-rate channel to investment that is narrow, working through the import-intensive quarter of capital formation. Headline investment understates transmission, and real depreciation is associated with higher costs for the capital goods that productivity growth depends on.
 :::
 
 **Anchored but Adrift: Consumption, Investment, and the Growth of Indonesia’s Capital Market**
@@ -76,7 +92,7 @@ The paper investigates how consumption and investment relate to Indonesia’s ca
 ::: {.pm}
 **Key findings.** Twelve vector error correction models on monthly data for 2013 to 2026 measure market growth by the quantity of listed equity rather than price-driven capitalisation. Growth is tied more closely to household consumption than to fixed investment. No specification beats a naive forecast benchmark, and the investment relation is not an attractor.
 
-**Policy implication.** Listed value and market participation respond to different real-sector blocks, so treating market development as one construct hides the mechanism. The paper offers a measurement and evaluation protocol that institutions monitoring market development can apply.
+**Policy implication.** Listed value and market participation are associated with different real-sector blocks, so treating market development as one construct hides the mechanism. The paper offers a measurement and evaluation protocol that institutions monitoring market development can apply.
 :::
 
 ### Trade vulnerability, food and energy security

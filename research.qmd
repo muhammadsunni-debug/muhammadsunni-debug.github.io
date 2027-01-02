@@ -1,4 +1,15 @@
 ---
+include-in-header:
+  - text: |
+      <meta name="description" content="Peer-reviewed articles, conference proceedings, theses and policy research by Muhammad Ismail Sunni on macroeconomics, trade, labour markets and sustainable development.">
+      <link rel="canonical" href="https://muhammadsunni-debug.github.io/research.html">
+      <meta property="og:type" content="website">
+      <meta property="og:site_name" content="Muhammad Ismail Sunni">
+      <meta property="og:title" content="Research &amp; Publications">
+      <meta property="og:description" content="Peer-reviewed articles, conference proceedings, theses and policy research by Muhammad Ismail Sunni on macroeconomics, trade, labour markets and sustainable development.">
+      <meta property="og:url" content="https://muhammadsunni-debug.github.io/research.html">
+      <meta property="og:image" content="https://muhammadsunni-debug.github.io/images/profile-color.jpg">
+      <meta name="twitter:card" content="summary_large_image">
 pagetitle: "Research & Publications"
 ---
 
@@ -11,11 +22,16 @@ pagetitle: "Research & Publications"
 <div class="pf-stats rv"><div><b>4</b><span>Journal articles</span></div><div><b>1</b><span>Conference paper</span></div><div><b>2</b><span>Theses</span></div><div><b>4</b><span>Book and policy outputs</span></div></div>
 <h2 class="pf-h2 rv">Jump to a <em>collection</em></h2>
 <div class="pf-rows"><a class="pf-row rv" href="#journals"><b>Peer-reviewed journal articles</b><span>Islamic finance, unemployment, local wisdom and family law, 2021 to 2024</span><i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="pf-row rv" href="#proceedings"><b>Conference proceedings</b><span>Carbon emissions in ASEAN, Brawijaya International Conference</span><i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="pf-row rv" href="#theses"><b>Theses</b><span>Master's on carbon intensity in ASEAN and bachelor's on service quality</span><i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="pf-row rv" href="#books"><b>Books and chapters</b><span>Palm oil and national resilience, and extreme poverty</span><i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="pf-row rv" href="#policy"><b>Policy research and briefs</b><span>Water resilience and the IBC financial development series</span><i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
-<section class="pf-dark"><div class="pf-in"><h2 class="pf-h2">Four themes, <em>one method</em></h2><p>Every paper starts from data and ends with a policy implication.</p><div class="pf-dgrid"><div class="pf-dc"><span class="pf-n">01</span><h4>Applied macroeconomics</h4><p>Consumption, unemployment and the composition of demand.</p></div><div class="pf-dc"><span class="pf-n">02</span><h4>International trade</h4><p>Openness, FDI and supply-chain exposure.</p></div><div class="pf-dc"><span class="pf-n">03</span><h4>Labour markets</h4><p>Formal and informal work, participation and education.</p></div><div class="pf-dc"><span class="pf-n">04</span><h4>Development and sustainability</h4><p>Emissions, energy subsidies and human development.</p></div></div></div></section>
+<section class="pf-dark"><div class="pf-in"><h2 class="pf-h2">Three pillars, <em>one method</em></h2><p>Every paper starts from data and ends with a policy implication, read at the strength the evidence supports.</p><div class="pf-dgrid"><div class="pf-dc"><span class="pf-n">01</span><h4>Applied macroeconomics</h4><p>Nowcasting, business cycles, monetary transmission, exchange rates and external balance.</p></div><div class="pf-dc"><span class="pf-n">02</span><h4>Trade, geoeconomics and economic security</h4><p>Import concentration, supplier dependence, supply-chain vulnerability, food and energy security.</p></div><div class="pf-dc"><span class="pf-n">03</span><h4>Development and structural transformation</h4><p>Formal and informal employment, productivity, industrial policy, palm oil, sustainable development and political economy.</p></div></div></div></section>
 ```
 
 ::: {.pf .pf-r}
-My research interests span applied macroeconomics, international trade, labour markets, development economics and sustainable development. Below are my published academic contributions, theses and selected policy-related research outputs. Ongoing and submitted manuscripts are listed separately under [Projects](projects.qmd).
+My research asks how macroeconomic conditions, external vulnerabilities and structural transformation shape development outcomes in emerging economies, across three pillars: applied macroeconomics, trade and economic security, and development and structural transformation. Below are my published academic contributions, theses and selected policy-related research outputs. Ongoing and submitted manuscripts are listed separately under [Projects](projects.qmd).
+
+::: {.pm}
+**How to read the findings.** The summaries use these terms precisely. A *statistical association* is a significant co-movement. A *long-run relationship* is a cointegrating relation in ARDL or VECM models. A *predictive relationship* means the variable improves a forecast. *Granger causality* means lagged values help predict another series. An *identified causal effect* needs a design that rules out confounding, and none of the summaries below claim one unless they say so. Findings from unpublished manuscripts are preliminary and dated December 2026.
+:::
+
 
 ## Peer-reviewed journal articles {#journals}
 
@@ -25,7 +41,7 @@ My research interests span applied macroeconomics, international trade, labour m
   The study examines connections between internet access, macroeconomic indicators and the development of Islamic finance in Indonesia and Malaysia.
 
   ::: {.pm}
-  **Key findings.** Using quarterly panel data for 2013 to 2020, internet users and the macroeconomic variables are significantly related to the Islamic Finance Index in the long run. Only labour force and the exchange rate show significant negative effects, poverty does not contribute, and causality runs from the determinants to the index but not the reverse.
+  **Key findings.** Using quarterly panel data for 2013 to 2020, internet users and the macroeconomic variables are significantly related to the Islamic Finance Index in the long run. Only labour force and the exchange rate show significant negative long-run associations, poverty does not contribute, and Granger causality runs from the determinants to the index but not the reverse.
 
   **Policy implication.** The results help policymakers decide which variables to prioritise when accelerating Islamic finance development in both countries.
   :::
@@ -34,9 +50,9 @@ My research interests span applied macroeconomics, international trade, labour m
   The paper investigates the relationships between consumption, education, labour force participation and unemployment in Indonesia.
 
   ::: {.pm}
-  **Key findings.** Time-series regressions for 2000 to 2021 show that consumption by households and non-profit institutions serving households (NPISHs) is the only determinant that significantly raises unemployment. Foreign direct investment may also raise it, while labour force participation significantly reduces it.
+  **Key findings.** Time-series regressions for 2000 to 2021 show that consumption by households and non-profit institutions serving households (NPISHs) is the only determinant significantly associated with higher unemployment. Foreign direct investment may also be associated with it, while labour force participation is significantly associated with lower unemployment.
 
-  **Policy implication.** The authors suggest policymakers consider investing in NPISHs to support growth and job creation.
+  **Policy implication.** The authors suggest policymakers consider investing in NPISHs to support growth and job creation. This rests on an association in time-series data, not an identified causal effect.
   :::
 
 ### 2022

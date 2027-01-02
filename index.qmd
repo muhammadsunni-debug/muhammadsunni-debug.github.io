@@ -1,22 +1,33 @@
 ---
+include-in-header:
+  - text: |
+      <meta name="description" content="Muhammad Ismail Sunni is an economist and economic policy analyst at Indonesia&#x27;s National Economic Council, focusing on applied macroeconomics, international trade, labour markets and economic resilience.">
+      <link rel="canonical" href="https://muhammadsunni-debug.github.io/">
+      <meta property="og:type" content="website">
+      <meta property="og:site_name" content="Muhammad Ismail Sunni">
+      <meta property="og:title" content="Muhammad Ismail Sunni | Economic Policy Analyst">
+      <meta property="og:description" content="Muhammad Ismail Sunni is an economist and economic policy analyst at Indonesia&#x27;s National Economic Council, focusing on applied macroeconomics, international trade, labour markets and economic resilience.">
+      <meta property="og:url" content="https://muhammadsunni-debug.github.io/">
+      <meta property="og:image" content="https://muhammadsunni-debug.github.io/images/profile-color.jpg">
+      <meta name="twitter:card" content="summary_large_image">
 pagetitle: "Muhammad Ismail Sunni | Economic Policy Analyst"
 page-layout: custom
 toc: false
 ---
 
 ```{=html}
-<nav class="dock pg" aria-label="Home sections"><a href="#top" data-t="Top" aria-label="Top"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></a><a href="#themes" data-t="Research themes" aria-label="Research themes"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg></a><a href="#stages" data-t="Browse by stage" aria-label="Browse by stage"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg></a><a href="#wins" data-t="Recent wins" aria-label="Recent wins"><svg viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8"/></svg></a><a href="#pipeline" data-t="Research pipeline" aria-label="Research pipeline"><svg viewBox="0 0 24 24"><path d="M4 6h10M4 12h16M4 18h7"/><circle cx="17" cy="6" r="2"/><circle cx="14" cy="18" r="2"/></svg></a><a href="#faq" data-t="Working with me" aria-label="Working with me"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7M12 17h.01"/></svg></a><a href="#contact" data-t="Contact" aria-label="Contact"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a></nav>
+<nav class="dock pg" aria-label="Home sections"><a href="#top" data-t="Top" aria-label="Top"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></a><a href="#themes" data-t="Research pillars" aria-label="Research pillars"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg></a><a href="#stages" data-t="Browse by stage" aria-label="Browse by stage"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg></a><a href="#wins" data-t="Recent wins" aria-label="Recent wins"><svg viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8"/></svg></a><a href="#pipeline" data-t="Research pipeline" aria-label="Research pipeline"><svg viewBox="0 0 24 24"><path d="M4 6h10M4 12h16M4 18h7"/><circle cx="17" cy="6" r="2"/><circle cx="14" cy="18" r="2"/></svg></a><a href="#faq" data-t="Working with me" aria-label="Working with me"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7M12 17h.01"/></svg></a><a href="#contact" data-t="Contact" aria-label="Contact"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a></nav>
 ```
 
 ```{=html}
 <section class="hero" id="top">
   <div class="copy">
-    <div class="kicker">Economic policy analyst &middot; Jakarta</div>
+    <div class="kicker">Economist &middot; Policy analyst &middot; Researcher</div>
     <h1><span class="w" style="--i:0"><span>Macroeconomics,</span></span><br class="lb"> <span class="w" style="--i:1"><span>trade</span></span> <span class="w" style="--i:2"><span>and</span></span> <span class="w" style="--i:3"><span>the</span></span><br class="lb"> <span class="w" style="--i:4"><span><em>policy</em></span></span> <span class="w" style="--i:5"><span>that</span></span> <span class="w" style="--i:6"><span>follows.</span></span></h1>
-    <p class="lede">I am Muhammad Ismail Sunni. I am keen to connect with researchers, policy practitioners and institutions through collaborative research and meaningful intellectual exchange. I value opportunities to explore emerging economic challenges, exchange perspectives across disciplines and contribute to policy discussions that shape the future of Indonesia and other emerging economies.</p>
+    <p class="lede">I am Muhammad Ismail Sunni, an economic policy analyst at Indonesia&rsquo;s National Economic Council (Dekonas), working across macroeconomic surveillance, nowcasting, international trade and economic resilience. My research explores how economic shocks, policy choices and structural transformation shape emerging economies.</p>
     <div class="cta">
-      <a class="btn-d" href="research.html">Read my research</a>
-      <a class="btn-d ghost" href="contact.html">CV &amp; contact</a>
+      <a class="btn-d" href="research.html">Explore research</a>
+      <a class="btn-d ghost" href="assets/Muhammad_Ismail_Sunni_CV.pdf" download>View CV</a>
     </div>
   </div>
   <div class="art">
@@ -42,38 +53,38 @@ toc: false
   <div class="facts">
     <div class="rv"><b data-count="2">2</b><span>First prizes in 2026 article contests</span></div>
     <div class="rv"><b data-count="5">5</b><span>Conference papers presented in 2026</span></div>
-    <div class="rv"><b data-count="3.64" data-dec="2">3.64</b><span>GPA, M.A. Economics, UIII</span></div>
-    <div class="rv"><b data-count="1070" data-sep="1" data-suffix="+">1,070+</b><span>Hours teaching IELTS</span></div>
+    <div class="rv"><b data-count="10">10</b><span>Conference presentations, 2021 to 2026</span></div>
+    <div class="rv"><b data-count="4">4</b><span>Peer-reviewed journal articles with DOIs</span></div>
   </div>
 </div>
 
+<div class="sec" id="selected">
+  <span class="mono rv">Selected research</span>
+  <h2>Three pieces that <em>show the work.</em></h2>
+  <div class="pipe">
+    <div><b>Monetary transmission</b><h3>Buried in Concrete</h3><p><strong>ICEB 2026.</strong> How aggregation hides monetary transmission to Indonesian investment. Examines how aggregate investment data can obscure heterogeneous responses to monetary conditions.</p><p style="font-size:.82rem;color:var(--muted)">Conference presentation &middot; publication status unconfirmed</p></div>
+    <div><b>Labour economics</b><h3>Who Hires When Households Spend?</h3><p><strong>IFLP&ndash;ICDSOS 2026.</strong> Consumption, investment and formal versus informal employment in Indonesia. Investigates how the composition of aggregate demand relates to segments of the labour market.</p><p style="font-size:.82rem;color:var(--muted)">Presented &middot; manuscript in preparation</p></div>
+    <div><b>Trade vulnerability</b><h3>Ketahanan Pangan dan Energi</h3><p><strong>KONAS 2026.</strong> Food and energy security as a constitutional mandate (Article 33). Assesses single-supplier dependence and what it means for national economic resilience.</p><p style="font-size:.82rem;color:var(--muted)">Presented &middot; working manuscript</p></div>
+  </div>
+  <p class="rv" style="font-size:.95rem;margin-top:1.4rem"><a href="projects.html#papers">Explore all research projects &rarr;</a></p>
+</div>
+
 <div class="sec" id="themes">
-  <span class="mono rv">Research themes</span>
-  <h2>Six questions I keep <em>coming back to.</em></h2>
+  <span class="mono rv">Research pillars</span>
+  <h2>Three pillars, <em>one question.</em></h2>
+  <p class="rv" style="max-width:62ch;color:var(--muted)">How do macroeconomic conditions, external vulnerabilities and structural transformation shape development outcomes in emerging economies?</p>
   <div class="stack">
     <article class="scard">
-      <div class="col"><span class="tab">Theme 1 / 6</span><div class="num">01</div><h3>Applied macroeconomics</h3><ul><li>Business-cycle monitoring and high-frequency indicators</li><li>Monetary transmission</li><li>Nowcasting of consumption and investment</li></ul></div>
+      <div class="col"><span class="tab">Pillar 1 / 3</span><div class="num">01</div><h3>Applied macroeconomics</h3><ul><li>Nowcasting, business cycles and high-frequency indicators</li><li>Monetary transmission</li><li>Exchange rates and external balance</li></ul></div>
       <div class="side"><span class="tile" aria-hidden="true"><img class="ta" src="images/theme-1a.webp" alt="" loading="lazy" width="720" height="480"><img class="tb" src="images/theme-1b.webp" alt="" loading="lazy" width="720" height="480"></span><a class="go" href="research.html">See research &rarr;</a></div>
     </article>
     <article class="scard">
-      <div class="col"><span class="tab">Theme 2 / 6</span><div class="num">02</div><h3>Trade and geoeconomics</h3><ul><li>Import concentration and supplier dependence</li><li>Supply-chain resilience</li><li>Non-tariff measures and diversification</li></ul></div>
+      <div class="col"><span class="tab">Pillar 2 / 3</span><div class="num">02</div><h3>Trade, geoeconomics and economic security</h3><ul><li>Import concentration and supplier dependence</li><li>Supply-chain vulnerability and non-tariff measures</li><li>Food and energy security</li></ul></div>
       <div class="side"><span class="tile" aria-hidden="true"><img class="ta" src="images/theme-2a.webp" alt="" loading="lazy" width="720" height="480"><img class="tb" src="images/theme-2b.webp" alt="" loading="lazy" width="720" height="480"></span><a class="go" href="projects.html">See projects &rarr;</a></div>
     </article>
     <article class="scard">
-      <div class="col"><span class="tab">Theme 3 / 6</span><div class="num">03</div><h3>Labour and development</h3><ul><li>Formal and informal employment</li><li>Productivity and household welfare</li><li>Distributional dynamics</li></ul></div>
-      <div class="side"><span class="tile" aria-hidden="true"><img class="ta" src="images/theme-3a.webp" alt="" loading="lazy" width="720" height="480"><img class="tb" src="images/theme-3b.webp" alt="" loading="lazy" width="720" height="480"></span><a class="go" href="research.html">See research &rarr;</a></div>
-    </article>
-    <article class="scard">
-      <div class="col"><span class="tab">Theme 4 / 6</span><div class="num">04</div><h3>External balance</h3><ul><li>Equilibrium exchange rates (BEER and FEER)</li><li>Balance of payments</li><li>External vulnerability</li></ul></div>
-      <div class="side"><span class="tile" aria-hidden="true"><img class="ta" src="images/theme-4a.webp" alt="" loading="lazy" width="720" height="480"><img class="tb" src="images/theme-4b.webp" alt="" loading="lazy" width="720" height="480"></span><a class="go" href="projects.html">See projects &rarr;</a></div>
-    </article>
-    <article class="scard">
-      <div class="col"><span class="tab">Theme 5 / 6</span><div class="num">05</div><h3>Commodities and industry</h3><ul><li>Palm oil, replanting and biodiesel policy</li><li>Food and energy security</li><li>Downstreaming and the energy transition</li></ul></div>
-      <div class="side"><span class="tile" aria-hidden="true"><img class="ta" src="images/theme-5a.webp" alt="" loading="lazy" width="720" height="480"><img class="tb" src="images/theme-5b.webp" alt="" loading="lazy" width="720" height="480"></span><a class="go" href="writing.html">See writing &rarr;</a></div>
-    </article>
-    <article class="scard">
-      <div class="col"><span class="tab">Theme 6 / 6</span><div class="num">06</div><h3>Political economy</h3><ul><li>Incentives and institutions</li><li>Policy implementation</li><li>Trade-offs in emerging economies</li></ul></div>
-      <div class="side"><span class="tile" aria-hidden="true"><img class="ta" src="images/theme-6a.webp" alt="" loading="lazy" width="720" height="480"><img class="tb" src="images/theme-6b.webp" alt="" loading="lazy" width="720" height="480"></span><a class="go" href="writing.html">See writing &rarr;</a></div>
+      <div class="col"><span class="tab">Pillar 3 / 3</span><div class="num">03</div><h3>Development and structural transformation</h3><ul><li>Formal and informal employment, productivity</li><li>Industrial policy, palm oil and sustainable development</li><li>Political economy of policy implementation</li></ul></div>
+      <div class="side"><span class="tile" aria-hidden="true"><img class="ta" src="images/theme-3a.webp" alt="" loading="lazy" width="720" height="480"><img class="tb" src="images/theme-3b.webp" alt="" loading="lazy" width="720" height="480"></span><a class="go" href="writing.html">See writing &rarr;</a></div>
     </article>
   </div>
 </div>

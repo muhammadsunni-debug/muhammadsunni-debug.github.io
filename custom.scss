@@ -869,3 +869,16 @@ main.content a.ed-d:hover, main.content a.ed-d:focus-visible { transform:transla
 .ed-plan b { display:block; font-family:var(--serif); font-weight:400; font-size:1.2rem; color:var(--cocoa); }
 .ed-plan span { font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; font-weight:700; color:var(--clay); }
 .ed-plan p { font-size:.84rem; color:var(--muted); margin:.4rem 0 0; line-height:1.45; }
+
+/* audit: mobile hero fit */
+.hero .copy, .hero .art { min-width:0; }
+.hero h1 { overflow-wrap:break-word; }
+@media (max-width:520px){
+  .hero h1 { font-size:clamp(1.9rem,9.6vw,2.7rem); }
+  .hero .lede { font-size:1rem; }
+  .art { max-width:250px; }
+}
+#selected .pipe { grid-template-columns:repeat(3,minmax(0,1fr)); }
+#selected .pipe b { font-family:var(--sans); font-size:.72rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--gold); line-height:1.4; }
+#selected .pipe h3 { font-size:1.45rem; }
+@media (max-width:800px){ #selected .pipe { grid-template-columns:1fr; } }

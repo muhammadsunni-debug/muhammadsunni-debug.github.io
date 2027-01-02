@@ -1,4 +1,15 @@
 ---
+include-in-header:
+  - text: |
+      <meta name="description" content="CV, profile links and contact details of Muhammad Ismail Sunni, economic policy analyst at Indonesia&#x27;s National Economic Council.">
+      <link rel="canonical" href="https://muhammadsunni-debug.github.io/contact.html">
+      <meta property="og:type" content="website">
+      <meta property="og:site_name" content="Muhammad Ismail Sunni">
+      <meta property="og:title" content="CV and Contact">
+      <meta property="og:description" content="CV, profile links and contact details of Muhammad Ismail Sunni, economic policy analyst at Indonesia&#x27;s National Economic Council.">
+      <meta property="og:url" content="https://muhammadsunni-debug.github.io/contact.html">
+      <meta property="og:image" content="https://muhammadsunni-debug.github.io/images/profile-color.jpg">
+      <meta name="twitter:card" content="summary_large_image">
 pagetitle: "CV and Contact"
 ---
 

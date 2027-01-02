@@ -2,6 +2,7 @@ project:
   type: website
   output-dir: _site
   resources:
+    - robots.txt
     - scholarship/*
     - assets/*
 
@@ -32,7 +33,7 @@ website:
       - href: awards.qmd
         text: Awards
       - href: contact.qmd
-        text: Contact
+        text: CV & Contact
     right:
       - icon: github
         href: https://github.com/muhammadsunni-debug
@@ -47,7 +48,7 @@ website:
         href: https://orcid.org/0000-0002-1899-5144
         aria-label: ORCID
       - icon: envelope
-        href: mailto:muhammad.sunni@dewanekonomi.go.id
+        href: mailto:muhammadismailsunni@gmail.com
         aria-label: Email
   page-footer:
     border: false
@@ -70,5 +71,6 @@ format:
           <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
           <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
           <script>document.documentElement.classList.add("js")</script>
+          <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Muhammad Ismail Sunni","jobTitle":"Economic Policy Analyst","worksFor":{"@type":"Organization","name":"Indonesia's National Economic Council (Dekonas)"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Universitas Islam Internasional Indonesia"},"url":"https://muhammadsunni-debug.github.io/","knowsAbout":["Applied macroeconomics","International trade","Labour markets","Development economics","Economic security"],"sameAs":["https://orcid.org/0000-0002-1899-5144","https://www.linkedin.com/in/ismailsunnimuhammad/","https://github.com/muhammadsunni-debug"]}</script>
     include-after-body:
       - motion.html

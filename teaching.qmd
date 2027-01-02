@@ -1,4 +1,15 @@
 ---
+include-in-header:
+  - text: |
+      <meta name="description" content="IELTS teaching experience and open learning resources on macroeconomic indicators, trade concentration, Excel for economic data and political economy.">
+      <link rel="canonical" href="https://muhammadsunni-debug.github.io/teaching.html">
+      <meta property="og:type" content="website">
+      <meta property="og:site_name" content="Muhammad Ismail Sunni">
+      <meta property="og:title" content="Teaching &amp; Learning Resources">
+      <meta property="og:description" content="IELTS teaching experience and open learning resources on macroeconomic indicators, trade concentration, Excel for economic data and political economy.">
+      <meta property="og:url" content="https://muhammadsunni-debug.github.io/teaching.html">
+      <meta property="og:image" content="https://muhammadsunni-debug.github.io/images/profile-color.jpg">
+      <meta name="twitter:card" content="summary_large_image">
 pagetitle: "Teaching & Learning Resources"
 ---
 
@@ -18,9 +29,9 @@ I have experience in English-language instruction and academic communication. I 
 
 ### IELTS Tutor, Kobi Education
 
-May 2023–January 2025 | Jakarta, Indonesia (remote, part-time)
+May 2023–July 2025 | Jakarta, Indonesia (remote, part-time)
 
-Designed and delivered more than 1,070 hours of IELTS preparation for approximately 650 learners. My work included planning lessons, evaluating speaking and writing performance, providing individualised feedback and designing study plans tailored to learners’ needs.
+Designed and delivered more than 1,070 hours of IELTS preparation for more than 750 learners. My work included planning lessons, evaluating speaking and writing performance, providing individualised feedback and designing study plans tailored to learners’ needs.
 
 Instruction covered:
 
