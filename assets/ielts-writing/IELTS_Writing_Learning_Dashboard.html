@@ -68,7 +68,7 @@ const DIRECT_HTML=`<section class="view" id="direct"><div class="eyebrow">Questi
 <div class="qbox"><small id="qMeta"></small><h4 id="qTitle"></h4><textarea id="uploadPrompt" maxlength="8000" aria-label="Question text, editable"></textarea></div><div id="qFig"></div>
 <label class="field"><span>Your essay</span><textarea id="essayText" class="textarea" placeholder="Write or paste your response here, or upload a file below."></textarea></label>
 <div class="toolbar"><span id="wc" class="muted">0 words</span><label class="btn ghost" style="cursor:pointer">Upload .docx, .pdf or .txt<input id="essayFile" type="file" accept=".pdf,.docx,.txt,text/plain,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document" hidden></label></div>
-<div class="field"><label><input id="uploadConsent" type="checkbox"> I understand that my essay text and question will be sent to the AI provider I connected above, and I have permission to share this text.</label></div>
+<div class="field"><label><input id="uploadConsent" type="checkbox"> Only needed if you use your own AI: I understand that my essay text and question will be sent to the AI provider I connected above, and I have permission to share this text.</label></div>
 <div class="toolbar"><button class="btn" id="uploadSubmit" type="button">Check my essay</button><button class="btn ghost" id="essayReset" type="button">Reset</button><span id="uploadStatus" class="muted" role="status" aria-live="polite">Connect your own AI above before evaluation.</span></div></div>
 <div id="uploadFeedback"></div></section>`;
 $('#timed').insertAdjacentHTML('beforebegin',DIRECT_HTML);
@@ -98,6 +98,102 @@ function feedbackHTML(r){let crit=[r.task==='Task 1'?'TA':'TR','CC','LR','GRA'];
 async function copyRequest(){if(!window.latest)return;try{await navigator.clipboard.writeText(reviewText(window.latest));alert('Request copied. It is not AI feedback until reviewed by an AI service.')}catch(e){alert('Clipboard unavailable: '+e.message)}}
 function downloadRequest(){if(!window.latest)return;let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([reviewText(window.latest)],{type:'text/plain'}));a.download='IELTS-feedback-request.txt';a.click();URL.revokeObjectURL(a.href)}
 const CRIT_NAME={TA:'Task Achievement',TR:'Task Response',CC:'Coherence & Cohesion',LR:'Lexical Resource',GRA:'Grammatical Range & Accuracy'};const CRIT_CHIP={TA:'tr',TR:'tr',CC:'cc',LR:'lr',GRA:'gra'};const CHIP_LABEL={tr:'Task',cc:'Coherence',lr:'Vocabulary',gra:'Grammar'};
+/*localcheck*/
+function localCheck(essay,prompt,task){
+const words=essay.match(/[A-Za-z][A-Za-z'’-]*/g)||[],wc=(essay.match(/\S+/g)||[]).length,low=essay.toLowerCase();
+const sents=essay.split(/(?<=[.!?])\s+/).filter(s=>s.trim().length>2);
+const paras=essay.split(/\n\s*\n/).filter(s=>s.trim()).length;
+const isT1=task==='Task 1',min=isT1?150:250,avgLen=words.length/Math.max(1,sents.length);
+const STOP=new Set('the a an and or but of to in on for with is are was were be been it this that these those they them their there as at by from can will would should could may might have has had not no do does did i you we he she his her our your my more most also than then so if because which who what when while about into over such very much many people'.split(' '));
+const has=r=>r.test(essay);
+const errors=[];const taken=[],seenQ=new Set();
+const add=(m,crit,corr,why)=>{const s=m.index,e=s+m[0].length;if(taken.some(t=>s<t[1]&&e>t[0])||seenQ.has(m[0].toLowerCase()))return;seenQ.add(m[0].toLowerCase());taken.push([s,e]);errors.push({criterion:crit,quote:m[0],correction:corr,explanation:why,_s:s})};
+const vs=v=>/(s|x|z|ch|sh)$/.test(v)?v+'es':v==='have'?'has':v==='do'?'does':v==='go'?'goes':/[^aeiou]y$/.test(v)?v.slice(0,-1)+'ies':v+'s';
+const unS=v=>v==='has'?'have':v==='does'?'do':v==='goes'?'go':/ies$/.test(v)?v.slice(0,-3)+'y':/(ss|sh|ch|x)es$/.test(v)?v.slice(0,-2):v.replace(/s$/,'');
+const G=[
+[/\b(government|everyone|everybody|he|she|it|nobody|society|technology)\s+(give|make|have|do|want|need|think|say|help|provide|use|take|try|get|go|cause|lead|allow)\b/gi,m=>m[1]+' '+vs(m[2].toLowerCase()),'Subject-verb agreement: a singular subject needs a verb ending in -s.'],
+[/\b(people|children|police|men|women)\s+(is|was|has)\b/gi,m=>m[1]+' '+({is:'are',was:'were',has:'have'})[m[2].toLowerCase()],'Subject-verb agreement: a plural subject needs a plural verb.'],
+[/\bthere is (many|several|few|a few|a lot of|lots of)\b/gi,m=>'there are '+m[1],'Use "there are" before plural or countable quantities.'],
+[/\b(informations|advices|equipments|furnitures|peoples|researches|knowledges|feedbacks)\b/gi,m=>m[1].replace(/s$/,''),'This noun is uncountable or already plural, so it does not take -s.'],
+[/\bmore (easy|cheap|fast|big|high|low|clean|safe|large|small)\b/gi,m=>({easy:'easier',cheap:'cheaper',fast:'faster',big:'bigger',high:'higher',low:'lower',clean:'cleaner',safe:'safer',large:'larger',small:'smaller'})[m[1].toLowerCase()],'Short adjectives form the comparative with -er, not "more".'],
+[/\bless (people|cars|jobs|students|children|accidents|tourists|workers)\b/gi,m=>'fewer '+m[1],'Use "fewer" with countable nouns.'],
+[/\bmuch (people|cars|students|problems|jobs|children|countries)\b/gi,m=>'many '+m[1],'Use "many" with countable nouns.'],
+[/\b(a)\s+([aeiou]\w*)/g,m=>/^(uni|use|usu|eur|one|ubi|uti)/i.test(m[2])?null:'an '+m[2],'Use "an" before a vowel sound.'],
+[/\b(an)\s+([bcdfgjklmnpqrstvwxyz]\w*)/g,m=>/^[A-Z]{2}/.test(m[2])?null:'a '+m[2],'Use "a" before a consonant sound.'],
+[/\b(about|for|to|on|of|with) (environment|economy)\b/gi,m=>m[1]+' the '+m[2],'"Environment" and "economy" normally need "the" in this sense.'],
+[/\b(if|because|when|that|while|since)\s+government\b/gi,m=>m[1]+' the government','Use "the government" when you mean your national government.'],
+[/\b(can|will|must|should|could|would|may|might)\s+(makes|gives|causes|helps|leads|takes|gets|uses|has|does)\b/gi,m=>m[1]+' '+unS(m[2].toLowerCase()),'After a modal verb, use the base form of the verb.'],
+[/\bI am (not )?agree\b/gi,m=>'I '+(m[1]?'do not ':'')+'agree','"Agree" is a verb, so it does not take "am".'],
+[/\b(he|she|it) (don't|do not)\b/gi,m=>m[1]+' doesn\'t','Use "doesn\'t" with he, she and it.'],
+[/\b(discuss|mention|emphasi[sz]e|approach|reach|enter|affect)\s+(about|on|to)\b/gi,m=>m[1],'This verb is not followed by a preposition.'],
+[/\b(depend|depends) of\b/gi,m=>m[1]+' on','Correct collocation: "depend on".'],
+[/\bdifferent (with|than)\b/gi,m=>'different from','Correct collocation: "different from".'],
+[/(^|[\s(])(i)(?=[\s,.'’])/g,m=>'I','The pronoun "I" is always a capital letter.'],
+];
+G.forEach(([re,fn,why])=>{let m;re.lastIndex=0;while((m=re.exec(essay))&&errors.filter(e=>e.criterion==='GRA').length<8){const c=fn(m);if(c&&c!==m[0]){const q=m[1]===undefined||m[0].length>2?m[0]:m[0];if(m[0].trim().length<2)continue;add({index:m.index+(m[1]!==undefined&&/^\(?\s?$/.test(m[1])&&re.source.startsWith('(^')?m[1].length:0),0:m[0].trim()},'GRA',c.trim(),why)}}});
+const L=[
+[/\b(a lot of|lots of)\s+\w+/gi,['numerous','a great deal of','a large number of'],'"A lot of" is informal in academic writing.'],
+[/\b(good|bad|big)\s+\w+/gi,null,'Vague adjective. A precise word shows a wider vocabulary.'],
+[/\b(get|gets|got)\s+\w+/gi,['receive','obtain','gain'],'"Get" is very general. A more precise verb sounds more academic.'],
+[/\b(things?)\s+\w+/gi,['factors','aspects','issues'],'"Thing" is vague. Name the idea exactly.'],
+[/\bkids\b/gi,['children','young people'],'"Kids" is informal.'],
+[/\b(very|really)\s+\w+/gi,['highly','extremely','particularly'],'Intensifiers like "very" are weak. Use a stronger adjective or a precise adverb.'],
+[/\bso (many|much)\s+\w+/gi,['a great number of','a considerable amount of'],'"So many / so much" is informal.'],
+[/\bnowadays,?/gi,['in recent years','at present'],'"Nowadays" is a very common opener. Vary it.'],
+[/\bI think\b/g,['In my opinion','I believe','From my perspective'],'Vary the way you introduce your opinion.'],
+];
+const adj={good:['beneficial','positive','effective'],bad:['harmful','detrimental','negative'],big:['significant','substantial','considerable']};
+const upgrades=[];
+L.forEach(([re,alts,why])=>{re.lastIndex=0;const m=re.exec(essay);if(!m||errors.filter(e=>e.criterion==='LR').length>=6)return;let a=alts,head=m[1]||m[0];if(!a)a=adj[m[1].toLowerCase()];const corr=m[0].replace(new RegExp('^'+head.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'i'),a[0]);add(m,'LR',corr,why);upgrades.push({original:head.replace(/[,]$/,''),alternatives:a,example:''})});
+const SENT=[[/(?:^|(?<=[.!?]\s))(So)\s+\w+(\s+\w+)?/g,'Therefore,','"So" at the start of a sentence is informal. Use a formal linker.'],[/(?:^|(?<=[.!?]\s))(Also),?\s+\w+(\s+\w+)?/g,'In addition,','"Also" at the start of a sentence is weaker than "In addition," or "Furthermore,".'],[/(?:^|(?<=[.!?]\s))(And|But)\s+\w+(\s+\w+)?/g,'However,','Avoid starting sentences with "And" or "But" in formal writing.']];
+SENT.forEach(([re,rep,why])=>{let m,n=0;while((m=re.exec(essay))&&n<2){n++;add(m,'CC',m[0].replace(/^(So|Also,?|And|But)/,rep),why)}});
+// repeated content words
+const freq={};words.forEach(w=>{const k=w.toLowerCase();if(k.length>4&&!STOP.has(k))freq[k]=(freq[k]||0)+1});
+const rep=Object.entries(freq).filter(([,n])=>n>=4).sort((a,b)=>b[1]-a[1]).slice(0,3);
+rep.forEach(([w,n])=>upgrades.push({original:w,alternatives:['use a synonym or a pronoun here'],example:'Repeated '+n+' times. Repetition lowers the Lexical Resource score.'}));
+// metrics
+const uniq=new Set(words.map(w=>w.toLowerCase())).size,ttr=uniq/Math.max(1,words.length),longR=words.filter(w=>w.length>=8).length/Math.max(1,words.length);
+const SUB=/\b(although|though|whereas|while|because|since|which|who|whom|whose|if|unless|when|whenever|despite|in spite of|so that|as long as|provided that|not only|whether)\b/i;
+const complex=sents.filter(s=>SUB.test(s)).length/Math.max(1,sents.length);
+const LINK=['however','therefore','moreover','furthermore','in addition','for example','for instance','in contrast','on the other hand','as a result','consequently','whereas','while','although','overall','in conclusion','to conclude','firstly','secondly','finally','thus','nevertheless','similarly','by contrast','in summary','to sum up','as well as','in particular','despite'];
+const links=LINK.filter(x=>new RegExp('\\b'+x+'\\b','i').test(essay));
+const conc=/\b(in conclusion|to conclude|to sum up|in summary|overall|all in all)\b/i.test(essay);
+const pos=/\b(i agree|i disagree|in my opinion|i believe|i think|from my perspective|in my view|i partly|i strongly|i would argue|this essay)\b/i.test(essay);
+const ex=/\b(for example|for instance|such as|e\.g\.)\b/i.test(essay);
+const pw=[...new Set((prompt.toLowerCase().match(/[a-z]{5,}/g)||[]).filter(w=>!STOP.has(w)))];
+const cover=pw.length?pw.filter(w=>low.includes(w.slice(0,Math.max(4,w.length-2)))).length/pw.length:1;
+const pNums=[...new Set(prompt.match(/\d+(?:[.,]\d+)?/g)||[])],eNums=new Set(essay.match(/\d+(?:[.,]\d+)?/g)||[]);
+const usedNums=pNums.filter(n=>eNums.has(n)).length;
+const overview=/\b(overall|in general|generally|as a whole|it is clear|it can be seen|the most striking|in summary)\b/i.test(essay);
+const trendW=/\b(increas|decreas|rose|rise|fell|fall|declin|fluctuat|peak|remain|stable|grew|grow|dropp|reach)/i.test(essay);
+const compW=/\b(higher|lower|while|whereas|compared|more than|less than|the highest|the lowest|twice|double|half)\b/i.test(essay);
+const opin=/\b(i think|i believe|in my opinion|i agree|i disagree)\b/i.test(essay);
+const r5=x=>Math.round(x*2)/2,cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+// bands
+let tr=5;if(isT1){if(overview)tr+=1;if(pNums.length&&usedNums/pNums.length>=0.5)tr+=1;else if(usedNums)tr+=0.5;if(trendW||compW)tr+=0.5;if(opin)tr-=1}else{if(pos)tr+=0.5;if(ex)tr+=0.5;if(conc)tr+=0.5;if(cover>=0.4)tr+=0.5;if(paras>=4)tr+=0.5}
+if(wc>=min)tr+=0.5;else if(wc<0.8*min)tr=Math.min(tr,4.5);else tr-=0.5;tr=r5(cl(tr,3.5,7));
+let cc=5;if(paras>=(isT1?3:4))cc+=0.5;if(links.length>=6)cc+=1;else if(links.length>=3)cc+=0.5;if(errors.filter(e=>e.criterion==='CC').length>=2)cc-=0.5;if(avgLen<9||avgLen>32)cc-=0.5;if(paras<2)cc=Math.min(cc,4.5);cc=r5(cl(cc,3.5,7));
+let lr=5;if(ttr>=0.6)lr+=1;else if(ttr>=0.5)lr+=0.5;if(longR>=0.13)lr+=1;else if(longR>=0.09)lr+=0.5;const inf=errors.filter(e=>e.criterion==='LR').length;lr-=Math.min(1,inf*0.25);if(rep.length)lr-=0.5;lr=r5(cl(lr,3.5,7));
+let gr=5;if(complex>=0.5)gr+=1;else if(complex>=0.3)gr+=0.5;const ge=errors.filter(e=>e.criterion==='GRA').length;gr-=Math.min(1.5,ge*0.25);if(avgLen<9)gr-=0.5;gr=r5(cl(gr,3.5,7));
+const crit=[
+{name:isT1?'TA':'TR',band:tr,
+what_wrong:isT1?(overview?'You have an overview.':'No clear overview sentence was found.')+' '+(pNums.length?`You used ${usedNums} of ${pNums.length} key figures from the question.`:'')+(opin?' You gave a personal opinion, which Task 1 does not want.':''):(pos?'Your position is stated.':'A clear position was not detected.')+' '+(conc?'There is a conclusion.':'No conclusion was detected.')+' '+(ex?'You give an example.':'No example was detected.')+(cover<0.4?' Your text reuses few words from the question, so check that you answer every part.':''),
+why_it_matters:isT1?'Examiners reward a clear overview and accurate, selected data.':'Examiners reward a fully developed answer with a clear position that addresses every part of the question.',
+how_to_correct:isT1?'State the main trend or contrast in a sentence starting "Overall,". Then describe the key figures with exact numbers and comparisons.':'Write your position in the introduction, give one developed idea with an example in each body paragraph, and restate your position in the conclusion.',
+example:'',strengths:[wc>=min?`Length is fine (${wc} words).`:'' ,(isT1?overview:pos)?(isT1?'Overview present.':'Position present.'):''].filter(Boolean),
+next_steps:[wc<min?`Add at least ${min-wc} more words.`:'',isT1?(overview?'':'Add an overview with the main trend.'):(conc?'':'Add a short conclusion.'),isT1?'':(ex?'':'Add a specific example to support each main idea.')].filter(Boolean)},
+{name:'CC',band:cc,what_wrong:`${paras} paragraph(s), ${links.length} different linking expression(s)${links.length?' ('+links.slice(0,5).join(', ')+')':''}, average sentence length ${avgLen.toFixed(1)} words.`,why_it_matters:'Clear paragraphing and varied, accurate linkers help the reader follow your argument.',how_to_correct:'Use one idea per paragraph, start each with a topic sentence, and replace informal openers such as "So" and "Also".',example:'',strengths:[paras>=(isT1?3:4)?'Good paragraph structure.':'',links.length>=4?'Good range of linking words.':''].filter(Boolean),next_steps:[paras<(isT1?3:4)?'Split the text into clear paragraphs.':'',links.length<6?'Use more varied linkers, for example "Moreover," "In contrast," "As a result,".':''].filter(Boolean)},
+{name:'LR',band:lr,what_wrong:`Word variety is ${Math.round(ttr*100)}% unique words and ${Math.round(longR*100)}% are long words (8+ letters). ${inf} informal or vague expression(s) found${rep.length?', and some words are repeated too often':''}.`,why_it_matters:'A wide, precise and natural vocabulary is needed for bands 7 and above.',how_to_correct:'Replace vague words (good, bad, thing, get) with precise topic words, and avoid repeating the same noun.',example:'',strengths:[ttr>=0.55?'Good variety of words.':'',longR>=0.1?'Some academic vocabulary.':''].filter(Boolean),next_steps:['Learn five topic collocations before writing.','Use the vocabulary upgrades below.']},
+{name:'GRA',band:gr,what_wrong:`${Math.round(complex*100)}% of your sentences are complex. ${ge} likely grammar problem(s) detected by the rules.`,why_it_matters:'Band 7 needs a variety of complex structures with mostly error-free sentences.',how_to_correct:'Check subject-verb agreement, articles and prepositions. Mix simple sentences with clauses using "although", "which", "if" and "whereas".',example:'',strengths:[complex>=0.4?'Good use of complex sentences.':'',ge===0?'No rule-based grammar errors detected.':''].filter(Boolean),next_steps:[complex<0.4?'Add more complex sentences, for example with "although" or a relative clause.':'','Proofread once for -s endings, articles (a/an/the) and prepositions.'].filter(Boolean)}];
+const band=r5((tr+cc+lr+gr)/4);
+errors.sort((a,b)=>a._s-b._s);errors.forEach(e=>delete e._s);
+const weakest=[...crit].sort((a,b)=>a.band-b.band)[0];
+return {task,word_count:wc,essay,estimated_band:Math.min(band,7),criteria:crit,errors:errors.slice(0,15),vocabulary_upgrades:upgrades.slice(0,4),
+top_priorities:[`Raise ${CRIT_NAME[weakest.name]} first: ${weakest.next_steps[0]||weakest.how_to_correct}`,...(errors.length?['Fix the highlighted errors, then check again.']:[]),wc<min?`Reach at least ${min} words.`:''].filter(Boolean).slice(0,3),
+next_band_plan:`Your weakest area is ${CRIT_NAME[weakest.name]}. ${weakest.how_to_correct}`,
+confidence:'low',caveat:'Instant rule-based check that runs in your browser. It counts features and matches common error patterns, so it cannot judge ideas, accuracy or nuance, and it never scores above 7. Connect your own AI for a fuller reading. Not an official IELTS result.'}}
+/*endlocalcheck*/
+
 function renderAIResult(d){const essay=String(d.essay||'');const errs=(d.errors||[]).map((e,i)=>({...e,i,k:CRIT_CHIP[String(e.criterion||'').toUpperCase()]||'gra'}));const low=essay.toLowerCase();const ranges=[];errs.forEach(e=>{let q=String(e.quote).trim();let s=essay.indexOf(q);if(s<0)s=low.indexOf(q.toLowerCase());if(s>=0)ranges.push({s,e:s+q.length,err:e})});ranges.sort((a,b)=>a.s-b.s);const ok=[];let end=-1;ranges.forEach(r=>{if(r.s>=end){ok.push(r);end=r.e}});let html='',pos=0;ok.forEach((r,n)=>{r.err.n=n+1;html+=esc(essay.slice(pos,r.s))+`<mark class="hl hl-${r.err.k}" data-n="${r.err.i}" tabindex="0">${esc(essay.slice(r.s,r.e))}<sup>${r.err.i+1}</sup></mark>`;pos=r.e});html+=esc(essay.slice(pos));
 const crit=d.criteria.map(c=>{const b=c.band;const pct=b===null?0:Math.round(b/9*100);return `<div class="cg"><b>${b===null?'—':b.toFixed(1).replace('.0','')}</b><span>${esc(CRIT_NAME[c.name]||c.name)}</span><i><u style="width:${pct}%"></u></i></div>`}).join('');
 const list=l=>l&&l.length?`<ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
@@ -106,7 +202,7 @@ const errHTML=errs.length?errs.map(e=>`<div class="err" id="err-${e.i}"><span cl
 const kinds=[['lr','Vocabulary'],['gra','Grammar'],['cc','Coherence'],['tr','Task']];const legend=kinds.map(([k,l])=>`<button type="button" data-k="${k}"><i style="border-color:${{lr:'#3D2B1F',gra:'#C8860D',cc:'#A8493E',tr:'#8B5E3C'}[k]};border-top-style:${{lr:'solid',gra:'dashed',cc:'dashed',tr:'dotted'}[k]}"></i>${l}</button>`).join('');
 const vu=(d.vocabulary_upgrades||[]).map(v=>`<div class="vu">Instead of <b>"${esc(v.original||'')}"</b> try <em>${(Array.isArray(v.alternatives)?v.alternatives:[]).map(esc).join(' · ')}</em>${v.example?`<br><small class="muted">${esc(v.example)}</small>`:''}</div>`).join('');
 const plan=(d.top_priorities||[]).length?`<ol>${d.top_priorities.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`:'';
-return `<div class="panel" style="margin-top:14px"><div class="ovr"><div class="big">${d.estimated_band===null?'—':String(d.estimated_band).replace(/\.0$/,'')}</div><small>OVERALL BAND · ${esc(d.task||'')} · ${Number(d.word_count)||''} WORDS · AI ESTIMATE, NOT AN OFFICIAL SCORE</small></div><div class="cgrid">${crit}</div>
+return `<div class="panel" style="margin-top:14px"><div class="ovr"><div class="big">${d.estimated_band===null?'—':String(d.estimated_band).replace(/\.0$/,'')}</div><small>OVERALL BAND · ${esc(d.task||'')} · ${Number(d.word_count)||''} WORDS · ESTIMATE, NOT AN OFFICIAL SCORE</small></div><div class="cgrid">${crit}</div>
 <h3 style="margin:18px 0 4px">Your essay, marked up</h3><div class="legend" id="legend">${legend}</div><div class="ess" id="essMark">${html}</div>
 <h3 style="margin:22px 0 8px">Error details (${errs.length})</h3><div class="errs">${errHTML}</div>
 <div class="toolbar"><button class="btn" type="button" id="reviseBtn">Revise and check again</button></div>
@@ -127,7 +223,7 @@ $('#bankTheme').onchange=fillQs;$('#bankQ').onchange=()=>pickQ(Number($('#bankQ'
 const wc=()=>{const n=($('#essayText').value.match(/\S+/g)||[]).length;const min=curTask==='Task 1'?150:250;$('#wc').textContent=n+' words · minimum '+min;return n};$('#essayText').oninput=wc;fillThemes();
 $('#essayReset').onclick=()=>{$('#essayText').value='';$('#uploadFeedback').innerHTML='';wc();$('#uploadStatus').textContent='Cleared.'};
 $('#essayFile').onchange=async()=>{const f=$('#essayFile').files[0];const st=$('#uploadStatus');if(!f)return;if(!/\.(pdf|docx|txt)$/i.test(f.name)){st.className='notice err';st.textContent='Only PDF, DOCX and TXT files are supported.';return}if(f.size>8*1024*1024){st.className='notice err';st.textContent='File exceeds the 8 MB limit.';return}try{st.className='muted';st.textContent='Reading the file in your browser…';$('#essayText').value=(await readEssay(f)).trim();wc();st.textContent='File loaded. Review the text, then press Check my essay.'}catch(e){st.className='notice err';st.textContent=e.message}};
-$('#uploadSubmit').onclick=async()=>{const st=$('#uploadStatus'),res=$('#uploadFeedback'),essay=$('#essayText').value.trim(),prompt=$('#uploadPrompt').value.trim();res.innerHTML='';const bad=m=>{st.className='notice err';st.textContent=m};if(!prompt)return bad('Choose a question or paste the exact IELTS prompt.');if(!essay)return bad('Write or upload your essay first.');if(essay.length>30000)return bad('The essay text is too long.');if(!aiReady())return bad('Connect your own AI above first.');if(!$('#uploadConsent').checked)return bad('Please confirm consent before sending your essay to your AI provider.');$('#uploadSubmit').disabled=true;st.className='muted';st.textContent='Asking your AI to mark the essay…';try{const d=await aiCall({task:curTask,question_type:$('#bankTheme').value,prompt,response:essay,target_band:chosenBand(),word_count:(essay.match(/\S+/g)||[]).length});res.innerHTML=renderAIResult(d);st.className='muted';st.textContent='Done. Verify the feedback. It is formative only.';try{const h=JSON.parse(localStorage.getItem('ielts_scores')||'[]');h.unshift({t:new Date().toISOString().slice(0,10),k:curTask,b:d.estimated_band});localStorage.setItem('ielts_scores',JSON.stringify(h.slice(0,8)))}catch(e){}res.scrollIntoView({behavior:'smooth'})}catch(e){bad('Direct AI feedback failed: '+e.message+'. Check your key, model name and provider.')}finally{$('#uploadSubmit').disabled=false;$('#uploadConsent').checked=false}};
+$('#uploadSubmit').onclick=async()=>{const st=$('#uploadStatus'),res=$('#uploadFeedback'),essay=$('#essayText').value.trim(),prompt=$('#uploadPrompt').value.trim();res.innerHTML='';const bad=m=>{st.className='notice err';st.textContent=m};if(!prompt)return bad('Choose a question or paste the exact IELTS prompt.');if(!essay)return bad('Write or upload your essay first.');if(essay.length>30000)return bad('The essay text is too long.');const useAI=aiReady();if(useAI&&!$('#uploadConsent').checked)return bad('Please confirm consent before sending your essay to your AI provider.');$('#uploadSubmit').disabled=true;st.className='muted';st.textContent=useAI?'Asking your AI to mark the essay…':'Checking your essay…';try{const d=useAI?await aiCall({task:curTask,question_type:$('#bankTheme').value,prompt,response:essay,target_band:chosenBand(),word_count:(essay.match(/\S+/g)||[]).length}):localCheck(essay,prompt,curTask);res.innerHTML=renderAIResult(d);st.className='muted';st.textContent=useAI?'Done. Verify the feedback. It is formative only.':'Instant check done (no AI used, nothing was sent anywhere). Connect your own AI for deeper feedback.';try{const h=JSON.parse(localStorage.getItem('ielts_scores')||'[]');h.unshift({t:new Date().toISOString().slice(0,10),k:curTask,b:d.estimated_band});localStorage.setItem('ielts_scores',JSON.stringify(h.slice(0,8)))}catch(e){}res.scrollIntoView({behavior:'smooth'})}catch(e){bad('Direct AI feedback failed: '+e.message+'. Check your key, model name and provider.')}finally{$('#uploadSubmit').disabled=false;$('#uploadConsent').checked=false}};
 document.addEventListener('click',e=>{const m=e.target.closest('.hl');if(m){const el=document.getElementById('err-'+m.dataset.n);if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1600)}}const lg=e.target.closest('#legend button');if(lg){lg.classList.toggle('off');document.getElementById('essMark').classList.toggle('off-'+lg.dataset.k)}if(e.target.id==='reviseBtn'){document.getElementById('composer').scrollIntoView({behavior:'smooth'});$('#uploadStatus').textContent='Edit your essay above and check again.'}})})();
 function submit(auto){if(locked)return;locked=true;running=false;clearInterval(tick);$('#essay').disabled=true;$('#submitEssay').disabled=true;$('#timerState').textContent=auto?'Time ended; essay auto-submitted and locked.':'Essay submitted and locked.';let r=diagnostic($('#essay').value,entry());r.automatic=auto;r.allowAI=$('#timedAIConsent').checked;window.latest=r;$('#essayFeedback').innerHTML=feedbackHTML(r);$('#essayFeedback').scrollIntoView({behavior:'smooth'});localStorage.setItem('kwDone',String(Number(localStorage.getItem('kwDone')||0)+1));progress();sendAI(r)}
 $('#submitEssay').onclick=()=>submit(false);
