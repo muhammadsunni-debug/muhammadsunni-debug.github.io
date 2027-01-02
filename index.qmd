@@ -24,7 +24,7 @@ toc: false
   <div class="copy">
     <div class="kicker">Economist &middot; Policy analyst &middot; Researcher</div>
     <h1><span class="w" style="--i:0"><span>Macroeconomics,</span></span><br class="lb"> <span class="w" style="--i:1"><span>trade</span></span> <span class="w" style="--i:2"><span>and</span></span> <span class="w" style="--i:3"><span>the</span></span><br class="lb"> <span class="w" style="--i:4"><span><em>policy</em></span></span> <span class="w" style="--i:5"><span>that</span></span> <span class="w" style="--i:6"><span>follows.</span></span></h1>
-    <p class="lede">I am Muhammad Ismail Sunni, an economic policy analyst at Indonesia&rsquo;s National Economic Council (Dekonas), working across macroeconomic surveillance, nowcasting, international trade and economic resilience. My research explores how economic shocks, policy choices and structural transformation shape emerging economies.</p>
+    <p class="lede">I am Muhammad Ismail Sunni. I am keen to connect with researchers, policy practitioners and institutions through collaborative research and meaningful intellectual exchange. I value opportunities to explore emerging economic challenges, exchange perspectives across disciplines and contribute to policy discussions that shape the future of Indonesia and other emerging economies.</p>
     <div class="cta">
       <a class="btn-d" href="research.html">Explore research</a>
       <a class="btn-d ghost" href="assets/Muhammad_Ismail_Sunni_CV.pdf" download>View CV</a>
@@ -42,8 +42,8 @@ toc: false
 <div class="wrap">
 
 <div class="sec">
-  <span class="mono rv">About</span>
-  <p class="statement">I work at Dekonas on macroeconomic monitoring, applied analysis and policy briefings. My research asks how policy and external shocks reach households, firms and labour markets in emerging economies.</p>
+  <span class="mono rv">Professional profile</span>
+  <p class="statement">I am Muhammad Ismail Sunni, an economic policy analyst at Indonesia&rsquo;s National Economic Council (Dekonas), working across macroeconomic surveillance, nowcasting, international trade and economic resilience. My research explores how economic shocks, policy choices and structural transformation shape emerging economies.</p>
   <div class="about-meta rv">
     <div>
       <blockquote class="pull">&ldquo;Good economic research starts with a question, earns its conclusions through evidence and remains honest about what that evidence cannot establish.&rdquo;</blockquote>
